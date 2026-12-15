@@ -1,0 +1,3152 @@
+{
+  "schemaVersion": 2,
+  "upstream": {
+    "version": "4.0.2",
+    "tag": "v4.0.2",
+    "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853"
+  },
+  "categories": {
+    "primitives": "基础原语",
+    "form": "表单",
+    "feedback": "反馈",
+    "navigation": "导航",
+    "data": "数据展示",
+    "composite": "复合组件",
+    "templates": "页面模板"
+  },
+  "acceptanceProtocol": "contracts/component-acceptance.md",
+  "dependencyEvidence": "contracts/upstream-dependencies.json",
+  "galleryBuild": {
+    "gradleTask": ":app:assembleDebug",
+    "applicationId": "io.github.animalisland.compose.gallery",
+    "apk": "app/build/outputs/apk/debug/app-debug.apk",
+    "archive": "verification/gallery/<revision>/animal-island-demo.apk"
+  },
+  "tasks": [
+    {
+      "order": 1,
+      "id": "button",
+      "family": "Button",
+      "category": "primitives",
+      "publicEntry": "Button",
+      "aliases": [],
+      "sample": "建立变体、尺寸及按压反馈的画廊参照",
+      "status": "built",
+      "task": "contracts/tasks/button.md",
+      "contract": "contracts/components/Button.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Button/Button.tsx",
+          "line": 31
+        },
+        "support": [
+          "src/components/Button/index.ts"
+        ],
+        "styles": [
+          "src/components/Button/button.module.less"
+        ],
+        "tests": [
+          "src/components/Button/Button.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color",
+          "--animal-border-radius-lg",
+          "--animal-border-radius-sm",
+          "--animal-border-width",
+          "--animal-error-color",
+          "--animal-error-color-active",
+          "--animal-error-color-hover",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-shadow-base",
+          "--animal-shadow-sm",
+          "--animal-spacing-lg",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandStyles.button",
+          "IslandStyles.primaryButtonShadows",
+          "IslandIconSize.buttonLoading"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [
+        "使用统一的画廊注册与构建入口。"
+      ],
+      "motionPresets": [
+        "press",
+        "focus",
+        "spin"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/button/Button.kt",
+        "symbol": "Button",
+        "previewSymbol": "ButtonPreview"
+      },
+      "demo": {
+        "route": "components/button",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/button/ButtonDemo.kt",
+        "screenSymbol": "ButtonDemo"
+      },
+      "demoAcceptance": "在一张演示页切换五种 type 和三档 size，叠加 ghost、danger、block、leading icon、loading、disabled。事件计数器分别记录触摸和硬键盘激活。",
+      "visualAcceptance": "对照中号 45dp 与至少 48dp 的独立交互区。主按钮悬停抬起、按压下沉、阴影变化连续，拖出取消后恢复，慢放和关闭动画保留同一状态。验证 loading 与 disabled 的指针、键盘行为各自符合契约。"
+    },
+    {
+      "order": 2,
+      "id": "cursor",
+      "family": "Cursor",
+      "category": "primitives",
+      "publicEntry": "Cursor",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/cursor.md",
+      "contract": "contracts/components/Cursor.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Cursor/Cursor.tsx",
+          "line": 27
+        },
+        "support": [
+          "src/components/Cursor/index.ts"
+        ],
+        "styles": [
+          "src/components/Cursor/cursor.css"
+        ],
+        "tests": [
+          "src/components/Cursor/Cursor.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [
+          "--animal-cursor-hotspot",
+          "--animal-cursor-img",
+          "--animal-selection-bg",
+          "--animal-selection-fg"
+        ],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/cursor/Cursor.kt",
+        "symbol": "Cursor",
+        "previewSymbol": "CursorPreview"
+      },
+      "demo": {
+        "route": "components/cursor",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/cursor/CursorDemo.kt",
+        "screenSymbol": "CursorDemo"
+      },
+      "demoAcceptance": "展示 default 与各资源指针、forceAll 开关及含按钮和文本输入的子区。",
+      "visualAcceptance": "用鼠标或触控板检查热点及命中时的光标切换。触摸路径保持子控件焦点、滚动及点击语义。"
+    },
+    {
+      "order": 3,
+      "id": "background",
+      "family": "Background",
+      "category": "primitives",
+      "publicEntry": "Background",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/background.md",
+      "contract": "contracts/components/Background.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Background/Background.tsx",
+          "line": 47
+        },
+        "support": [
+          "src/components/Background/index.ts",
+          "src/assets/image/sceneImages.ts"
+        ],
+        "styles": [
+          "src/components/Background/background.module.less"
+        ],
+        "tests": [
+          "src/components/Background/Background.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [
+        {
+          "id": "scene-assets",
+          "owner": "background",
+          "description": "场景图映射",
+          "source": {
+            "path": "src/components/Background/Background.tsx",
+            "line": 3
+          }
+        }
+      ],
+      "infrastructure": [
+        "建立场景图的资源映射和引用方式，Progress 随后复用。资源移植前核对本快照许可与署名。"
+      ],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/background/Background.kt",
+        "symbol": "Background",
+        "previewSymbol": "BackgroundPreview"
+      },
+      "demo": {
+        "route": "components/background",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/background/BackgroundDemo.kt",
+        "screenSymbol": "BackgroundDemo"
+      },
+      "demoAcceptance": "网格遍历主题纹理，小宽/大宽容器、子文本及图片叠加。",
+      "visualAcceptance": "缩放窗口比较纹理周期、原点、透明背景及裁剪。子内容尺寸和滚动不因图案变化而改变。"
+    },
+    {
+      "order": 4,
+      "id": "card",
+      "family": "Card",
+      "category": "primitives",
+      "publicEntry": "Card",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/card.md",
+      "contract": "contracts/components/Card.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Card/Card.tsx",
+          "line": 55
+        },
+        "support": [
+          "src/components/Card/index.ts"
+        ],
+        "styles": [
+          "src/components/Card/card.module.less"
+        ],
+        "tests": [
+          "src/components/Card/Card.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "hover"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/card/Card.kt",
+        "symbol": "Card",
+        "previewSymbol": "CardPreview"
+      },
+      "demo": {
+        "route": "components/card",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/card/CardDemo.kt",
+        "screenSymbol": "CardDemo"
+      },
+      "demoAcceptance": "切换实边与虚线、配色、pattern 和 hoverable，放入长文本和附属操作。",
+      "visualAcceptance": "核对圆角下的纹理裁切、边框和阴影。鼠标移入后移出可从当前帧反向，切关闭动画直接到目标。"
+    },
+    {
+      "order": 5,
+      "id": "divider",
+      "family": "Divider",
+      "category": "primitives",
+      "publicEntry": "Divider",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/divider.md",
+      "contract": "contracts/components/Divider.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Divider/Divider.tsx",
+          "line": 25
+        },
+        "support": [
+          "src/components/Divider/index.ts",
+          "src/internal/Wave.tsx",
+          "src/internal/wave.module.less"
+        ],
+        "styles": [
+          "src/components/Divider/divider.module.less"
+        ],
+        "tests": [
+          "src/components/Divider/Divider.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [
+        {
+          "id": "wave",
+          "owner": "divider",
+          "description": "共享波层相位与绘制",
+          "source": {
+            "path": "src/components/Divider/Divider.tsx",
+            "line": 3
+          }
+        }
+      ],
+      "infrastructure": [
+        "以 Divider 为共享 Wave 首个调用点。补齐 motion 层的相位存储与恢复，并在本 APK 内观察。"
+      ],
+      "motionPresets": [
+        "wave"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/divider/Divider.kt",
+        "symbol": "Divider",
+        "previewSymbol": "DividerPreview"
+      },
+      "demo": {
+        "route": "components/divider",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/divider/DividerDemo.kt",
+        "screenSymbol": "DividerDemo"
+      },
+      "demoAcceptance": "展示所有 type、图标、iconSize、iconGap 及 ocean-wave 开关。",
+      "visualAcceptance": "首次落实共享波层。波浪 6/9 秒双向运动、离屏暂停、静态模式保留波形，重新可见时检查相位续播与重复接缝。"
+    },
+    {
+      "order": 6,
+      "id": "scrollbar",
+      "family": "Scrollbar",
+      "category": "primitives",
+      "publicEntry": "Scrollbar",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/scrollbar.md",
+      "contract": "contracts/components/Scrollbar.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Scrollbar/Scrollbar.tsx",
+          "line": 34
+        },
+        "support": [
+          "src/components/Scrollbar/index.ts"
+        ],
+        "styles": [
+          "src/components/Scrollbar/scrollbar.module.less"
+        ],
+        "tests": [
+          "src/components/Scrollbar/Scrollbar.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color-secondary",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [
+          "--animal-scrollbar-size",
+          "--animal-scrollbar-thumb",
+          "--animal-scrollbar-thumb-hover",
+          "--animal-scrollbar-track"
+        ],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "scrollbar"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/scrollbar/Scrollbar.kt",
+        "symbol": "Scrollbar",
+        "previewSymbol": "ScrollbarPreview"
+      },
+      "demo": {
+        "route": "components/scrollbar",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/scrollbar/ScrollbarDemo.kt",
+        "screenSymbol": "ScrollbarDemo"
+      },
+      "demoAcceptance": "并排放横向、纵向和双轴容器，提供 thumbSize 正值、零、负值与非有限输入。",
+      "visualAcceptance": "零和负值下可触摸、滚轮和键盘滚动。检查溢出边界、轨道开关与 200ms 滑块颜色反馈。"
+    },
+    {
+      "order": 7,
+      "id": "title",
+      "family": "Title",
+      "category": "primitives",
+      "publicEntry": "Title",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/title.md",
+      "contract": "contracts/components/Title.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Title/Title.tsx",
+          "line": 98
+        },
+        "support": [
+          "src/components/Title/index.ts"
+        ],
+        "styles": [
+          "src/components/Title/title.module.less"
+        ],
+        "tests": [
+          "src/components/Title/Title.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@font-family"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "hover"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/title/Title.kt",
+        "symbol": "Title",
+        "previewSymbol": "TitlePreview"
+      },
+      "demo": {
+        "route": "components/title",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/title/TitleDemo.kt",
+        "screenSymbol": "TitleDemo"
+      },
+      "demoAcceptance": "遍历尺寸、颜色和 ribbon 等变体，加入中英混排和放大字体。",
+      "visualAcceptance": "检查前片、折角、背片绘制顺序及 CSS 有声明的装饰过渡。读屏只读取标题文本，键盘聚焦归实际交互入口。"
+    },
+    {
+      "order": 8,
+      "id": "footer",
+      "family": "Footer",
+      "category": "primitives",
+      "publicEntry": "Footer",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/footer.md",
+      "contract": "contracts/components/Footer.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Footer/Footer.tsx",
+          "line": 16
+        },
+        "support": [
+          "src/components/Footer/index.ts"
+        ],
+        "styles": [
+          "src/components/Footer/footer.module.less"
+        ],
+        "tests": [
+          "src/components/Footer/Footer.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/footer/Footer.kt",
+        "symbol": "Footer",
+        "previewSymbol": "FooterPreview"
+      },
+      "demo": {
+        "route": "components/footer",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/footer/FooterDemo.kt",
+        "screenSymbol": "FooterDemo"
+      },
+      "demoAcceptance": "默认年份、显式年份、覆盖文本及狭窄屏幕。",
+      "visualAcceptance": "验收顺序、对齐与自然换行。状态切换即时更新版权信息，读屏不重复。"
+    },
+    {
+      "order": 9,
+      "id": "typewriter",
+      "family": "Typewriter",
+      "category": "primitives",
+      "publicEntry": "Typewriter",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/typewriter.md",
+      "contract": "contracts/components/Typewriter.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Typewriter/Typewriter.tsx",
+          "line": 78
+        },
+        "support": [
+          "src/components/Typewriter/index.ts"
+        ],
+        "styles": [],
+        "tests": [
+          "src/components/Typewriter/Typewriter.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "typing"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/typewriter/Typewriter.kt",
+        "symbol": "Typewriter",
+        "previewSymbol": "TypewriterPreview"
+      },
+      "demo": {
+        "route": "components/typewriter",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/typewriter/TypewriterDemo.kt",
+        "screenSymbol": "TypewriterDemo"
+      },
+      "demoAcceptance": "在普通文本、Emoji、中英混排和包含子结构的样例间切换，提供播放、重播、慢放及自动播放控制。",
+      "visualAcceptance": "替换 trigger 或内容时取消旧轮次，验证 onDone 仅归属当前播放。关闭动画后完整内容立即可读，部件内容顺序一致。"
+    },
+    {
+      "order": 10,
+      "id": "input",
+      "family": "Input",
+      "category": "form",
+      "publicEntry": "Input",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/input.md",
+      "contract": "contracts/components/Input.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Input/Input.tsx",
+          "line": 27
+        },
+        "support": [
+          "src/components/Input/index.ts"
+        ],
+        "styles": [
+          "src/components/Input/input.module.less"
+        ],
+        "tests": [
+          "src/components/Input/Input.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-error-color-active",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-base",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-line-height-base",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-warning-color-active"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandStyles.input"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "focus",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/input/Input.kt",
+        "symbol": "Input",
+        "previewSymbol": "InputPreview"
+      },
+      "demo": {
+        "route": "components/input",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/input/InputDemo.kt",
+        "screenSymbol": "InputDemo"
+      },
+      "demoAcceptance": "展示受控与非受控、多尺寸、prefix/suffix、清空、禁用、普通/警告/错误样例。",
+      "visualAcceptance": "验证输入、光标、选择、中文 IME、清空和回调顺序。切换聚焦时按上游优先级显示错误阴影与焦点，快速切换无旧视觉残留。"
+    },
+    {
+      "order": 11,
+      "id": "switch",
+      "family": "Switch",
+      "category": "form",
+      "publicEntry": "Switch",
+      "aliases": [],
+      "sample": "建立受控/非受控、忙碌和可打断状态的参照",
+      "status": "built",
+      "task": "contracts/tasks/switch.md",
+      "contract": "contracts/components/Switch.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Switch/Switch.tsx",
+          "line": 30
+        },
+        "support": [
+          "src/components/Switch/index.ts"
+        ],
+        "styles": [
+          "src/components/Switch/switch.module.less"
+        ],
+        "tests": [
+          "src/components/Switch/Switch.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-motion-duration-base",
+          "--animal-motion-ease"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "toggle",
+        "spin",
+        "focus"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/switch/Switch.kt",
+        "symbol": "Switch",
+        "previewSymbol": "SwitchPreview"
+      },
+      "demo": {
+        "route": "components/switch",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/switch/SwitchDemo.kt",
+        "screenSymbol": "SwitchDemo"
+      },
+      "demoAcceptance": "并排受控和非受控实例，展示 on/off、禁用、loading、两档尺寸和 checked/unChecked 文案。",
+      "visualAcceptance": "连续切换验证滑块从当前位置反向，外部值刷新不覆盖内部回调次数。读屏区分开关值与 busy。关闭动画立即到端点，加载仍有可读静态标记。"
+    },
+    {
+      "order": 12,
+      "id": "checkbox",
+      "family": "Checkbox",
+      "category": "form",
+      "publicEntry": "Checkbox",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/checkbox.md",
+      "contract": "contracts/components/Checkbox.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Checkbox/Checkbox.tsx",
+          "line": 37
+        },
+        "support": [
+          "src/components/Checkbox/index.ts"
+        ],
+        "styles": [
+          "src/components/Checkbox/checkbox.module.less"
+        ],
+        "tests": [
+          "src/components/Checkbox/Checkbox.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "select-mark",
+        "splash"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/checkbox/Checkbox.kt",
+        "symbol": "Checkbox",
+        "previewSymbol": "CheckboxPreview"
+      },
+      "demo": {
+        "route": "components/checkbox",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/checkbox/CheckboxDemo.kt",
+        "screenSymbol": "CheckboxDemo"
+      },
+      "demoAcceptance": "复选组横/纵排列、受控/默认值、个别与整组禁用，使用键盘和触摸。",
+      "visualAcceptance": "组选中结果与事件一致，描边延迟及飞溅从选中触发，取消选中或禁用时迟到效果停止。可访问状态和焦点清晰。"
+    },
+    {
+      "order": 13,
+      "id": "radio",
+      "family": "Radio",
+      "category": "form",
+      "publicEntry": "Radio",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/radio.md",
+      "contract": "contracts/components/Radio.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Radio/Radio.tsx",
+          "line": 37
+        },
+        "support": [
+          "src/components/Radio/index.ts"
+        ],
+        "styles": [
+          "src/components/Radio/radio.module.less"
+        ],
+        "tests": [
+          "src/components/Radio/Radio.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "select-mark",
+        "splash"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/radio/Radio.kt",
+        "symbol": "Radio",
+        "previewSymbol": "RadioPreview"
+      },
+      "demo": {
+        "route": "components/radio",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/radio/RadioDemo.kt",
+        "screenSymbol": "RadioDemo"
+      },
+      "demoAcceptance": "检查受控/非受控切换、组选项变化、横纵排列、选项禁用。",
+      "visualAcceptance": "一次只保留单选值，键盘导航遵循契约。切换到另一选项后前一项的描边和飞溅可取消。"
+    },
+    {
+      "order": 14,
+      "id": "rate",
+      "family": "Rate",
+      "category": "form",
+      "publicEntry": "Rate",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/rate.md",
+      "contract": "contracts/components/Rate.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Rate/Rate.tsx",
+          "line": 37
+        },
+        "support": [
+          "src/components/Rate/index.ts"
+        ],
+        "styles": [
+          "src/components/Rate/rate.module.less"
+        ],
+        "tests": [
+          "src/components/Rate/Rate.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-spacing-sm",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-warning-color",
+          "--animal-warning-color-active"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "select-mark",
+        "splash"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/rate/Rate.kt",
+        "symbol": "Rate",
+        "previewSymbol": "RatePreview"
+      },
+      "demo": {
+        "route": "components/rate",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/rate/RateDemo.kt",
+        "screenSymbol": "RateDemo"
+      },
+      "demoAcceptance": "展示不同星数、尺寸、readonly、allowClear 及受控和默认值。",
+      "visualAcceptance": "鼠标 hover 的预览值与已选值分离。测试快速连续评分、重选清零、60ms 交错弹出及关闭动画后的星形和读屏反馈。"
+    },
+    {
+      "order": 15,
+      "id": "select",
+      "family": "Select",
+      "category": "form",
+      "publicEntry": "Select",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/select.md",
+      "contract": "contracts/components/Select.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Select/Select.tsx",
+          "line": 50
+        },
+        "support": [
+          "src/components/Select/index.ts"
+        ],
+        "styles": [
+          "src/components/Select/select.module.less"
+        ],
+        "tests": [
+          "src/components/Select/Select.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.AnchoredHint"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "dropdown",
+        "game-cursor"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/select/Select.kt",
+        "symbol": "Select",
+        "previewSymbol": "SelectPreview"
+      },
+      "demo": {
+        "route": "components/select",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/select/SelectDemo.kt",
+        "screenSymbol": "SelectDemo"
+      },
+      "demoAcceptance": "展示 default/game、可搜索、clear、无结果、触发器靠近屏幕四边、选项较多及受控值。",
+      "visualAcceptance": "菜单位置测量后入场，关闭按 4.0.2 直接移除。有鼠标/键盘/触摸时检查活动项与已选区分、clear 与 onSearch 次数、焦点恢复。"
+    },
+    {
+      "order": 16,
+      "id": "date-picker",
+      "family": "DatePicker",
+      "category": "form",
+      "publicEntry": "DatePicker",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/date-picker.md",
+      "contract": "contracts/components/DatePicker.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/DatePicker/DatePicker.tsx",
+          "line": 91
+        },
+        "support": [
+          "src/components/DatePicker/index.ts"
+        ],
+        "styles": [
+          "src/components/DatePicker/date-picker.module.less"
+        ],
+        "tests": [
+          "src/components/DatePicker/DatePicker.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandStyles.pickerTrigger",
+          "IslandOverlayOrder.Modal"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "picker",
+        "focus"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/date_picker/DatePicker.kt",
+        "symbol": "DatePicker",
+        "previewSymbol": "DatePickerPreview"
+      },
+      "demo": {
+        "route": "components/date-picker",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/date_picker/DatePickerDemo.kt",
+        "screenSymbol": "DatePickerDemo"
+      },
+      "demoAcceptance": "单日、月份、区间、禁用日期与可清除控件并列，控制或放开 open 状态。",
+      "visualAcceptance": "选中区间、清空、Enter 和 Esc 或返回键逐路检查。面板 200ms 出入，退出中重开不被过期任务卸载，超窄区域仍可操作。"
+    },
+    {
+      "order": 17,
+      "id": "time-picker",
+      "family": "TimePicker",
+      "category": "form",
+      "publicEntry": "TimePicker",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/time-picker.md",
+      "contract": "contracts/components/TimePicker.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/TimePicker/TimePicker.tsx",
+          "line": 94
+        },
+        "support": [
+          "src/components/TimePicker/index.ts"
+        ],
+        "styles": [
+          "src/components/TimePicker/time-picker.module.less"
+        ],
+        "tests": [
+          "src/components/TimePicker/TimePicker.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandStyles.pickerTrigger",
+          "IslandOverlayOrder.Modal"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "picker",
+        "focus"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/time_picker/TimePicker.kt",
+        "symbol": "TimePicker",
+        "previewSymbol": "TimePickerPreview"
+      },
+      "demo": {
+        "route": "components/time-picker",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/time_picker/TimePickerDemo.kt",
+        "screenSymbol": "TimePickerDemo"
+      },
+      "demoAcceptance": "组合含秒和省略秒等格式、小时/分钟/秒步长、清空、受控 open、错误和警告。",
+      "visualAcceptance": "时间列可滚动并对齐已选项，确认和清空分别回传格式化值与空值。快速关闭再打开会取消旧退出，触发器恢复焦点。"
+    },
+    {
+      "order": 18,
+      "id": "form",
+      "family": "Form",
+      "category": "form",
+      "publicEntry": "Form",
+      "aliases": [
+        "useForm",
+        "Form.useForm"
+      ],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/form.md",
+      "contract": "contracts/components/Form.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Form/Form.tsx",
+          "line": 149
+        },
+        "support": [
+          "src/components/Form/index.ts",
+          "src/components/Form/useForm.ts",
+          "src/components/Form/context.ts",
+          "src/components/Form/types.ts",
+          "src/components/Form/validators.ts"
+        ],
+        "styles": [
+          "src/components/Form/Form.module.less"
+        ],
+        "tests": [
+          "src/components/Form/Form.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@error-color",
+          "@success-color",
+          "@warning-color"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [
+        "交付可复用表单状态与上下文。公开入口分期落位，Form.Provider 和 FormItem 后续接入同一状态。"
+      ],
+      "motionPresets": [
+        "feedback",
+        "focus"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/form/Form.kt",
+        "symbol": "Form",
+        "previewSymbol": "FormPreview"
+      },
+      "demo": {
+        "route": "components/form",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/form/FormDemo.kt",
+        "screenSymbol": "FormDemo"
+      },
+      "demoAcceptance": "展示空表单容器、已注入表单实例、初值、提交、重置、布局以及简化自定义测试字段。",
+      "visualAcceptance": "在同内容初值重复传入时保留编辑，校验成功/失败与异步过期结果分离，提交与重置得到一致事件。此卡同时落实 rememberFormState 的稳定状态契约。"
+    },
+    {
+      "order": 19,
+      "id": "form-provider",
+      "family": "Form",
+      "category": "form",
+      "publicEntry": "Form.Provider",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/form-provider.md",
+      "contract": "contracts/components/FormProvider.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Form/Form.tsx",
+          "line": 190
+        },
+        "support": [
+          "src/components/Form/index.ts",
+          "src/components/Form/context.ts",
+          "src/components/Form/types.ts"
+        ],
+        "styles": [
+          "src/components/Form/Form.module.less"
+        ],
+        "tests": [
+          "src/components/Form/Form.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@error-color",
+          "@success-color",
+          "@warning-color"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "form",
+          "kind": "compose-reuse",
+          "note": "共享由 Form 任务交付的表单状态与上下文。",
+          "source": {
+            "path": "src/components/Form/Form.tsx",
+            "line": 168
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/form_provider/FormProvider.kt",
+        "symbol": "FormProvider",
+        "previewSymbol": "FormProviderPreview"
+      },
+      "demo": {
+        "route": "components/form-provider",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/form_provider/FormProviderDemo.kt",
+        "screenSymbol": "FormProviderDemo"
+      },
+      "demoAcceptance": "两个提供器同时存在，嵌套提供器接入不同表单实例，放入最小读取上下文的演示内容。",
+      "visualAcceptance": "验证局部实例切换、嵌套作用域与退出后的恢复，检查 vertical、left、middle 等来源默认值。容器自身无可见边框或进入动效，读屏访问实际子槽。"
+    },
+    {
+      "order": 20,
+      "id": "form-item",
+      "family": "Form",
+      "category": "form",
+      "publicEntry": "FormItem",
+      "aliases": [
+        "Form.Item"
+      ],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/form-item.md",
+      "contract": "contracts/components/Form.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Form/FormItem.tsx",
+          "line": 36
+        },
+        "support": [
+          "src/components/Form/index.ts",
+          "src/components/Form/context.ts",
+          "src/components/Form/types.ts",
+          "src/components/Form/validators.ts"
+        ],
+        "styles": [
+          "src/components/Form/Form.module.less"
+        ],
+        "tests": [
+          "src/components/Form/Form.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@error-color",
+          "@success-color",
+          "@warning-color"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "form",
+          "kind": "compose-reuse",
+          "note": "字段读取表单的存储与验证协定。React 的 Form.Item 静态挂载只负责导出别名。",
+          "source": {
+            "path": "src/components/Form/FormItem.tsx",
+            "line": 60
+          }
+        },
+        {
+          "task": "form-provider",
+          "kind": "acceptance",
+          "note": "任务 APK 验收两种作用域。单次运行只要求某一个宿主。",
+          "source": {
+            "path": "src/components/Form/FormItem.tsx",
+            "line": 62
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "feedback",
+        "focus"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/form_item/FormItem.kt",
+        "symbol": "FormItem",
+        "previewSymbol": "FormItemPreview"
+      },
+      "demo": {
+        "route": "components/form-item",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/form_item/FormItemDemo.kt",
+        "screenSymbol": "FormItemDemo"
+      },
+      "demoAcceptance": "在 Form 和 FormProvider 两种宿主里演示 Input 和 Switch 绑定、错误文本、依赖校验、noStyle、hidden。",
+      "visualAcceptance": "外部值、归一化、嵌套 NamePath 与子控件事件落在同一表单。检查动态注册、隐藏与离开作用域，旧校验不得覆盖最新输入，错误文本可访问。"
+    },
+    {
+      "order": 21,
+      "id": "collapse",
+      "family": "Collapse",
+      "category": "feedback",
+      "publicEntry": "Collapse",
+      "aliases": [],
+      "sample": "建立测量驱动的开合、布局与焦点参照",
+      "status": "built",
+      "task": "contracts/tasks/collapse.md",
+      "contract": "contracts/components/Collapse.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Collapse/Collapse.tsx",
+          "line": 20
+        },
+        "support": [
+          "src/components/Collapse/index.ts"
+        ],
+        "styles": [
+          "src/components/Collapse/collapse.module.less"
+        ],
+        "tests": [
+          "src/components/Collapse/Collapse.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-border-radius-base",
+          "--animal-border-width",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-spacing-lg",
+          "--animal-spacing-md",
+          "--animal-spacing-sm",
+          "--animal-spacing-xl",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandIconSize.collapseFish"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "expand"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/collapse/Collapse.kt",
+        "symbol": "Collapse",
+        "previewSymbol": "CollapsePreview"
+      },
+      "demo": {
+        "route": "components/collapse",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/collapse/CollapseDemo.kt",
+        "screenSymbol": "CollapseDemo"
+      },
+      "demoAcceptance": "展示短和长答案、默认开闭、disabled、可聚焦答案，以及改变内容高度的操作。",
+      "visualAcceptance": "按住慢放后做连续开合。高度从当前帧反向，图标和内边距独立使用对应时序。收起时移除不可见焦点，标题展开语义保留。"
+    },
+    {
+      "order": 22,
+      "id": "badge",
+      "family": "Badge",
+      "category": "feedback",
+      "publicEntry": "Badge",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/badge.md",
+      "contract": "contracts/components/Badge.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Badge/Badge.tsx",
+          "line": 63
+        },
+        "support": [
+          "src/components/Badge/index.ts"
+        ],
+        "styles": [
+          "src/components/Badge/badge.module.less"
+        ],
+        "tests": [
+          "src/components/Badge/Badge.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-shadow-sm"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "badge"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/badge/Badge.kt",
+        "symbol": "Badge",
+        "previewSymbol": "BadgePreview"
+      },
+      "demo": {
+        "route": "components/badge",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/badge/BadgeDemo.kt",
+        "screenSymbol": "BadgeDemo"
+      },
+      "demoAcceptance": "遍历有无锚点、圆点、0/showZero、99/100、size 及配色。",
+      "visualAcceptance": "锚点右上叠放与独立模式分别测尺寸。显示事件触发 250ms 缩放，关闭动画直接可见。数字溢出格式和读屏描述一致。"
+    },
+    {
+      "order": 23,
+      "id": "no-data",
+      "family": "NoData",
+      "category": "feedback",
+      "publicEntry": "NoData",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/no-data.md",
+      "contract": "contracts/components/NoData.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/NoData/NoData.tsx",
+          "line": 43
+        },
+        "support": [
+          "src/components/NoData/index.ts"
+        ],
+        "styles": [
+          "src/components/NoData/no-data.module.less"
+        ],
+        "tests": [
+          "src/components/NoData/NoData.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/no_data/NoData.kt",
+        "symbol": "NoData",
+        "previewSymbol": "NoDataPreview"
+      },
+      "demo": {
+        "route": "components/no-data",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/no_data/NoDataDemo.kt",
+        "screenSymbol": "NoDataDemo"
+      },
+      "demoAcceptance": "空态尺寸、带边框、图标、标题、描述和附加操作，加入长描述。",
+      "visualAcceptance": "验证默认和替换插槽、窄屏换行及键盘能到达附加操作。无额外动画时状态立即更新。"
+    },
+    {
+      "order": 24,
+      "id": "loading",
+      "family": "Loading",
+      "category": "feedback",
+      "publicEntry": "Loading",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/loading.md",
+      "contract": "contracts/components/Loading.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Loading/Loading.tsx",
+          "line": 14
+        },
+        "support": [
+          "src/components/Loading/index.ts",
+          "src/components/Loading/types.ts",
+          "src/components/Loading/Sailboat.tsx"
+        ],
+        "styles": [
+          "src/components/Loading/loading.module.less",
+          "src/components/Loading/sailboat.module.less"
+        ],
+        "tests": [
+          "src/components/Loading/Loading.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [
+          "--animal-loading-mask-duration",
+          "--animal-loading-mask-r",
+          "--animal-sailboat-wave-scroll"
+        ],
+        "styles": [
+          "IslandOverlayOrder.Loading"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "loading"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/loading/Loading.kt",
+        "symbol": "Loading",
+        "previewSymbol": "LoadingPreview"
+      },
+      "demo": {
+        "route": "components/loading",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/loading/LoadingDemo.kt",
+        "screenSymbol": "LoadingDemo"
+      },
+      "demoAcceptance": "雪、船、圆形揭示、活动时延、退场时长与 zIndex。提供快速重开按钮。",
+      "visualAcceptance": "初始 active 不露背后内容，延迟前取消不闪，退场中重开不卸载现遮罩。循环减少后保留静态可读场景，宿主仍可控。"
+    },
+    {
+      "order": 25,
+      "id": "skeleton",
+      "family": "Skeleton",
+      "category": "feedback",
+      "publicEntry": "Skeleton",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/skeleton.md",
+      "contract": "contracts/components/Skeleton.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 40
+        },
+        "support": [
+          "src/components/Skeleton/index.ts"
+        ],
+        "styles": [
+          "src/components/Skeleton/skeleton.module.less"
+        ],
+        "tests": [
+          "src/components/Skeleton/Skeleton.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [
+        "交付内部占位表面，负责静态/流光和裁剪。三种骨架子入口通过该表面复用。"
+      ],
+      "motionPresets": [
+        "shimmer"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/skeleton/Skeleton.kt",
+        "symbol": "Skeleton",
+        "previewSymbol": "SkeletonPreview"
+      },
+      "demo": {
+        "route": "components/skeleton",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/skeleton/SkeletonDemo.kt",
+        "screenSymbol": "SkeletonDemo"
+      },
+      "demoAcceptance": "text、circle、rect、paragraph，切换 rows、宽度覆盖、children、loading 和 active。",
+      "visualAcceptance": "对照 1.6s 流光及占位尺寸。loading=false 有 children 时切回内容，空 children 按源规则处理，样式先后保持，关闭动画保留占位。"
+    },
+    {
+      "order": 26,
+      "id": "skeleton-button",
+      "family": "Skeleton",
+      "category": "feedback",
+      "publicEntry": "SkeletonButton",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/skeleton-button.md",
+      "contract": "contracts/components/Skeleton.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 133
+        },
+        "support": [
+          "src/components/Skeleton/index.ts"
+        ],
+        "styles": [
+          "src/components/Skeleton/skeleton.module.less"
+        ],
+        "tests": [
+          "src/components/Skeleton/Skeleton.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "skeleton",
+          "kind": "compose-reuse",
+          "note": "复用 Skeleton 任务交付的骨架表面、遮罩及循环。尺寸仍来自本入口。",
+          "source": {
+            "path": "src/components/Skeleton/Skeleton.tsx",
+            "line": 137
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "shimmer"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/skeleton_button/SkeletonButton.kt",
+        "symbol": "SkeletonButton",
+        "previewSymbol": "SkeletonButtonPreview"
+      },
+      "demo": {
+        "route": "components/skeleton-button",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/skeleton_button/SkeletonButtonDemo.kt",
+        "screenSymbol": "SkeletonButtonDemo"
+      },
+      "demoAcceptance": "三档尺寸和 active 切换，与实际按钮原始占位轮廓并列。",
+      "visualAcceptance": "按源对照 80×32、100×45、130×48dp 和圆角。复用 Skeleton 流光，装饰不抢焦点、允许尺寸覆盖。"
+    },
+    {
+      "order": 27,
+      "id": "skeleton-input",
+      "family": "Skeleton",
+      "category": "feedback",
+      "publicEntry": "SkeletonInput",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/skeleton-input.md",
+      "contract": "contracts/components/Skeleton.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 162
+        },
+        "support": [
+          "src/components/Skeleton/index.ts"
+        ],
+        "styles": [
+          "src/components/Skeleton/skeleton.module.less"
+        ],
+        "tests": [
+          "src/components/Skeleton/Skeleton.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "skeleton",
+          "kind": "compose-reuse",
+          "note": "复用 Skeleton 任务交付的骨架表面、遮罩及循环。尺寸仍来自本入口。",
+          "source": {
+            "path": "src/components/Skeleton/Skeleton.tsx",
+            "line": 163
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "shimmer"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/skeleton_input/SkeletonInput.kt",
+        "symbol": "SkeletonInput",
+        "previewSymbol": "SkeletonInputPreview"
+      },
+      "demo": {
+        "route": "components/skeleton-input",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/skeleton_input/SkeletonInputDemo.kt",
+        "screenSymbol": "SkeletonInputDemo"
+      },
+      "demoAcceptance": "三档尺寸、active 切换和外层约束，窄容器验证裁切。",
+      "visualAcceptance": "按源对照 160×32、200×40、240×48dp 和圆角，关闭运动时保持形状及布局。"
+    },
+    {
+      "order": 28,
+      "id": "skeleton-avatar",
+      "family": "Skeleton",
+      "category": "feedback",
+      "publicEntry": "SkeletonAvatar",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/skeleton-avatar.md",
+      "contract": "contracts/components/Skeleton.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 192
+        },
+        "support": [
+          "src/components/Skeleton/index.ts"
+        ],
+        "styles": [
+          "src/components/Skeleton/skeleton.module.less"
+        ],
+        "tests": [
+          "src/components/Skeleton/Skeleton.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "skeleton",
+          "kind": "compose-reuse",
+          "note": "复用 Skeleton 任务交付的骨架表面、遮罩及循环。尺寸仍来自本入口。",
+          "source": {
+            "path": "src/components/Skeleton/Skeleton.tsx",
+            "line": 199
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "shimmer"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/skeleton_avatar/SkeletonAvatar.kt",
+        "symbol": "SkeletonAvatar",
+        "previewSymbol": "SkeletonAvatarPreview"
+      },
+      "demo": {
+        "route": "components/skeleton-avatar",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/skeleton_avatar/SkeletonAvatarDemo.kt",
+        "screenSymbol": "SkeletonAvatarDemo"
+      },
+      "demoAcceptance": "三种尺寸、圆形/方形、active 和局部样式覆盖并列。",
+      "visualAcceptance": "32/44/56dp 轮廓及方形角半径 12dp。复用流光，验证所有模式下无装饰焦点。"
+    },
+    {
+      "order": 29,
+      "id": "progress",
+      "family": "Progress",
+      "category": "feedback",
+      "publicEntry": "Progress",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/progress.md",
+      "contract": "contracts/components/Progress.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Progress/Progress.tsx",
+          "line": 24
+        },
+        "support": [
+          "src/components/Progress/index.ts"
+        ],
+        "styles": [
+          "src/components/Progress/progress.module.less"
+        ],
+        "tests": [
+          "src/components/Progress/Progress.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandStyles.progressFill"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [
+        {
+          "id": "wave",
+          "owner": "divider",
+          "description": "共享波层相位与绘制",
+          "source": {
+            "path": "src/components/Progress/Progress.tsx",
+            "line": 3
+          }
+        },
+        {
+          "id": "scene-assets",
+          "owner": "background",
+          "description": "场景图映射",
+          "source": {
+            "path": "src/components/Progress/Progress.tsx",
+            "line": 6
+          }
+        }
+      ],
+      "infrastructure": [],
+      "motionPresets": [
+        "progress",
+        "wave"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/progress/Progress.kt",
+        "symbol": "Progress",
+        "previewSymbol": "ProgressPreview"
+      },
+      "demo": {
+        "route": "components/progress",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/progress/ProgressDemo.kt",
+        "screenSymbol": "ProgressDemo"
+      },
+      "demoAcceptance": "显示三档高度、渐变与场景填充、波浪选项、格式化和可变 duration。",
+      "visualAcceptance": "0→73→25→100 连续调整时从当前宽度反向，边界钳制和完成切色正确。波浪只在允许范围播放，读屏获取目标进度。"
+    },
+    {
+      "order": 30,
+      "id": "tooltip",
+      "family": "Tooltip",
+      "category": "feedback",
+      "publicEntry": "Tooltip",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/tooltip.md",
+      "contract": "contracts/components/Tooltip.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Tooltip/Tooltip.tsx",
+          "line": 71
+        },
+        "support": [
+          "src/components/Tooltip/index.ts"
+        ],
+        "styles": [
+          "src/components/Tooltip/tooltip.module.less"
+        ],
+        "tests": [
+          "src/components/Tooltip/Tooltip.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [
+          "@border-radius-sm",
+          "@border-width",
+          "@font-family",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-base"
+        ],
+        "localCss": [],
+        "styles": [
+          "IslandIconSize.tooltipArrow",
+          "IslandIconSize.islandTooltipArrow",
+          "IslandOverlayOrder.AnchoredHint"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "tooltip"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tooltip/Tooltip.kt",
+        "symbol": "Tooltip",
+        "previewSymbol": "TooltipPreview"
+      },
+      "demo": {
+        "route": "components/tooltip",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/tooltip/TooltipDemo.kt",
+        "screenSymbol": "TooltipDemo"
+      },
+      "demoAcceptance": "default/island、多锚点方向、hover、click 和窄屏长 CJK 提示。",
+      "visualAcceptance": "测试目标移入提示再移出、延迟取消、键盘发现、点触关闭。文字正常测量，箭头位置与 250ms 过渡匹配。"
+    },
+    {
+      "order": 31,
+      "id": "notification",
+      "family": "Notification",
+      "category": "feedback",
+      "publicEntry": "Notification",
+      "aliases": [
+        "notificationOpen",
+        "notificationDestroy",
+        "NOTIFICATION_DEFAULT_DURATION"
+      ],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/notification.md",
+      "contract": "contracts/components/Notification.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Notification/NotificationPortal.tsx",
+          "line": 181
+        },
+        "support": [
+          "src/components/Notification/index.ts",
+          "src/components/Notification/Notification.tsx",
+          "src/components/Notification/types.ts"
+        ],
+        "styles": [
+          "src/components/Notification/notification.module.less"
+        ],
+        "tests": [
+          "src/components/Notification/Notification.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.Notification"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "notice",
+        "hover"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/notification/Notification.kt",
+        "symbol": "Notification",
+        "previewSymbol": "NotificationPreview"
+      },
+      "demo": {
+        "route": "components/notification",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/notification/NotificationDemo.kt",
+        "screenSymbol": "NotificationDemo"
+      },
+      "demoAcceptance": "按六个位置和四种状态触发，覆盖同 key 更新、duration=0、destroy 单条/全部、自定义按钮。",
+      "visualAcceptance": "250ms 进退场方向正确，hover 暂停，过期计时不可移除当前通知。onClose 计数、alert/status 和批量关闭按契约验证。"
+    },
+    {
+      "order": 32,
+      "id": "tabs",
+      "family": "Tabs",
+      "category": "navigation",
+      "publicEntry": "Tabs",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/tabs.md",
+      "contract": "contracts/components/Tabs.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Tabs/Tabs.tsx",
+          "line": 24
+        },
+        "support": [
+          "src/components/Tabs/index.ts"
+        ],
+        "styles": [
+          "src/components/Tabs/tabs.module.less"
+        ],
+        "tests": [
+          "src/components/Tabs/Tabs.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-font-size-base",
+          "--animal-line-height-base",
+          "--animal-text-color-secondary"
+        ],
+        "less": [
+          "@bg-color",
+          "@border-color-light",
+          "@border-radius-lg",
+          "@border-width",
+          "@font-family",
+          "@font-size-base",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-color-light",
+          "@spacing-lg",
+          "@spacing-sm",
+          "@spacing-xl",
+          "@spacing-xs",
+          "@text-color"
+        ],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "page",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tabs/Tabs.kt",
+        "symbol": "Tabs",
+        "previewSymbol": "TabsPreview"
+      },
+      "demo": {
+        "route": "components/tabs",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/tabs/TabsDemo.kt",
+        "screenSymbol": "TabsDemo"
+      },
+      "demoAcceptance": "多个含禁用项和自定义内容的标签，受控/默认、leafAnimation、shadow 与长文本。",
+      "visualAcceptance": "测试键盘导航和禁用项跳过。快速换页无旧内容抢焦点，叶片和面板动画独立，关闭运动后即时切页。"
+    },
+    {
+      "order": 33,
+      "id": "pagination",
+      "family": "Pagination",
+      "category": "navigation",
+      "publicEntry": "Pagination",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/pagination.md",
+      "contract": "contracts/components/Pagination.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Pagination/Pagination.tsx",
+          "line": 187
+        },
+        "support": [
+          "src/components/Pagination/index.ts"
+        ],
+        "styles": [
+          "src/components/Pagination/pagination.module.less"
+        ],
+        "tests": [
+          "src/components/Pagination/Pagination.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.PaginationOptions"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "press",
+        "dropdown",
+        "game-cursor"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/pagination/Pagination.kt",
+        "symbol": "Pagination",
+        "previewSymbol": "PaginationPreview"
+      },
+      "demo": {
+        "route": "components/pagination",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/pagination/PaginationDemo.kt",
+        "screenSymbol": "PaginationDemo"
+      },
+      "demoAcceptance": "多页、边界、每页条数、showQuickJumper、showTotal、两种状态控制、禁用。",
+      "visualAcceptance": "页号改变、页大小和总量联动夹紧。键盘可操作规格浮层和跳页，菜单入场及游戏装饰切换不妨碍事件。"
+    },
+    {
+      "order": 34,
+      "id": "back-top",
+      "family": "BackTop",
+      "category": "navigation",
+      "publicEntry": "BackTop",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/back-top.md",
+      "contract": "contracts/components/BackTop.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/BackTop/BackTop.tsx",
+          "line": 21
+        },
+        "support": [
+          "src/components/BackTop/index.ts"
+        ],
+        "styles": [
+          "src/components/BackTop/back-top.module.less"
+        ],
+        "tests": [
+          "src/components/BackTop/BackTop.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.Modal"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "scroll",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/back_top/BackTop.kt",
+        "symbol": "BackTop",
+        "previewSymbol": "BackTopPreview"
+      },
+      "demo": {
+        "route": "components/back-top",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/back_top/BackTopDemo.kt",
+        "screenSymbol": "BackTopDemo"
+      },
+      "demoAcceptance": "页面滚动与指定滚动容器两种目标，切换阈值和 duration。",
+      "visualAcceptance": "超过阈值后火箭出现，触发 300ms 缓动。滚动中手势接管、快速连点、减少动画直接到顶，焦点与读屏目标正确。"
+    },
+    {
+      "order": 35,
+      "id": "avatar",
+      "family": "Avatar",
+      "category": "data",
+      "publicEntry": "Avatar",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/avatar.md",
+      "contract": "contracts/components/Avatar.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 42
+        },
+        "support": [
+          "src/components/Avatar/index.ts"
+        ],
+        "styles": [
+          "src/components/Avatar/avatar.module.less"
+        ],
+        "tests": [
+          "src/components/Avatar/Avatar.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-primary-color",
+          "--animal-primary-color-bg"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/avatar/Avatar.kt",
+        "symbol": "Avatar",
+        "previewSymbol": "AvatarPreview"
+      },
+      "demo": {
+        "route": "components/avatar",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/avatar/AvatarDemo.kt",
+        "screenSymbol": "AvatarDemo"
+      },
+      "demoAcceptance": "普通图片、本地失败场景、文本和图标回退、圆方形、字号和尺寸组合。",
+      "visualAcceptance": "onError 返回 false 保留来源策略，默认回退，换源复位。文字适应边界，按 alt 和替代文本检查读屏。"
+    },
+    {
+      "order": 36,
+      "id": "avatar-group",
+      "family": "Avatar",
+      "category": "data",
+      "publicEntry": "AvatarGroup",
+      "aliases": [
+        "Avatar.Group"
+      ],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/avatar-group.md",
+      "contract": "contracts/components/Avatar.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 157
+        },
+        "support": [
+          "src/components/Avatar/index.ts"
+        ],
+        "styles": [
+          "src/components/Avatar/avatar.module.less"
+        ],
+        "tests": [
+          "src/components/Avatar/Avatar.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-primary-color",
+          "--animal-primary-color-bg"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "avatar",
+          "kind": "compose-reuse",
+          "note": "组级覆盖、尺寸/轮廓和 Demo 使用 Avatar。Compose 共享其样式解析。",
+          "source": {
+            "path": "src/components/Avatar/Avatar.tsx",
+            "line": 178
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/avatar_group/AvatarGroup.kt",
+        "symbol": "AvatarGroup",
+        "previewSymbol": "AvatarGroupPreview"
+      },
+      "demo": {
+        "route": "components/avatar-group",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/avatar_group/AvatarGroupDemo.kt",
+        "screenSymbol": "AvatarGroupDemo"
+      },
+      "demoAcceptance": "多个 Avatar 的有序叠放、maxCount、间距、组级 size/shape 及子级显式覆盖。",
+      "visualAcceptance": "组级默认只传给未指定子级，保留顺序。溢出 +N 和 2dp 轮廓保持。组占位与独立头像命名均可读。"
+    },
+    {
+      "order": 37,
+      "id": "tag",
+      "family": "Tag",
+      "category": "data",
+      "publicEntry": "Tag",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/tag.md",
+      "contract": "contracts/components/Tag.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Tag/Tag.tsx",
+          "line": 66
+        },
+        "support": [
+          "src/components/Tag/index.ts"
+        ],
+        "styles": [
+          "src/components/Tag/tag.module.less"
+        ],
+        "tests": [
+          "src/components/Tag/Tag.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [
+          "--animal-focus-yellow"
+        ],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "hover",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tag/Tag.kt",
+        "symbol": "Tag",
+        "previewSymbol": "TagPreview"
+      },
+      "demo": {
+        "route": "components/tag",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/tag/TagDemo.kt",
+        "screenSymbol": "TagDemo"
+      },
+      "demoAcceptance": "多个 variant、色系、尺寸、可关闭/可点击、禁用及长文本。",
+      "visualAcceptance": "关闭操作不串发标签点击，禁用阻止两类操作，键盘可独立激活。hover 与 pressed CSS 视觉反馈按变体验收。"
+    },
+    {
+      "order": 38,
+      "id": "code-block",
+      "family": "CodeBlock",
+      "category": "data",
+      "publicEntry": "CodeBlock",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/code-block.md",
+      "contract": "contracts/components/CodeBlock.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/CodeBlock/CodeBlock.tsx",
+          "line": 204
+        },
+        "support": [
+          "src/components/CodeBlock/index.ts"
+        ],
+        "styles": [
+          "src/components/CodeBlock/code-block.module.less"
+        ],
+        "tests": [
+          "src/components/CodeBlock/CodeBlock.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "feedback"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/code_block/CodeBlock.kt",
+        "symbol": "CodeBlock",
+        "previewSymbol": "CodeBlockPreview"
+      },
+      "demo": {
+        "route": "components/code-block",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/code_block/CodeBlockDemo.kt",
+        "screenSymbol": "CodeBlockDemo"
+      },
+      "demoAcceptance": "代码片段高亮、长行、复制开启/关闭、剪贴板成功和失败。",
+      "visualAcceptance": "保留缩进与可滚动长行，复制结果和 2s 提示按当前事件更新。快速重复复制取消过期提示，保留复制按钮语义。"
+    },
+    {
+      "order": 39,
+      "id": "time",
+      "family": "Time",
+      "category": "data",
+      "publicEntry": "Time",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/time.md",
+      "contract": "contracts/components/Time.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Time/Time.tsx",
+          "line": 37
+        },
+        "support": [
+          "src/components/Time/index.ts"
+        ],
+        "styles": [
+          "src/components/Time/time.module.less"
+        ],
+        "tests": [
+          "src/components/Time/Time.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-font-size-sm",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-bg",
+          "--animal-shadow-sm",
+          "--animal-spacing-md",
+          "--animal-spacing-xs",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [
+          "--animal-time-color"
+        ],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "clock"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/time/Time.kt",
+        "symbol": "Time",
+        "previewSymbol": "TimePreview"
+      },
+      "demo": {
+        "route": "components/time",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/time/TimeDemo.kt",
+        "screenSymbol": "TimeDemo"
+      },
+      "demoAcceptance": "固定演示时钟辅助比对日期/星期、locale、布局变体、分隔符。",
+      "visualAcceptance": "进入使用 slow，分隔符 1s 阶跃闪烁，时钟业务值持续更新。关闭运动后保留稳定分隔及读屏文本。"
+    },
+    {
+      "order": 40,
+      "id": "countdown",
+      "family": "Countdown",
+      "category": "data",
+      "publicEntry": "Countdown",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/countdown.md",
+      "contract": "contracts/components/Countdown.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Countdown/Countdown.tsx",
+          "line": 145
+        },
+        "support": [
+          "src/components/Countdown/index.ts",
+          "src/components/Countdown/motion.ts"
+        ],
+        "styles": [
+          "src/components/Countdown/countdown.module.less"
+        ],
+        "tests": [
+          "src/components/Countdown/Countdown.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [
+          "--animal-countdown-reminder-color"
+        ],
+        "styles": [
+          "IslandBreakpoints.narrowViewportMax"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "count",
+        "shake"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/countdown/Countdown.kt",
+        "symbol": "Countdown",
+        "previewSymbol": "CountdownPreview"
+      },
+      "demo": {
+        "route": "components/countdown",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/countdown/CountdownDemo.kt",
+        "screenSymbol": "CountdownDemo"
+      },
+      "demoAcceptance": "剩余时间、format、前缀、提醒阈值、普通/紧急 shake 及变更目标。",
+      "visualAcceptance": "实时进度与帧分离，数字滚动可更新目标。跨阈值进入 1000/650ms 抖动，减少运动只保留语义与色彩，onFinish 每轮一次。"
+    },
+    {
+      "order": 41,
+      "id": "count-up",
+      "family": "CountUp",
+      "category": "data",
+      "publicEntry": "CountUp",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/count-up.md",
+      "contract": "contracts/components/CountUp.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 118
+        },
+        "support": [
+          "src/components/CountUp/index.ts"
+        ],
+        "styles": [
+          "src/components/CountUp/count-up.module.less"
+        ],
+        "tests": [
+          "src/components/CountUp/CountUp.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "count"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/count_up/CountUp.kt",
+        "symbol": "CountUp",
+        "previewSymbol": "CountUpPreview"
+      },
+      "demo": {
+        "route": "components/count-up",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/count_up/CountUpDemo.kt",
+        "screenSymbol": "CountUpDemo"
+      },
+      "demoAcceptance": "不同 start/end、小数/分隔符、渐进方向、更新节流、自定义 formatter/easing、回调与 celebrate。",
+      "visualAcceptance": "重播和改目标取消旧轮次，默认 2s，duration=0 可立即到终点，逐帧事件与完成庆祝分离，关闭运动保持最终值和读屏文本。"
+    },
+    {
+      "order": 42,
+      "id": "image",
+      "family": "Image",
+      "category": "data",
+      "publicEntry": "Image",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/image.md",
+      "contract": "contracts/components/Image.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Image/Image.tsx",
+          "line": 52
+        },
+        "support": [
+          "src/components/Image/index.ts",
+          "src/internal/scrollLock.ts"
+        ],
+        "styles": [
+          "src/components/Image/image.module.less"
+        ],
+        "tests": [
+          "src/components/Image/Image.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.Modal"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [
+        {
+          "id": "overlay-host",
+          "owner": "image",
+          "description": "浮层宿主与背景滚动拦截",
+          "source": {
+            "path": "src/components/Image/Image.tsx",
+            "line": 5
+          }
+        }
+      ],
+      "infrastructure": [
+        "用 Image 预览首次验收共享浮层的返回键、焦点归还与背景滚动拦截。Drawer、Modal 和 Upload 复用。"
+      ],
+      "motionPresets": [
+        "preview",
+        "hover"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/image/Image.kt",
+        "symbol": "Image",
+        "previewSymbol": "ImagePreview"
+      },
+      "demo": {
+        "route": "components/image",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/image/ImageDemo.kt",
+        "screenSymbol": "ImageDemo"
+      },
+      "demoAcceptance": "默认、stamp、多个颜色、加载/失败、宽高比、lazy、preview 开关与可访问替代文字。",
+      "visualAcceptance": "打开、关闭、切图和返回键后焦点恢复，预览方向、遮罩、齿孔与缩放通过对照。首次建立共享浮层宿主和滚动拦截契约。"
+    },
+    {
+      "order": 43,
+      "id": "calendar",
+      "family": "Calendar",
+      "category": "data",
+      "publicEntry": "Calendar",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/calendar.md",
+      "contract": "contracts/components/Calendar.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Calendar/Calendar.tsx",
+          "line": 258
+        },
+        "support": [
+          "src/components/Calendar/index.ts"
+        ],
+        "styles": [
+          "src/components/Calendar/calendar.module.less"
+        ],
+        "tests": [
+          "src/components/Calendar/Calendar.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-font-family"
+        ],
+        "less": [],
+        "localCss": [
+          "--animal-calendar-accent",
+          "--animal-calendar-accent-soft",
+          "--animal-calendar-accent-tint",
+          "--animal-calendar-bar-height",
+          "--animal-calendar-bar-left",
+          "--animal-calendar-bar-top",
+          "--animal-calendar-bar-width",
+          "--animal-calendar-cell-height",
+          "--animal-calendar-col-width",
+          "--animal-calendar-header-height",
+          "--animal-calendar-number-size",
+          "--animal-calendar-row-height",
+          "--animal-calendar-scale"
+        ],
+        "styles": []
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "calendar",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/calendar/Calendar.kt",
+        "symbol": "Calendar",
+        "previewSymbol": "CalendarPreview"
+      },
+      "demo": {
+        "route": "components/calendar",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/calendar/CalendarDemo.kt",
+        "screenSymbol": "CalendarDemo"
+      },
+      "demoAcceptance": "按今日、跨月、受控值、受控面板、事件选择与范围拖曳切换。",
+      "visualAcceptance": "七列轨道与跨日事件可裁切，日和导航反馈按 150ms。拖曳取消不会提交范围，键盘和读屏可辨识当前日期与已选择状态。"
+    },
+    {
+      "order": 44,
+      "id": "table",
+      "family": "Table",
+      "category": "data",
+      "publicEntry": "Table",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/table.md",
+      "contract": "contracts/components/Table.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Table/Table.tsx",
+          "line": 35
+        },
+        "support": [
+          "src/components/Table/index.ts"
+        ],
+        "styles": [
+          "src/components/Table/table.module.less"
+        ],
+        "tests": [
+          "src/components/Table/Table.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": []
+      },
+      "prerequisites": [
+        {
+          "task": "pagination",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Table/Table.tsx",
+            "line": 2
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "spin",
+        "instant"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/table/Table.kt",
+        "symbol": "Table",
+        "previewSymbol": "TablePreview"
+      },
+      "demo": {
+        "route": "components/table",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/table/TableDemo.kt",
+        "screenSymbol": "TableDemo"
+      },
+      "demoAcceptance": "横竖超限、列宽、空态、加载、条纹、表头、rowKey/onRow，以及独立 Pagination 组合。",
+      "visualAcceptance": "多次换页后 key 与行事件不串，横纵滚动可达，loading 旋转与空态分离，键盘能到达每行可操作区。"
+    },
+    {
+      "order": 45,
+      "id": "chart",
+      "family": "Chart",
+      "category": "data",
+      "publicEntry": "Chart",
+      "aliases": [],
+      "sample": "建立容器响应、Canvas 绘制、数据语义和密集输入参照",
+      "status": "built",
+      "task": "contracts/tasks/chart.md",
+      "contract": "contracts/components/Chart.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Chart/Chart.tsx",
+          "line": 33
+        },
+        "support": [
+          "src/components/Chart/index.ts",
+          "src/components/Chart/Cartesian.tsx",
+          "src/components/Chart/Polar.tsx",
+          "src/components/Chart/Specialty.tsx",
+          "src/components/Chart/geometry.ts",
+          "src/components/Chart/interaction.ts",
+          "src/components/Chart/ChartTooltip.tsx",
+          "src/components/Chart/types.ts"
+        ],
+        "styles": [
+          "src/components/Chart/chart.module.less"
+        ],
+        "tests": [
+          "src/components/Chart/Chart.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-primary-color",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandBreakpoints.narrowViewportMax"
+        ]
+      },
+      "prerequisites": [
+        {
+          "task": "no-data",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Chart/Chart.tsx",
+            "line": 3
+          }
+        },
+        {
+          "task": "button",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Chart/Chart.tsx",
+            "line": 4
+          }
+        }
+      ],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "chart",
+        "tooltip"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/chart/Chart.kt",
+        "symbol": "Chart",
+        "previewSymbol": "ChartPreview"
+      },
+      "demo": {
+        "route": "components/chart",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/chart/ChartDemo.kt",
+        "screenSymbol": "ChartDemo"
+      },
+      "demoAcceptance": "19 种 ChartType 均有独立样本，一张演示页令 width 切到窄容器，提供隐藏图例、数据点锁定、空态、加载、animated。",
+      "visualAcceptance": "核对 4.0.2 的窄地图及刻度裁切、长标签、K 线上涨配色和单边轴范围。动画仅改变展示，不重算业务数据。密集输入和换系列不能产生陈旧命中、提示或回调。"
+    },
+    {
+      "order": 46,
+      "id": "drawer",
+      "family": "Drawer",
+      "category": "composite",
+      "publicEntry": "Drawer",
+      "aliases": [],
+      "sample": "建立景深、模态宿主、手势打断与焦点归还参照",
+      "status": "built",
+      "task": "contracts/tasks/drawer.md",
+      "contract": "contracts/components/Drawer.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Drawer/Drawer.tsx",
+          "line": 64
+        },
+        "support": [
+          "src/components/Drawer/index.ts"
+        ],
+        "styles": [
+          "src/components/Drawer/drawer.module.less"
+        ],
+        "tests": [
+          "src/components/Drawer/Drawer.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.DrawerPanel"
+        ]
+      },
+      "prerequisites": [
+        {
+          "task": "cursor",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Drawer/Drawer.tsx",
+            "line": 3
+          }
+        }
+      ],
+      "sharedPrerequisites": [
+        {
+          "id": "overlay-host",
+          "owner": "image",
+          "description": "浮层宿主与背景滚动拦截",
+          "source": {
+            "path": "src/components/Drawer/Drawer.tsx",
+            "line": 4
+          }
+        }
+      ],
+      "infrastructure": [],
+      "motionPresets": [
+        "drawer",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/drawer/Drawer.kt",
+        "symbol": "Drawer",
+        "previewSymbol": "DrawerPreview"
+      },
+      "demo": {
+        "route": "components/drawer",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/drawer/DrawerDemo.kt",
+        "screenSymbol": "DrawerDemo"
+      },
+      "demoAcceptance": "四个 placement、标题与 footer、maskClosable、pushBackground、开关及内容滚动，配合可聚焦触发器。",
+      "visualAcceptance": "360ms 开合反向从当前帧延续，关闭即停止面板拦截与焦点。验证多弹层下背景缩放、滚动恢复、返回、焦点归还和系统动画缩放。"
+    },
+    {
+      "order": 47,
+      "id": "modal",
+      "family": "Modal",
+      "category": "composite",
+      "publicEntry": "Modal",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/modal.md",
+      "contract": "contracts/components/Modal.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Modal/Modal.tsx",
+          "line": 67
+        },
+        "support": [
+          "src/components/Modal/index.ts"
+        ],
+        "styles": [
+          "src/components/Modal/modal.module.less"
+        ],
+        "tests": [
+          "src/components/Modal/Modal.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-mask-bg"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.Modal"
+        ]
+      },
+      "prerequisites": [
+        {
+          "task": "button",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Modal/Modal.tsx",
+            "line": 3
+          }
+        },
+        {
+          "task": "cursor",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Modal/Modal.tsx",
+            "line": 4
+          }
+        },
+        {
+          "task": "typewriter",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Modal/Modal.tsx",
+            "line": 5
+          }
+        }
+      ],
+      "sharedPrerequisites": [
+        {
+          "id": "overlay-host",
+          "owner": "image",
+          "description": "浮层宿主与背景滚动拦截",
+          "source": {
+            "path": "src/components/Modal/Modal.tsx",
+            "line": 6
+          }
+        }
+      ],
+      "infrastructure": [],
+      "motionPresets": [
+        "modal",
+        "typing"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/modal/Modal.kt",
+        "symbol": "Modal",
+        "previewSymbol": "ModalPreview"
+      },
+      "demo": {
+        "route": "components/modal",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/modal/ModalDemo.kt",
+        "screenSymbol": "ModalDemo"
+      },
+      "demoAcceptance": "default/game、遮罩关闭、防遮罩关闭、默认/自定义/无 footer、typewriter 重播和长内容。",
+      "visualAcceptance": "分别验收 250ms 遮罩与 300ms 缩放，关闭立即卸载。可逆动效不改变 Modal 的卸载语义，恢复焦点和原页面滚动。"
+    },
+    {
+      "order": 48,
+      "id": "carousel",
+      "family": "Carousel",
+      "category": "composite",
+      "publicEntry": "Carousel",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/carousel.md",
+      "contract": "contracts/components/Carousel.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Carousel/Carousel.tsx",
+          "line": 29
+        },
+        "support": [
+          "src/components/Carousel/index.ts"
+        ],
+        "styles": [
+          "src/components/Carousel/carousel.module.less"
+        ],
+        "tests": [
+          "src/components/Carousel/Carousel.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-shadow-sm",
+          "--animal-text-color"
+        ],
+        "less": [],
+        "localCss": [],
+        "styles": [
+          "IslandBreakpoints.narrowViewportMax"
+        ]
+      },
+      "prerequisites": [],
+      "sharedPrerequisites": [],
+      "infrastructure": [],
+      "motionPresets": [
+        "page",
+        "press"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/carousel/Carousel.kt",
+        "symbol": "Carousel",
+        "previewSymbol": "CarouselPreview"
+      },
+      "demo": {
+        "route": "components/carousel",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/carousel/CarouselDemo.kt",
+        "screenSymbol": "CarouselDemo"
+      },
+      "demoAcceptance": "空、单、多页，受控/默认索引，loop、自动播放、暂停、箭头、圆点和滑动/键盘。",
+      "visualAcceptance": "按高度和快切验证叠层裁切，手势接管当前目标，旧轮播计时不会改写最新页。减少运动保留手动换页。"
+    },
+    {
+      "order": 49,
+      "id": "upload",
+      "family": "Upload",
+      "category": "composite",
+      "publicEntry": "Upload",
+      "aliases": [],
+      "sample": null,
+      "status": "built",
+      "task": "contracts/tasks/upload.md",
+      "contract": "contracts/components/Upload.md",
+      "sources": {
+        "entry": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 199
+        },
+        "support": [
+          "src/components/Upload/index.ts"
+        ],
+        "styles": [
+          "src/components/Upload/upload.module.less"
+        ],
+        "tests": [
+          "src/components/Upload/Upload.test.tsx"
+        ]
+      },
+      "tokens": {
+        "runtime": [
+          "--animal-primary-color"
+        ],
+        "less": [
+          "@focus-yellow"
+        ],
+        "localCss": [],
+        "styles": [
+          "IslandOverlayOrder.Modal",
+          "IslandUploadStyles"
+        ]
+      },
+      "prerequisites": [
+        {
+          "task": "progress",
+          "kind": "upstream-runtime",
+          "source": {
+            "path": "src/components/Upload/Upload.tsx",
+            "line": 3
+          }
+        }
+      ],
+      "sharedPrerequisites": [
+        {
+          "id": "wave",
+          "owner": "divider",
+          "description": "共享波层相位与绘制",
+          "source": {
+            "path": "src/components/Upload/Upload.tsx",
+            "line": 5
+          }
+        },
+        {
+          "id": "overlay-host",
+          "owner": "image",
+          "description": "浮层宿主与背景滚动拦截",
+          "source": {
+            "path": "src/components/Upload/Upload.tsx",
+            "line": 6
+          }
+        }
+      ],
+      "infrastructure": [],
+      "motionPresets": [
+        "loading",
+        "progress",
+        "wave",
+        "spin",
+        "preview",
+        "list"
+      ],
+      "compose": {
+        "file": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/upload/Upload.kt",
+        "symbol": "Upload",
+        "previewSymbol": "UploadPreview"
+      },
+      "demo": {
+        "route": "components/upload",
+        "file": "app/src/main/kotlin/io/github/animalisland/compose/gallery/demos/upload/UploadDemo.kt",
+        "screenSymbol": "UploadDemo"
+      },
+      "demoAcceptance": "文字列表和图片卡、拖放或平台选择器、限制、受控文件列表，模拟进度支持重放。可用系统文件选择器向设备内 HTTP 接收器发送 multipart 请求，演示上传成功、HTTP 422、预览和删除。",
+      "visualAcceptance": "前置校验、同 uid 更新、删除后迟到回调与超量事件按契约。Progress 与波浪实际可触发，失败与删除可读，预览共享浮层保持焦点和返回行为。"
+    }
+  ]
+}

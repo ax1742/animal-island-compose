@@ -1,0 +1,23 @@
+<!-- Naive Icons 1.17.0 (MIT). See assets/licenses. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#F4A6A4" android:pathData="M9.0,24.0 a15.0,15.0 0,1 0,30.0,0 a15.0,15.0 0,1 0,-30.0,0 Z" android:strokeColor="#2A2A2A" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#FFFFFF" android:pathData="M18.0,24.0 a6.0,6.0 0,1 0,12.0,0 a6.0,6.0 0,1 0,-12.0,0 Z" android:strokeColor="#2A2A2A" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <group android:rotation="25" android:pivotX="19.3" android:pivotY="14.6">
+        <path android:fillColor="#E76F51" android:pathData="M18.3,12.8 H20.3 a1.8,1.8 0,0 1,1.8,1.8 V14.600000000000001 a1.8,1.8 0,0 1,-1.8,1.8 H18.3 a1.8,1.8 0,0 1,-1.8,-1.8 V14.600000000000001 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+    <group android:rotation="-20" android:pivotX="28.4" android:pivotY="14.3">
+        <path android:fillColor="#2A9D8F" android:pathData="M27.400000000000002,12.5 H29.400000000000002 a1.8,1.8 0,0 1,1.8,1.8 V14.3 a1.8,1.8 0,0 1,-1.8,1.8 H27.400000000000002 a1.8,1.8 0,0 1,-1.8,-1.8 V14.3 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+    <group android:rotation="45" android:pivotX="34" android:pivotY="20">
+        <path android:fillColor="#264653" android:pathData="M33.0,18.2 H35.0 a1.8,1.8 0,0 1,1.8,1.8 V20.0 a1.8,1.8 0,0 1,-1.8,1.8 H33.0 a1.8,1.8 0,0 1,-1.8,-1.8 V20.0 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+    <group android:rotation="-35" android:pivotX="13.6" android:pivotY="22.8">
+        <path android:fillColor="#588157" android:pathData="M12.600000000000001,21.0 H14.599999999999998 a1.8,1.8 0,0 1,1.8,1.8 V22.8 a1.8,1.8 0,0 1,-1.8,1.8 H12.600000000000001 a1.8,1.8 0,0 1,-1.8,-1.8 V22.8 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+    <group android:rotation="15" android:pivotX="31.9" android:pivotY="30.9">
+        <path android:fillColor="#2A9D8F" android:pathData="M30.900000000000002,29.1 H32.900000000000006 a1.8,1.8 0,0 1,1.8,1.8 V30.900000000000002 a1.8,1.8 0,0 1,-1.8,1.8 H30.900000000000002 a1.8,1.8 0,0 1,-1.8,-1.8 V30.900000000000002 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+    <group android:rotation="60" android:pivotX="18.5" android:pivotY="32.8">
+        <path android:fillColor="#264653" android:pathData="M17.5,31.0 H19.499999999999996 a1.8,1.8 0,0 1,1.8,1.8 V32.800000000000004 a1.8,1.8 0,0 1,-1.8,1.8 H17.5 a1.8,1.8 0,0 1,-1.8,-1.8 V32.8 a1.8,1.8 0,0 1,1.8,-1.8 Z" />
+    </group>
+</vector>

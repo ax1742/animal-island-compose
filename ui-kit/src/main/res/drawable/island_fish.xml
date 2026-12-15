@@ -1,0 +1,8 @@
+<!-- Naive Icons 1.17.0 (MIT). See assets/licenses. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="48dp" android:height="48dp" android:viewportWidth="48" android:viewportHeight="48">
+    <path android:fillColor="#2A9D8F" android:pathData="M6 24 C 8 14 22 10 30 14 C 38 18 38 30 30 34 C 22 38 8 34 6 24 Z" android:strokeColor="#2A2A2A" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#E76F51" android:pathData="M30 24 L42 14 L42 34 Z" android:strokeColor="#2A2A2A" android:strokeWidth="3.5" android:strokeLineCap="round" android:strokeLineJoin="round" />
+    <path android:fillColor="#2A2A2A" android:pathData="M9.9,22.0 a4.1,4.1 0,1 0,8.2,0 a4.1,4.1 0,1 0,-8.2,0 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M12.1,22.0 a1.9,1.9 0,1 0,3.8,0 a1.9,1.9 0,1 0,-3.8,0 Z" />
+    <path android:fillColor="#2A2A2A" android:pathData="M12.95,22.0 a1.05,1.05 0,1 0,2.1,0 a1.05,1.05 0,1 0,-2.1,0 Z" />
+</vector>

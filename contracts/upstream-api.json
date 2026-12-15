@@ -1,0 +1,2263 @@
+{
+  "upstream": {
+    "version": "4.0.2",
+    "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853"
+  },
+  "components": {
+    "Button": {
+      "exports": [
+        {
+          "name": "Button",
+          "typeOnly": false
+        },
+        {
+          "name": "ButtonProps",
+          "typeOnly": true
+        },
+        {
+          "name": "ButtonType",
+          "typeOnly": true
+        },
+        {
+          "name": "ButtonSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "ButtonType": {
+          "path": "src/components/Button/Button.tsx",
+          "line": 5,
+          "declaration": "export type ButtonType = 'primary' | 'default' | 'dashed' | 'text' | 'link';"
+        },
+        "ButtonSize": {
+          "path": "src/components/Button/Button.tsx",
+          "line": 6,
+          "declaration": "export type ButtonSize = 'small' | 'middle' | 'large';"
+        },
+        "ButtonHTMLType": {
+          "path": "src/components/Button/Button.tsx",
+          "line": 7,
+          "declaration": "export type ButtonHTMLType = 'submit' | 'reset' | 'button';"
+        },
+        "ButtonProps": {
+          "path": "src/components/Button/Button.tsx",
+          "line": 9,
+          "declaration": "export interface ButtonProps extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, 'type'> {\n    /** 按钮类型 */\n    type?: ButtonType;\n    /** 按钮尺寸 */\n    size?: ButtonSize;\n    /** 是否危险按钮 */\n    danger?: boolean;\n    /** 是否幽灵按钮（透明背景） */\n    ghost?: boolean;\n    /** 是否块级按钮 */\n    block?: boolean;\n    /** 加载状态 */\n    loading?: boolean;\n    /** 禁用状态 */\n    disabled?: boolean;\n    /** 图标 */\n    icon?: React.ReactNode;\n    /** 原生 button type */\n    htmlType?: ButtonHTMLType;\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Button": {
+          "type": "'default'",
+          "size": "'middle'",
+          "danger": "false",
+          "ghost": "false",
+          "block": "false",
+          "loading": "false",
+          "disabled": "false",
+          "htmlType": "'button'"
+        }
+      }
+    },
+    "Input": {
+      "exports": [
+        {
+          "name": "Input",
+          "typeOnly": false
+        },
+        {
+          "name": "InputProps",
+          "typeOnly": true
+        },
+        {
+          "name": "InputSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "InputSize": {
+          "path": "src/components/Input/Input.tsx",
+          "line": 4,
+          "declaration": "export type InputSize = 'small' | 'middle' | 'large';"
+        },
+        "InputProps": {
+          "path": "src/components/Input/Input.tsx",
+          "line": 6,
+          "declaration": "export interface InputProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'size' | 'prefix'> {\n    /** 输入框尺寸 */\n    size?: InputSize;\n    /** 前缀图标 */\n    prefix?: React.ReactNode;\n    /** 后缀图标 */\n    suffix?: React.ReactNode;\n    /** 允许清除 */\n    allowClear?: boolean;\n    /** 错误状态 */\n    status?: 'error' | 'warning';\n    /** 是否显示阴影 */\n    shadow?: boolean;\n    /** 值变化回调 */\n    onChange?: React.ChangeEventHandler<HTMLInputElement>;\n    /** 清除回调 */\n    onClear?: () => void;\n    /** 清除按钮的无障碍标签，默认\"清除\" */\n    clearAriaLabel?: string;\n}"
+        }
+      },
+      "defaults": {
+        "Input": {
+          "size": "'middle'",
+          "allowClear": "false",
+          "shadow": "false",
+          "disabled": "false",
+          "clearAriaLabel": "'清除'"
+        }
+      }
+    },
+    "Switch": {
+      "exports": [
+        {
+          "name": "Switch",
+          "typeOnly": false
+        },
+        {
+          "name": "SwitchProps",
+          "typeOnly": true
+        },
+        {
+          "name": "SwitchSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "SwitchSize": {
+          "path": "src/components/Switch/Switch.tsx",
+          "line": 4,
+          "declaration": "export type SwitchSize = 'small' | 'default';"
+        },
+        "SwitchProps": {
+          "path": "src/components/Switch/Switch.tsx",
+          "line": 6,
+          "declaration": "export interface SwitchProps {\n    /** 是否选中（受控） */\n    checked?: boolean;\n    /** 默认是否选中 */\n    defaultChecked?: boolean;\n    /** 尺寸 */\n    size?: SwitchSize;\n    /** 禁用 */\n    disabled?: boolean;\n    /** 加载状态 */\n    loading?: boolean;\n    /** 选中时文案 */\n    checkedChildren?: React.ReactNode;\n    /** 未选中时文案 */\n    unCheckedChildren?: React.ReactNode;\n    /** 变化回调 */\n    onChange?: (checked: boolean) => void;\n    className?: string;\n    /** 无障碍标签（无可见 label 时使用） */\n    'aria-label'?: string;\n    /** 关联外部可见 label 的 id */\n    'aria-labelledby'?: string;\n}"
+        }
+      },
+      "defaults": {
+        "Switch": {
+          "defaultChecked": "false",
+          "size": "'default'",
+          "disabled": "false",
+          "loading": "false"
+        }
+      }
+    },
+    "Modal": {
+      "exports": [
+        {
+          "name": "Modal",
+          "typeOnly": false
+        },
+        {
+          "name": "ModalProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "ModalVariant": {
+          "path": "src/components/Modal/Modal.tsx",
+          "line": 37,
+          "declaration": "export type ModalVariant = 'default' | 'game';"
+        },
+        "ModalProps": {
+          "path": "src/components/Modal/Modal.tsx",
+          "line": 39,
+          "declaration": "export interface ModalProps {\n    /** 是否可见 */\n    open: boolean;\n    /** 弹窗类型: default 常规圆角矩形, game 异形自然外框。默认 default */\n    variant?: ModalVariant;\n    /** 标题 */\n    title?: React.ReactNode;\n    /** 宽度 */\n    width?: number | string;\n    /** 点击遮罩关闭 */\n    maskClosable?: boolean;\n    /** 底部按钮区域 */\n    footer?: React.ReactNode | null;\n    /** 关闭回调 */\n    onClose?: () => void;\n    /** 确认回调 */\n    onOk?: () => void;\n    /** 自定义内容 */\n    children?: React.ReactNode;\n    className?: string;\n    /** 打字机每字间隔 (ms), 默认 80 */\n    typeSpeed?: number;\n    /** 是否启用打字机效果, 默认 true */\n    typewriter?: boolean;\n    /** 遮罩层自定义样式 */\n    maskStyle?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Modal": {
+          "variant": "'game'",
+          "width": "520",
+          "maskClosable": "true",
+          "typeSpeed": "80",
+          "typewriter": "true"
+        }
+      }
+    },
+    "Drawer": {
+      "exports": [
+        {
+          "name": "Drawer",
+          "typeOnly": false
+        },
+        {
+          "name": "DrawerProps",
+          "typeOnly": true
+        },
+        {
+          "name": "DrawerPlacement",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "DrawerPlacement": {
+          "path": "src/components/Drawer/Drawer.tsx",
+          "line": 26,
+          "declaration": "export type DrawerPlacement = 'left' | 'right' | 'top' | 'bottom';"
+        },
+        "DrawerProps": {
+          "path": "src/components/Drawer/Drawer.tsx",
+          "line": 28,
+          "declaration": "export interface DrawerProps {\n    /** 是否可见 */\n    open: boolean;\n    /** 标题 */\n    title?: React.ReactNode;\n    /** 弹出位置，默认 'right' */\n    placement?: DrawerPlacement;\n    /** 宽度（left / right 时生效），默认 378 */\n    width?: number | string;\n    /** 高度（top / bottom 时生效），默认 300 */\n    height?: number | string;\n    /** 点击遮罩关闭，默认 true */\n    maskClosable?: boolean;\n    /** 背景下沉景深效果，默认 true */\n    pushBackground?: boolean;\n    /** 底部区域，传 null 或不传则不渲染 */\n    footer?: React.ReactNode | null;\n    /** 关闭回调 */\n    onClose?: () => void;\n    /** 自定义内容 */\n    children?: React.ReactNode;\n    className?: string;\n    /** 遮罩层自定义样式 */\n    maskStyle?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Drawer": {
+          "placement": "'right'",
+          "width": "378",
+          "height": "300",
+          "maskClosable": "true",
+          "pushBackground": "true"
+        }
+      }
+    },
+    "Card": {
+      "exports": [
+        {
+          "name": "Card",
+          "typeOnly": false
+        },
+        {
+          "name": "CardProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CardType",
+          "typeOnly": true
+        },
+        {
+          "name": "CardColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CardType": {
+          "path": "src/components/Card/Card.tsx",
+          "line": 4,
+          "declaration": "export type CardType = 'default' | 'dashed';"
+        },
+        "CardColor": {
+          "path": "src/components/Card/Card.tsx",
+          "line": 6,
+          "declaration": "export type CardColor =\n    | 'default'\n    | 'app-pink'\n    | 'purple'\n    | 'app-blue'\n    | 'app-yellow'\n    | 'app-orange'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-red'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "CardPattern": {
+          "path": "src/components/Card/Card.tsx",
+          "line": 21,
+          "declaration": "export type CardPattern =\n    | 'none'\n    | 'default'\n    | 'app-pink'\n    | 'purple'\n    | 'app-blue'\n    | 'app-yellow'\n    | 'app-orange'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-red'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "CardProps": {
+          "path": "src/components/Card/Card.tsx",
+          "line": 37,
+          "declaration": "export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {\n    /** 卡片类型 */\n    type?: CardType;\n    /** 背景颜色类型 */\n    color?: CardColor;\n    /** 背景花纹类型 */\n    pattern?: CardPattern;\n    /**\n     * 是否启用 hover 效果(光标 pointer + translateY -2px)。\n     * 默认 `false`(只读卡片):无 hover、无 cursor 变化。\n     * 设为 `true` 开启(可点击卡片 / 列表项等交互场景)。\n     * @default false\n     */\n    hoverable?: boolean;\n    /** 自定义内容 */\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Card": {
+          "type": "'default'",
+          "color": "'default'",
+          "pattern": "'none'",
+          "hoverable": "false"
+        }
+      }
+    },
+    "Footer": {
+      "exports": [
+        {
+          "name": "Footer",
+          "typeOnly": false
+        },
+        {
+          "name": "FooterProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "FooterProps": {
+          "path": "src/components/Footer/Footer.tsx",
+          "line": 5,
+          "declaration": "export interface FooterProps {\n    /** 版权文案，默认 `All Rights Reserved.` */\n    text?: string;\n    /** 年份，默认取当前年份（动态获取） */\n    year?: number;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Footer": {
+          "text": "'All Rights Reserved.'"
+        }
+      }
+    },
+    "Collapse": {
+      "exports": [
+        {
+          "name": "Collapse",
+          "typeOnly": false
+        },
+        {
+          "name": "CollapseProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CollapseProps": {
+          "path": "src/components/Collapse/Collapse.tsx",
+          "line": 5,
+          "declaration": "export interface CollapseProps {\n    /** 问题标题 */\n    question: React.ReactNode;\n    /** 答案内容 */\n    answer: React.ReactNode;\n    /** 是否默认展开 */\n    defaultExpanded?: boolean;\n    /** 是否禁用 */\n    disabled?: boolean;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Collapse": {
+          "defaultExpanded": "false",
+          "disabled": "false"
+        }
+      }
+    },
+    "Cursor": {
+      "exports": [
+        {
+          "name": "Cursor",
+          "typeOnly": false
+        },
+        {
+          "name": "CursorProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CursorType",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CursorType": {
+          "path": "src/components/Cursor/Cursor.tsx",
+          "line": 4,
+          "declaration": "export type CursorType = 'default' | 'raindrop';"
+        },
+        "CursorProps": {
+          "path": "src/components/Cursor/Cursor.tsx",
+          "line": 6,
+          "declaration": "export interface CursorProps {\n    /** 子元素 */\n    children?: React.ReactNode;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n    /**\n     * 光标风格，默认 `'default'`。\n     * - `default`：手指箭头\n     * - `raindrop`：蓝色雨滴\n     */\n    type?: CursorType;\n    /**\n     * 是否对所有后代元素强制覆盖光标。默认 `true`。\n     * - `true`：全覆盖，所有后代（含 a/button 等交互元素）统一使用自定义光标\n     * - `false`：仅容器自身设置自定义光标，交互元素保留 `pointer`、文本输入保留 `text`、禁用态保留 `not-allowed`\n     */\n    forceAll?: boolean;\n}"
+        }
+      },
+      "defaults": {
+        "Cursor": {
+          "type": "'default'",
+          "forceAll": "true"
+        }
+      }
+    },
+    "Divider": {
+      "exports": [
+        {
+          "name": "Divider",
+          "typeOnly": false
+        },
+        {
+          "name": "DividerProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "DividerType": {
+          "path": "src/components/Divider/Divider.tsx",
+          "line": 6,
+          "declaration": "export type DividerType = 'dashed-brown' | 'thin' | 'hairline' | 'wave-yellow' | 'squiggle' | 'ocean-wave';"
+        },
+        "DividerProps": {
+          "path": "src/components/Divider/Divider.tsx",
+          "line": 8,
+          "declaration": "export interface DividerProps {\n    /** 分隔线类型（type 与 icon 二选一，icon 优先） */\n    type?: DividerType;\n    /** 是否播放海浪动画，仅 type=\"ocean-wave\" 生效，默认 true */\n    animated?: boolean;\n    /** 传入图标元素（来自 naive-icons，如 `<FishIcon size={24} />`）；传入时渲染「图标 + 连接线」循环相连的装饰分割线，铺满整行 */\n    icon?: React.ReactNode;\n    /** 图标大小（px），同 Icon 默认 24 */\n    iconSize?: number;\n    /** 图标间距（px），即相邻图标之间的连接线长度，默认 8（紧密相连） */\n    iconGap?: number;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Divider": {
+          "type": "'dashed-brown'",
+          "animated": "true",
+          "iconSize": "24",
+          "iconGap": "8"
+        }
+      }
+    },
+    "Background": {
+      "exports": [
+        {
+          "name": "Background",
+          "typeOnly": false
+        },
+        {
+          "name": "BackgroundProps",
+          "typeOnly": true
+        },
+        {
+          "name": "BackgroundType",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "BackgroundType": {
+          "path": "src/components/Background/Background.tsx",
+          "line": 14,
+          "declaration": "export type BackgroundType =\n    | 'default'\n    | 'grid'\n    | 'dots-dark-green'\n    | 'sprinkles'\n    | 'sweet-corner'\n    | 'coffee-break'\n    | 'dots-pink'\n    | 'dots-purple'\n    | 'dots-blue'\n    | 'dots-yellow'\n    | 'dots-orange'\n    | 'dots-teal'\n    | 'dots-green'\n    | 'dots-red'\n    | 'dots-lime-green'\n    | 'dots-yellow-green'\n    | 'dots-brown'\n    | 'dots-warm-peach-pink'\n    | 'dots-gray';"
+        },
+        "BackgroundProps": {
+          "path": "src/components/Background/Background.tsx",
+          "line": 40,
+          "declaration": "export interface BackgroundProps extends React.HTMLAttributes<HTMLDivElement> {\n    /** 背景图案类型（dots-* 底色与 Card pattern-* 系列一致），默认奶油色波点 */\n    type?: BackgroundType;\n    /** 子内容，渲染在图案背景之上 */\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Background": {
+          "type": "'default'"
+        }
+      }
+    },
+    "Typewriter": {
+      "exports": [
+        {
+          "name": "Typewriter",
+          "typeOnly": false
+        },
+        {
+          "name": "TypewriterProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TypewriterProps": {
+          "path": "src/components/Typewriter/Typewriter.tsx",
+          "line": 3,
+          "declaration": "export interface TypewriterProps {\n    /** 需要逐字显示的内容，支持 ReactNode，保留原有元素结构/换行/样式 */\n    children?: React.ReactNode;\n    /** 每字间隔 (ms), 默认 90 */\n    speed?: number;\n    /**\n     * 外部触发重新播放。值变化即重启动画。\n     * 常见用法是把弹窗的 open 次数或一个递增的 key 传进来。\n     */\n    trigger?: unknown;\n    /** 是否自动从头开始播放，默认 true；设为 false 可直接显示全部 */\n    autoPlay?: boolean;\n    /** 播放完成回调 */\n    onDone?: () => void;\n}"
+        }
+      },
+      "defaults": {
+        "Typewriter": {
+          "speed": "90",
+          "autoPlay": "true"
+        }
+      }
+    },
+    "Scrollbar": {
+      "exports": [
+        {
+          "name": "Scrollbar",
+          "typeOnly": false
+        },
+        {
+          "name": "ScrollbarProps",
+          "typeOnly": true
+        },
+        {
+          "name": "ScrollbarDirection",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "ScrollbarDirection": {
+          "path": "src/components/Scrollbar/Scrollbar.tsx",
+          "line": 5,
+          "declaration": "export type ScrollbarDirection = 'vertical' | 'horizontal' | 'both';"
+        },
+        "ScrollbarProps": {
+          "path": "src/components/Scrollbar/Scrollbar.tsx",
+          "line": 7,
+          "declaration": "export interface ScrollbarProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'children'> {\n    /** 容器高度，数字按 px 处理，垂直滚动时最常用 */\n    height?: number | string;\n    /** 容器最大高度 */\n    maxHeight?: number | string;\n    /** 容器宽度，数字按 px 处理，水平滚动时最常用 */\n    width?: number | string;\n    /** 容器最大宽度 */\n    maxWidth?: number | string;\n    /** 滚动方向，默认 vertical；另一条轴会被裁掉而不是留着第二条滚动条 */\n    direction?: ScrollbarDirection;\n    /** 滑块颜色，默认取次级文字色；传 CSS 变量可跟随主题换肤 */\n    thumbColor?: string;\n    /** 滑块粗细（px），默认 8 —— 比系统经典滚动条更细；0 隐藏滚动条（内容仍可滚动），负数按 0 处理 */\n    thumbSize?: number;\n    /** 是否显示轨道底色，默认 false（仅滑块可见） */\n    showTrack?: boolean;\n    /** 滚动区域内容 */\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Scrollbar": {
+          "direction": "'vertical'",
+          "thumbSize": "DEFAULT_THUMB_SIZE",
+          "showTrack": "false"
+        }
+      }
+    },
+    "Select": {
+      "exports": [
+        {
+          "name": "Select",
+          "typeOnly": false
+        },
+        {
+          "name": "SelectProps",
+          "typeOnly": true
+        },
+        {
+          "name": "SelectOption",
+          "typeOnly": true
+        },
+        {
+          "name": "SelectVariant",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "SelectOption": {
+          "path": "src/components/Select/Select.tsx",
+          "line": 5,
+          "declaration": "export type SelectOption = {\n    key: string;\n    label: string;\n};"
+        },
+        "SelectVariant": {
+          "path": "src/components/Select/Select.tsx",
+          "line": 10,
+          "declaration": "export type SelectVariant = 'default' | 'game';"
+        },
+        "SelectProps": {
+          "path": "src/components/Select/Select.tsx",
+          "line": 12,
+          "declaration": "export interface SelectProps {\n    options: SelectOption[];\n    /** 受控值；不传时使用 defaultValue / 内部状态 */\n    value?: string;\n    /** 值变化回调（选择、清空） */\n    onChange?: (key: string) => void;\n    /** 非受控初始值 */\n    defaultValue?: string;\n    placeholder?: string;\n    disabled?: boolean;\n    /** 下拉弹出方式：default 常规正下方展开（空间不足翻到正上方）；game 贴触发区侧边弹出 */\n    variant?: SelectVariant;\n    /** 允许一键清空当前选中值 */\n    allowClear?: boolean;\n    /** 清空后的回调 */\n    onClear?: () => void;\n    /** 清除按钮的无障碍标签，默认\"清除\" */\n    clearAriaLabel?: string;\n    /** 允许在触发区内输入关键字过滤选项 */\n    showSearch?: boolean;\n    /** 过滤规则：true 按 optionFilterProp 匹配、false 不过滤、传函数则自行判定 */\n    filterOption?: boolean | ((inputValue: string, option: SelectOption) => boolean);\n    /** filterOption 为 true 时参与匹配的字段，默认 'label' */\n    optionFilterProp?: 'key' | 'label';\n    /** 搜索词变化回调 */\n    onSearch?: (value: string) => void;\n    /** 无匹配选项时展示的内容，默认\"暂无数据\" */\n    notFoundContent?: React.ReactNode;\n    /** 对外暴露的无障碍标签（无可见 label 时使用） */\n    'aria-label'?: string;\n    /** 关联外部可见 label 的 id */\n    'aria-labelledby'?: string;\n    /** 额外类名，作用于根节点 */\n    className?: string;\n    /** 根节点行内样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Select": {
+          "defaultValue": "''",
+          "placeholder": "'请选择'",
+          "disabled": "false",
+          "variant": "'default'",
+          "allowClear": "false",
+          "clearAriaLabel": "'清除'",
+          "showSearch": "false",
+          "filterOption": "true",
+          "optionFilterProp": "'label'",
+          "notFoundContent": "'暂无数据'"
+        }
+      }
+    },
+    "DatePicker": {
+      "exports": [
+        {
+          "name": "DatePicker",
+          "typeOnly": false
+        },
+        {
+          "name": "DatePickerProps",
+          "typeOnly": true
+        },
+        {
+          "name": "DatePickerSize",
+          "typeOnly": true
+        },
+        {
+          "name": "DatePickerStatus",
+          "typeOnly": true
+        },
+        {
+          "name": "DatePickerValue",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "DatePickerSize": {
+          "path": "src/components/DatePicker/DatePicker.tsx",
+          "line": 9,
+          "declaration": "export type DatePickerSize = 'small' | 'middle' | 'large';"
+        },
+        "DatePickerStatus": {
+          "path": "src/components/DatePicker/DatePicker.tsx",
+          "line": 11,
+          "declaration": "export type DatePickerStatus = 'error' | 'warning';"
+        },
+        "DatePickerValue": {
+          "path": "src/components/DatePicker/DatePicker.tsx",
+          "line": 14,
+          "declaration": "export type DatePickerValue = string | [string, string] | null;"
+        },
+        "DatePickerProps": {
+          "path": "src/components/DatePicker/DatePicker.tsx",
+          "line": 16,
+          "declaration": "export interface DatePickerProps {\n    /** 范围选择模式：联动选择开始日期与结束日期 */\n    range?: boolean;\n    /** 选择粒度：date 选择日期（YYYY-MM-DD），month 选择月份（YYYY-MM），面板直接打开月份网格 */\n    picker?: 'date' | 'month';\n    /** 当前选中值（受控）；日期模式为 YYYY-MM-DD，范围模式为 [开始, 结束]，清空为 null */\n    value?: DatePickerValue;\n    /** 默认选中值（非受控）；日期模式为 YYYY-MM-DD，范围模式为 [开始, 结束] */\n    defaultValue?: string | [string, string];\n    /** 值变化回调；日期模式返回 YYYY-MM-DD，范围模式返回 [开始, 结束]，清空返回 null */\n    onChange?: (value: DatePickerValue) => void;\n    /** 占位文本 */\n    placeholder?: string;\n    /** 是否禁用 */\n    disabled?: boolean;\n    /** 是否允许一键清空 */\n    allowClear?: boolean;\n    /** 尺寸 */\n    size?: DatePickerSize;\n    /** 校验状态 */\n    status?: DatePickerStatus;\n    /** 展示格式，占位符支持 dayjs 核心 token（YYYY / MM / DD / M / D / HH / mm / ss / ddd 等），默认 YYYY-MM-DD */\n    format?: string;\n    /** 禁用日期判断函数，返回 true 的日期不可选 */\n    disabledDate?: (date: Date) => boolean;\n    /** 受控展开状态 */\n    open?: boolean;\n    /** 展开状态变化回调 */\n    onOpenChange?: (open: boolean) => void;\n    /** 面板底部是否显示「今天」快捷按钮 */\n    showToday?: boolean;\n    /** 对外暴露的无障碍标签（无可见 label 时使用） */\n    'aria-label'?: string;\n    /** 关联外部可见 label 的 id */\n    'aria-labelledby'?: string;\n    /** 额外类名 */\n    className?: string;\n    /** 行内样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "DatePicker": {
+          "range": "false",
+          "picker": "'date'",
+          "placeholder": "'请选择日期'",
+          "disabled": "false",
+          "allowClear": "false",
+          "size": "'middle'",
+          "format": "picker === 'month' ? 'YYYY-MM' : 'YYYY-MM-DD'",
+          "showToday": "true"
+        }
+      }
+    },
+    "TimePicker": {
+      "exports": [
+        {
+          "name": "TimePicker",
+          "typeOnly": false
+        },
+        {
+          "name": "TimePickerProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TimePickerSize",
+          "typeOnly": true
+        },
+        {
+          "name": "TimePickerStatus",
+          "typeOnly": true
+        },
+        {
+          "name": "TimePart",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TimePickerSize": {
+          "path": "src/components/TimePicker/TimePicker.tsx",
+          "line": 9,
+          "declaration": "export type TimePickerSize = 'small' | 'middle' | 'large';"
+        },
+        "TimePickerStatus": {
+          "path": "src/components/TimePicker/TimePicker.tsx",
+          "line": 11,
+          "declaration": "export type TimePickerStatus = 'error' | 'warning';"
+        },
+        "TimePart": {
+          "path": "src/components/TimePicker/TimePicker.tsx",
+          "line": 14,
+          "declaration": "export type TimePart = { h: number; m: number; s: number };"
+        },
+        "TimePickerProps": {
+          "path": "src/components/TimePicker/TimePicker.tsx",
+          "line": 16,
+          "declaration": "export interface TimePickerProps {\n    /** 当前选中时间（受控），格式 HH:mm:ss；清空态传 null */\n    value?: string | null;\n    /** 默认选中时间（非受控），格式 HH:mm:ss */\n    defaultValue?: string;\n    /** 值变化回调，清空时返回 null */\n    onChange?: (value: string | null) => void;\n    /** 占位文本 */\n    placeholder?: string;\n    /** 是否禁用 */\n    disabled?: boolean;\n    /** 是否允许一键清空 */\n    allowClear?: boolean;\n    /** 尺寸 */\n    size?: TimePickerSize;\n    /** 校验状态 */\n    status?: TimePickerStatus;\n    /** 展示格式，支持 dayjs 核心时间 token（HH / mm / ss / h / A 等），默认 HH:mm:ss；包含 ss 时面板显示秒列。\n     *  时间值不带日期，请不要使用日期 token —— 它们会渲染内部锚点日期。 */\n    format?: string;\n    /** 小时步进（默认 1） */\n    hourStep?: number;\n    /** 分钟步进（默认 1） */\n    minuteStep?: number;\n    /** 秒步进（默认 1） */\n    secondStep?: number;\n    /** 受控展开状态 */\n    open?: boolean;\n    /** 展开状态变化回调 */\n    onOpenChange?: (open: boolean) => void;\n    /** 对外暴露的无障碍标签（无可见 label 时使用） */\n    'aria-label'?: string;\n    /** 关联外部可见 label 的 id */\n    'aria-labelledby'?: string;\n    /** 额外类名 */\n    className?: string;\n    /** 行内样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "TimePicker": {
+          "placeholder": "'请选择时间'",
+          "disabled": "false",
+          "allowClear": "false",
+          "size": "'middle'",
+          "format": "'HH:mm:ss'",
+          "hourStep": "1",
+          "minuteStep": "1",
+          "secondStep": "1"
+        }
+      }
+    },
+    "Calendar": {
+      "exports": [
+        {
+          "name": "Calendar",
+          "typeOnly": false
+        },
+        {
+          "name": "CalendarProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CalendarEvent",
+          "typeOnly": true
+        },
+        {
+          "name": "CalendarColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CalendarColor": {
+          "path": "src/components/Calendar/Calendar.tsx",
+          "line": 6,
+          "declaration": "export type CalendarColor = 'teal' | 'amber' | 'coral' | 'green' | 'purple';"
+        },
+        "CalendarEvent": {
+          "path": "src/components/Calendar/Calendar.tsx",
+          "line": 9,
+          "declaration": "export interface CalendarEvent {\n    /** 事项内容 */\n    title: React.ReactNode;\n    /** 开始日期：YYYY-MM-DD 字符串或 dayjs 对象 */\n    start: string | Dayjs;\n    /** 结束日期，省略时等同于 start；传入时渲染成跨天的连续事项条 */\n    end?: string | Dayjs;\n    /** 颜色，默认 teal */\n    color?: CalendarColor;\n    /** 是否在事项条首段展示起始时间 HH:mm（跨周续接段不重复展示） */\n    showTime?: boolean;\n}"
+        },
+        "CalendarProps": {
+          "path": "src/components/Calendar/Calendar.tsx",
+          "line": 22,
+          "declaration": "export interface CalendarProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'defaultValue' | 'onChange'> {\n    /** 当前选中日期（受控），YYYY-MM-DD */\n    value?: string;\n    /** 默认选中日期（非受控），YYYY-MM-DD；不传时默认选中今天 */\n    defaultValue?: string;\n    /** 面板当前展示的月份（受控），YYYY-MM 或 YYYY-MM-DD；传入后必须配合 onPanelChange 回写，否则面板无法翻月 */\n    panelValue?: string;\n    /** 默认展示的月份（非受控），YYYY-MM 或 YYYY-MM-DD；不传时跟随选中值 / 今天 */\n    defaultPanelValue?: string;\n    /** 日期变化回调（点选单元格或点击「今天」时触发） */\n    onChange?: (date: string) => void;\n    /** 面板月份变化回调（切换上/下月、上/下年、光标跨月时触发）；受控 panelValue 下必须回写 */\n    onPanelChange?: (month: string) => void;\n    /** 事项列表。布局按数组引用缓存，就地改 `start` / `end` 不会重新排布，变更请传入新数组 */\n    events?: CalendarEvent[];\n    /** 是否在事项条上展示起始时间，默认 true */\n    showEventTime?: boolean;\n    /** 是否允许鼠标拖拽跨日期创建事项（松手时通过 onEventCreate 回调） */\n    draggableEvents?: boolean;\n    /** 拖拽创建事项结束回调 */\n    onEventCreate?: (start: string, end: string) => void;\n    /** 面板宽度，默认铺满父容器（数值按 px 处理）。行高、字号与事项密度都由实际宽度推导 */\n    width?: number | string;\n    /** 无可见标题时给面板一个无障碍标签 */\n    'aria-label'?: string;\n    /** 关联外部可见 label 的 id */\n    'aria-labelledby'?: string;\n    /** 额外类名 */\n    className?: string;\n    /** 行内样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Calendar": {
+          "events": "[]",
+          "showEventTime": "true",
+          "draggableEvents": "false"
+        }
+      }
+    },
+    "Tabs": {
+      "exports": [
+        {
+          "name": "Tabs",
+          "typeOnly": false
+        },
+        {
+          "name": "TabsProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TabItem",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TabItem": {
+          "path": "src/components/Tabs/Tabs.tsx",
+          "line": 4,
+          "declaration": "export interface TabItem {\n    key: string;\n    label: React.ReactNode;\n    children: React.ReactNode;\n}"
+        },
+        "TabsProps": {
+          "path": "src/components/Tabs/Tabs.tsx",
+          "line": 10,
+          "declaration": "export interface TabsProps {\n    items: TabItem[];\n    defaultActiveKey?: string;\n    activeKey?: string;\n    onChange?: (key: string) => void;\n    className?: string;\n    style?: React.CSSProperties;\n    /** @deprecated 叶子装饰已移除，该参数不再生效 */\n    leafAnimation?: boolean;\n    shadow?: boolean;\n    /** 无可见标题时给 tablist 一个无障碍标签 */\n    'aria-label'?: string;\n}"
+        }
+      },
+      "defaults": {
+        "Tabs": {
+          "shadow": "true"
+        }
+      }
+    },
+    "Checkbox": {
+      "exports": [
+        {
+          "name": "Checkbox",
+          "typeOnly": false
+        },
+        {
+          "name": "CheckboxProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CheckboxOption",
+          "typeOnly": true
+        },
+        {
+          "name": "CheckboxSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CheckboxSize": {
+          "path": "src/components/Checkbox/Checkbox.tsx",
+          "line": 5,
+          "declaration": "export type CheckboxSize = 'small' | 'middle' | 'large';"
+        },
+        "CheckboxOption": {
+          "path": "src/components/Checkbox/Checkbox.tsx",
+          "line": 7,
+          "declaration": "export interface CheckboxOption {\n    /** 选项标签 */\n    label: React.ReactNode;\n    /** 选项值 */\n    value: string | number;\n    /** 是否禁用该选项 */\n    disabled?: boolean;\n}"
+        },
+        "CheckboxProps": {
+          "path": "src/components/Checkbox/Checkbox.tsx",
+          "line": 16,
+          "declaration": "export interface CheckboxProps {\n    /** 选中的值列表（受控） */\n    value?: Array<string | number>;\n    /** 默认选中的值列表 */\n    defaultValue?: Array<string | number>;\n    /** 选项列表 */\n    options: CheckboxOption[];\n    /** 尺寸 */\n    size?: CheckboxSize;\n    /** 禁用全部 */\n    disabled?: boolean;\n    /** 布局方向 */\n    direction?: 'horizontal' | 'vertical';\n    /** 变化回调 */\n    onChange?: (values: Array<string | number>) => void;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Checkbox": {
+          "defaultValue": "[]",
+          "size": "'middle'",
+          "disabled": "false",
+          "direction": "'horizontal'"
+        }
+      }
+    },
+    "Radio": {
+      "exports": [
+        {
+          "name": "Radio",
+          "typeOnly": false
+        },
+        {
+          "name": "RadioProps",
+          "typeOnly": true
+        },
+        {
+          "name": "RadioOption",
+          "typeOnly": true
+        },
+        {
+          "name": "RadioSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "RadioSize": {
+          "path": "src/components/Radio/Radio.tsx",
+          "line": 5,
+          "declaration": "export type RadioSize = 'small' | 'middle' | 'large';"
+        },
+        "RadioOption": {
+          "path": "src/components/Radio/Radio.tsx",
+          "line": 7,
+          "declaration": "export interface RadioOption {\n    /** 选项标签 */\n    label: React.ReactNode;\n    /** 选项值 */\n    value: string | number;\n    /** 是否禁用该选项 */\n    disabled?: boolean;\n}"
+        },
+        "RadioProps": {
+          "path": "src/components/Radio/Radio.tsx",
+          "line": 16,
+          "declaration": "export interface RadioProps {\n    /** 选中的值（受控） */\n    value?: string | number;\n    /** 默认选中的值 */\n    defaultValue?: string | number;\n    /** 选项列表 */\n    options: RadioOption[];\n    /** 尺寸 */\n    size?: RadioSize;\n    /** 禁用全部 */\n    disabled?: boolean;\n    /** 布局方向 */\n    direction?: 'horizontal' | 'vertical';\n    /** 变化回调 */\n    onChange?: (value: string | number) => void;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Radio": {
+          "size": "'middle'",
+          "disabled": "false",
+          "direction": "'horizontal'"
+        }
+      }
+    },
+    "Rate": {
+      "exports": [
+        {
+          "name": "Rate",
+          "typeOnly": false
+        },
+        {
+          "name": "RateProps",
+          "typeOnly": true
+        },
+        {
+          "name": "RateSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "RateSize": {
+          "path": "src/components/Rate/Rate.tsx",
+          "line": 6,
+          "declaration": "export type RateSize = 'small' | 'middle' | 'large';"
+        },
+        "RateProps": {
+          "path": "src/components/Rate/Rate.tsx",
+          "line": 8,
+          "declaration": "export interface RateProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'onChange' | 'defaultValue'> {\n    /** 当前评分（受控） */\n    value?: number;\n    /** 默认评分（非受控） */\n    defaultValue?: number;\n    /** 星星总数 */\n    count?: number;\n    /** 尺寸 */\n    size?: RateSize;\n    /** 只读，仅展示不可交互 */\n    readonly?: boolean;\n    /** 再次点击同一颗星时清空评分，默认开启 */\n    allowClear?: boolean;\n    /** 评分变化回调，清空时为 0 */\n    onChange?: (value: number) => void;\n}"
+        }
+      },
+      "defaults": {
+        "Rate": {
+          "defaultValue": "0",
+          "count": "5",
+          "size": "'middle'",
+          "readonly": "false",
+          "allowClear": "true"
+        }
+      }
+    },
+    "Tooltip": {
+      "exports": [
+        {
+          "name": "Tooltip",
+          "typeOnly": false
+        },
+        {
+          "name": "TooltipProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TooltipPlacement",
+          "typeOnly": true
+        },
+        {
+          "name": "TooltipTrigger",
+          "typeOnly": true
+        },
+        {
+          "name": "TooltipVariant",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TooltipPlacement": {
+          "path": "src/components/Tooltip/Tooltip.tsx",
+          "line": 5,
+          "declaration": "export type TooltipPlacement =\n    | 'top'\n    | 'top-start'\n    | 'top-end'\n    | 'bottom'\n    | 'bottom-start'\n    | 'bottom-end'\n    | 'left'\n    | 'left-start'\n    | 'left-end'\n    | 'right'\n    | 'right-start'\n    | 'right-end';"
+        },
+        "TooltipTrigger": {
+          "path": "src/components/Tooltip/Tooltip.tsx",
+          "line": 19,
+          "declaration": "export type TooltipTrigger = 'hover' | 'focus' | 'click';"
+        },
+        "TooltipVariant": {
+          "path": "src/components/Tooltip/Tooltip.tsx",
+          "line": 22,
+          "declaration": "export type TooltipVariant = 'default' | 'island';"
+        },
+        "TooltipProps": {
+          "path": "src/components/Tooltip/Tooltip.tsx",
+          "line": 52,
+          "declaration": "export interface TooltipProps {\n    /** 提示内容，支持多行（可用 \\n 或 <br/> 换行） */\n    title: React.ReactNode;\n    /** 位置 */\n    placement?: TooltipPlacement;\n    /** 触发方式 */\n    trigger?: TooltipTrigger;\n    /** 视觉风格：default 标准矩形 / island 治愈海岛有机气泡 */\n    variant?: TooltipVariant;\n    /** 是否显示边框（含箭头描边）；island 开启后 SVG 沿有机路径描边 */\n    bordered?: boolean;\n    /** 子元素（触发器） */\n    children: React.ReactElement;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Tooltip": {
+          "placement": "'top'",
+          "trigger": "'hover'",
+          "variant": "'default'",
+          "bordered": "true"
+        }
+      }
+    },
+    "Form": {
+      "exports": [
+        {
+          "name": "Form",
+          "typeOnly": false
+        },
+        {
+          "name": "FormItem",
+          "typeOnly": false
+        },
+        {
+          "name": "useForm",
+          "typeOnly": false
+        },
+        {
+          "name": "ColProps",
+          "typeOnly": true
+        },
+        {
+          "name": "FieldData",
+          "typeOnly": true
+        },
+        {
+          "name": "FormInstance",
+          "typeOnly": true
+        },
+        {
+          "name": "FormItemLayout",
+          "typeOnly": true
+        },
+        {
+          "name": "FormItemProps",
+          "typeOnly": true
+        },
+        {
+          "name": "FormLabelAlign",
+          "typeOnly": true
+        },
+        {
+          "name": "FormLayout",
+          "typeOnly": true
+        },
+        {
+          "name": "FormProps",
+          "typeOnly": true
+        },
+        {
+          "name": "FormSize",
+          "typeOnly": true
+        },
+        {
+          "name": "NamePath",
+          "typeOnly": true
+        },
+        {
+          "name": "RequiredMark",
+          "typeOnly": true
+        },
+        {
+          "name": "RuleObject",
+          "typeOnly": true
+        },
+        {
+          "name": "RuleRender",
+          "typeOnly": true
+        },
+        {
+          "name": "RuleType",
+          "typeOnly": true
+        },
+        {
+          "name": "Rules",
+          "typeOnly": true
+        },
+        {
+          "name": "ScrollOptions",
+          "typeOnly": true
+        },
+        {
+          "name": "ValidateError",
+          "typeOnly": true
+        },
+        {
+          "name": "ValidateInfo",
+          "typeOnly": true
+        },
+        {
+          "name": "ValidateStatus",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "FormProviderProps": {
+          "path": "src/components/Form/Form.tsx",
+          "line": 163,
+          "declaration": "export interface FormProviderProps {\n    form: FormInstance;\n    children: React.ReactNode;\n}"
+        },
+        "FormContextValue": {
+          "path": "src/components/Form/context.ts",
+          "line": 4,
+          "declaration": "export interface FormContextValue {\n    /** Form 实例（提供注册、校验、命令式 API） */\n    form: FormInstance;\n    /** 字段名前缀 CSS class */\n    prefixCls: string;\n    /** 布局方向 */\n    layout: FormLayout;\n    /** label 对齐 */\n    labelAlign: FormLabelAlign;\n    /** label 网格 */\n    labelCol?: ColProps;\n    /** wrapper 网格 */\n    wrapperCol?: ColProps;\n    /** 全局尺寸 */\n    size: FormSize;\n    /** 全局禁用 */\n    disabled: boolean;\n    /** 是否显示冒号 */\n    colon: boolean;\n    /** 必填星号策略 */\n    requiredMark: RequiredMark;\n}"
+        },
+        "NamePath": {
+          "path": "src/components/Form/types.ts",
+          "line": 8,
+          "declaration": "export type NamePath = string | number | (string | number)[];"
+        },
+        "StoreValue": {
+          "path": "src/components/Form/types.ts",
+          "line": 11,
+          "declaration": "export type StoreValue = unknown;"
+        },
+        "RuleType": {
+          "path": "src/components/Form/types.ts",
+          "line": 24,
+          "declaration": "export type RuleType =\n    'string' | 'number' | 'boolean' | 'integer' | 'float' | 'array' | 'object' | 'email' | 'url' | 'date';"
+        },
+        "RuleObject": {
+          "path": "src/components/Form/types.ts",
+          "line": 27,
+          "declaration": "export interface RuleObject {\n    /** 必填 */\n    required?: boolean;\n    /** 提示文本（验证失败时显示） */\n    message?: string;\n    /** 字符串/数组最小长度/最小值 */\n    min?: number;\n    /** 字符串/数组最大长度/最大值 */\n    max?: number;\n    /** 字符串/数组精确长度 */\n    len?: number;\n    /** 正则 */\n    pattern?: RegExp;\n    /** 空白字符也算校验失败（搭配 required） */\n    whitespace?: boolean;\n    /** 值类型 */\n    type?: RuleType;\n    /** 自定义校验器，可返回 Promise（异步） */\n    validator?: (rule: RuleObject, value: unknown) => Promise<void | string> | void | string;\n}"
+        },
+        "RuleRender": {
+          "path": "src/components/Form/types.ts",
+          "line": 48,
+          "declaration": "export type RuleRender = RuleObject | ((form: FormInstance) => RuleObject);"
+        },
+        "Rules": {
+          "path": "src/components/Form/types.ts",
+          "line": 49,
+          "declaration": "export type Rules = RuleRender[];"
+        },
+        "ValidateError": {
+          "path": "src/components/Form/types.ts",
+          "line": 55,
+          "declaration": "export interface ValidateError {\n    name: NamePath;\n    errors: string[];\n}"
+        },
+        "ValidateInfo": {
+          "path": "src/components/Form/types.ts",
+          "line": 60,
+          "declaration": "export interface ValidateInfo {\n    values: Record<string, unknown>;\n    errorFields: ValidateError[];\n    outOfDate: boolean;\n}"
+        },
+        "FieldData": {
+          "path": "src/components/Form/types.ts",
+          "line": 70,
+          "declaration": "export interface FieldData {\n    name: NamePath;\n    value?: unknown;\n    errors?: string[];\n    touched?: boolean;\n    validating?: boolean;\n}"
+        },
+        "FormInstance": {
+          "path": "src/components/Form/types.ts",
+          "line": 82,
+          "declaration": "export interface FormInstance<T = Record<string, unknown>> {\n    /** 取单个字段值 */\n    getFieldValue: (name: NamePath) => unknown;\n    /** 取所有/指定字段值 */\n    getFieldsValue: (nameList?: NamePath[] | true) => T;\n    /** 设置单个字段值（不触发校验） */\n    setFieldValue: (name: NamePath, value: unknown) => void;\n    /** 批量设置字段值 */\n    setFieldsValue: (values: Partial<T>) => void;\n    /** 重置字段（值回到 initialValues，错误清空） */\n    resetFields: (nameList?: NamePath[]) => void;\n    /** 校验指定字段（默认全部），reject 时为错误信息 */\n    validateFields: (nameList?: NamePath[]) => Promise<T>;\n    /** 提交（先校验，触发 onFinish 或 onFinishFailed） */\n    submit: () => void;\n    /** 批量更新字段状态（错误、值、touched、validating） */\n    setFields: (fields: FieldData[]) => void;\n    /** 是否被用户操作过 */\n    isFieldTouched: (name: NamePath) => boolean;\n    /** 是否正在校验中 */\n    isFieldValidating: (name: NamePath) => boolean;\n    /** 取字段错误 */\n    getFieldError: (name: NamePath) => string[] | undefined;\n    /** 滚动到字段（占位，scrollIntoBehavior 留给消费者） */\n    scrollToField: (name: NamePath, options?: ScrollOptions) => void;\n}"
+        },
+        "ScrollOptions": {
+          "path": "src/components/Form/types.ts",
+          "line": 109,
+          "declaration": "export interface ScrollOptions {\n    behavior?: 'auto' | 'smooth';\n    block?: 'start' | 'center' | 'end' | 'nearest';\n    inline?: 'start' | 'center' | 'end' | 'nearest';\n}"
+        },
+        "FormLayout": {
+          "path": "src/components/Form/types.ts",
+          "line": 119,
+          "declaration": "export type FormLayout = 'horizontal' | 'vertical' | 'inline';"
+        },
+        "FormLabelAlign": {
+          "path": "src/components/Form/types.ts",
+          "line": 120,
+          "declaration": "export type FormLabelAlign = 'left' | 'right';"
+        },
+        "FormSize": {
+          "path": "src/components/Form/types.ts",
+          "line": 121,
+          "declaration": "export type FormSize = 'small' | 'middle' | 'large';"
+        },
+        "RequiredMark": {
+          "path": "src/components/Form/types.ts",
+          "line": 122,
+          "declaration": "export type RequiredMark = boolean | 'optional';"
+        },
+        "ColProps": {
+          "path": "src/components/Form/types.ts",
+          "line": 124,
+          "declaration": "export interface ColProps {\n    span?: number;\n    offset?: number;\n}"
+        },
+        "FormProps": {
+          "path": "src/components/Form/types.ts",
+          "line": 129,
+          "declaration": "export interface FormProps<T = Record<string, unknown>> extends Omit<\n    React.FormHTMLAttributes<HTMLFormElement>,\n    'onSubmit' | 'children'\n> {\n    /** 受控 form 实例（Form.useForm() 产出） */\n    form?: FormInstance<T>;\n    /** 初始值 */\n    initialValues?: Partial<T>;\n    /** 布局方向 */\n    layout?: FormLayout;\n    /** label 对齐 */\n    labelAlign?: FormLabelAlign;\n    /** label 网格 */\n    labelCol?: ColProps;\n    /** 输入控件网格 */\n    wrapperCol?: ColProps;\n    /** 全局尺寸 */\n    size?: FormSize;\n    /** 全局禁用 */\n    disabled?: boolean;\n    /** label 后是否显示冒号 */\n    colon?: boolean;\n    /** 必填星号显示策略 */\n    requiredMark?: RequiredMark;\n    /** 校验通过 */\n    onFinish?: (values: T) => void;\n    /** 校验失败 */\n    onFinishFailed?: (info: ValidateInfo) => void;\n    /** 任意字段值变化 */\n    onValuesChange?: (changedValues: Partial<T>, allValues: T) => void;\n    /** reset 回调 */\n    onReset?: (e: React.FormEvent<HTMLFormElement>) => void;\n    children?: React.ReactNode;\n}"
+        },
+        "FormItemLayout": {
+          "path": "src/components/Form/types.ts",
+          "line": 168,
+          "declaration": "export type FormItemLayout = 'horizontal' | 'vertical';"
+        },
+        "ValidateStatus": {
+          "path": "src/components/Form/types.ts",
+          "line": 169,
+          "declaration": "export type ValidateStatus = 'success' | 'warning' | 'error' | 'validating' | '';"
+        },
+        "FormItemProps": {
+          "path": "src/components/Form/types.ts",
+          "line": 171,
+          "declaration": "export interface FormItemProps {\n    /** 字段名，必传（无 name 的 FormItem 仅作展示） */\n    name?: NamePath;\n    /** label 文本 */\n    label?: React.ReactNode;\n    /** 校验规则 */\n    rules?: Rules;\n    /** 是否必填（仅显示星号，校验仍以 rules.required 为准） */\n    required?: boolean;\n    /** 关联字段：依赖字段值变化时重置本字段错误 */\n    dependencies?: NamePath[];\n    /** 子节点接收的 value prop 名，默认 'value' */\n    valuePropName?: string;\n    /** 子节点接收的 change 事件 prop 名，默认 'onChange' */\n    trigger?: string;\n    /** 自定义从事件对象取值 */\n    getValueFromEvent?: (event: unknown) => unknown;\n    /** 设置前的标准化处理 */\n    normalize?: (value: unknown, prevValue: unknown, prevAllValues: Record<string, unknown>) => unknown;\n    /** 隐藏字段（不渲染、不参与布局） */\n    hidden?: boolean;\n    /** 显示校验状态图标 */\n    hasFeedback?: boolean;\n    /** 手动指定校验状态（覆盖 rules 推断） */\n    validateStatus?: ValidateStatus;\n    /** 帮助文本（错误时显示错误，否则显示 help） */\n    help?: React.ReactNode;\n    /** 不渲染外层 label/wrapper，仅包 children */\n    noStyle?: boolean;\n    /** 覆盖父级 labelCol */\n    labelCol?: ColProps;\n    /** 覆盖父级 wrapperCol */\n    wrapperCol?: ColProps;\n    /** 覆盖父级 colon */\n    colon?: boolean;\n    /** 覆盖父级 requiredMark */\n    requiredMark?: RequiredMark;\n    /** 覆盖父级 layout */\n    layout?: FormItemLayout;\n    /** 字段初始值（仅在挂载时生效一次） */\n    initialValue?: StoreValue;\n    /** 额外 className */\n    className?: string;\n    /** 子节点：通常是受控控件；无 name 时允许传入纯文本 */\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {}
+    },
+    "Title": {
+      "exports": [
+        {
+          "name": "Title",
+          "typeOnly": false
+        },
+        {
+          "name": "TitleProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TitleSize",
+          "typeOnly": true
+        },
+        {
+          "name": "TitleColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TitleSize": {
+          "path": "src/components/Title/Title.tsx",
+          "line": 5,
+          "declaration": "export type TitleSize = 'small' | 'middle' | 'large';"
+        },
+        "TitleColor": {
+          "path": "src/components/Title/Title.tsx",
+          "line": 7,
+          "declaration": "export type TitleColor =\n    | 'default'\n    | 'app-pink'\n    | 'purple'\n    | 'app-blue'\n    | 'app-yellow'\n    | 'app-orange'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-red'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "TitleVariant": {
+          "path": "src/components/Title/Title.tsx",
+          "line": 22,
+          "declaration": "export type TitleVariant = 'ribbon' | 'layer' | 'tab';"
+        },
+        "TitleProps": {
+          "path": "src/components/Title/Title.tsx",
+          "line": 24,
+          "declaration": "export interface TitleProps {\n    /** 标题内容 */\n    children: React.ReactNode;\n    /** 尺寸 */\n    size?: TitleSize;\n    /** 配色，与 Card 同名色板 */\n    color?: TitleColor;\n    /** 标题样式：ribbon 飘带（默认）/ layer 双层纸 / tab 折角便签 */\n    variant?: TitleVariant;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Title": {
+          "size": "'middle'",
+          "color": "'default'",
+          "variant": "'ribbon'"
+        }
+      }
+    },
+    "Avatar": {
+      "exports": [
+        {
+          "name": "Avatar",
+          "typeOnly": false
+        },
+        {
+          "name": "AvatarGroup",
+          "typeOnly": false
+        },
+        {
+          "name": "AvatarProps",
+          "typeOnly": true
+        },
+        {
+          "name": "AvatarSize",
+          "typeOnly": true
+        },
+        {
+          "name": "AvatarShape",
+          "typeOnly": true
+        },
+        {
+          "name": "AvatarGroupProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "AvatarShape": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 6,
+          "declaration": "export type AvatarShape = 'circle' | 'square';"
+        },
+        "AvatarSize": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 8,
+          "declaration": "export type AvatarSize = 'small' | 'middle' | 'large';"
+        },
+        "AvatarProps": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 23,
+          "declaration": "export interface AvatarProps extends Omit<React.HTMLAttributes<HTMLSpanElement>, 'onError'> {\n    /** 形状：circle 圆形 / square 圆角方形 */\n    shape?: AvatarShape;\n    /** 尺寸：预设 small / middle / large，或任意像素数值 */\n    size?: number | AvatarSize;\n    /** 图片地址；加载失败自动回退到 icon / 文字 */\n    src?: string;\n    /** 图片替代文本（无障碍）；仅图片头像生效 */\n    alt?: string;\n    /** 图标占位：src 为空或加载失败时展示；未传时默认使用用户图标 */\n    icon?: React.ReactNode;\n    /** 文字/图标与头像边界的间距（px），文字过宽时按比例自动缩小字号 */\n    gap?: number;\n    /** 图片加载失败回调；返回 false 可阻止回退到占位内容 */\n    onError?: () => boolean;\n    /** 头像内容：文字作为文字头像；传入 naive-icons 图标组件时创建图标头像 */\n    children?: React.ReactNode;\n}"
+        },
+        "AvatarGroupProps": {
+          "path": "src/components/Avatar/Avatar.tsx",
+          "line": 143,
+          "declaration": "export interface AvatarGroupProps extends React.HTMLAttributes<HTMLDivElement> {\n    /** 最多显示的头像数量，超出部分折叠为 \"+N\" */\n    maxCount?: number;\n    /** 折叠 \"+N\" 头像的自定义样式 */\n    maxStyle?: React.CSSProperties;\n    /** 传递给子 Avatar 的尺寸（子级未显式指定时生效） */\n    size?: number | AvatarSize;\n    /** 传递给子 Avatar 的形状 */\n    shape?: AvatarShape;\n    /** 头像组内头像间距（px） */\n    gap?: number;\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Avatar": {
+          "shape": "'circle'",
+          "size": "'middle'",
+          "gap": "4"
+        },
+        "AvatarGroup": {
+          "gap": "8"
+        }
+      }
+    },
+    "CodeBlock": {
+      "exports": [
+        {
+          "name": "CodeBlock",
+          "typeOnly": false
+        },
+        {
+          "name": "CodeBlockProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CodeBlockProps": {
+          "path": "src/components/CodeBlock/CodeBlock.tsx",
+          "line": 162,
+          "declaration": "export interface CodeBlockProps {\n    /** 要高亮的 JSX / TypeScript 源码 */\n    code: string;\n    /** 自定义 pre 样式 */\n    style?: React.CSSProperties;\n    /** 自定义 pre 类名 */\n    className?: string;\n    /** 是否显示复制按钮，默认 true */\n    copyable?: boolean;\n    /** 复制成功后的回调 */\n    onCopy?: (code: string) => void;\n}"
+        }
+      },
+      "defaults": {
+        "CodeBlock": {
+          "copyable": "true"
+        }
+      }
+    },
+    "Table": {
+      "exports": [
+        {
+          "name": "Table",
+          "typeOnly": false
+        },
+        {
+          "name": "TableProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TableColumn",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TableColumn": {
+          "path": "src/components/Table/Table.tsx",
+          "line": 5,
+          "declaration": "export interface TableColumn<T = Record<string, unknown>> {\n    title: React.ReactNode;\n    dataIndex?: keyof T;\n    render?: (value: unknown, record: T, index: number) => React.ReactNode;\n    width?: string | number;\n    align?: 'left' | 'center' | 'right';\n    fixed?: 'left' | 'right';\n    style?: React.CSSProperties;\n}"
+        },
+        "TableProps": {
+          "path": "src/components/Table/Table.tsx",
+          "line": 15,
+          "declaration": "export interface TableProps {\n    columns?: TableColumn[];\n    dataSource?: Record<string, unknown>[];\n    rowKey?: string | ((record: Record<string, unknown>) => string);\n    striped?: boolean;\n    showHeader?: boolean;\n    rowClassName?: string | ((record: Record<string, unknown>, index: number) => string);\n    onRow?: (record: Record<string, unknown>, index: number) => HTMLAttributes<HTMLTableRowElement>;\n    loading?: boolean;\n    emptyText?: React.ReactNode;\n    scroll?: {\n        x?: number | string;\n        y?: number | string;\n    };\n    /** 分页配置；传入对象开启客户端分页，false 或缺省不分页（total 由 Table 内部按数据量计算，无需传入） */\n    pagination?: false | Omit<PaginationProps, 'total'>;\n    className?: string;\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Table": {
+          "columns": "[]",
+          "dataSource": "[]",
+          "rowKey": "'key'",
+          "striped": "true",
+          "showHeader": "true",
+          "loading": "false",
+          "emptyText": "'暂无数据'"
+        }
+      }
+    },
+    "Pagination": {
+      "exports": [
+        {
+          "name": "Pagination",
+          "typeOnly": false
+        },
+        {
+          "name": "PaginationProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "PaginationVariant": {
+          "path": "src/components/Pagination/Pagination.tsx",
+          "line": 4,
+          "declaration": "export type PaginationVariant = 'orange' | 'teal';"
+        },
+        "PaginationProps": {
+          "path": "src/components/Pagination/Pagination.tsx",
+          "line": 6,
+          "declaration": "export interface PaginationProps {\n    /** 数据总数 */\n    total: number;\n    /** 当前页（受控） */\n    current?: number;\n    /** 默认当前页 */\n    defaultCurrent?: number;\n    /** 每页条数（受控） */\n    pageSize?: number;\n    /** 默认每页条数 */\n    defaultPageSize?: number;\n    /** 页码或每页条数变化时触发 */\n    onChange?: (page: number, pageSize: number) => void;\n    /** 每页条数变化时触发 */\n    onShowSizeChange?: (current: number, size: number) => void;\n    /** 是否显示每页条数切换器 */\n    showSizeChanger?: boolean;\n    /** 可选的每页条数列表 */\n    pageSizeOptions?: number[];\n    /** 是否显示快速跳转输入框 */\n    showQuickJumper?: boolean;\n    /** 是否显示总条数文本 */\n    showTotal?: boolean;\n    /** 是否禁用 */\n    disabled?: boolean;\n    /** 配色：orange 琥珀橘（DatePicker 范围选择同款，默认）/ teal 青 */\n    variant?: PaginationVariant;\n    className?: string;\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Pagination": {
+          "defaultCurrent": "1",
+          "defaultPageSize": "10",
+          "showSizeChanger": "false",
+          "showQuickJumper": "false",
+          "showTotal": "false",
+          "disabled": "false",
+          "variant": "'orange'"
+        }
+      }
+    },
+    "Tag": {
+      "exports": [
+        {
+          "name": "Tag",
+          "typeOnly": false
+        },
+        {
+          "name": "TagProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TagSize",
+          "typeOnly": true
+        },
+        {
+          "name": "TagVariant",
+          "typeOnly": true
+        },
+        {
+          "name": "TagColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TagSize": {
+          "path": "src/components/Tag/Tag.tsx",
+          "line": 5,
+          "declaration": "export type TagSize = 'small' | 'medium' | 'large';"
+        },
+        "TagVariant": {
+          "path": "src/components/Tag/Tag.tsx",
+          "line": 7,
+          "declaration": "export type TagVariant = 'solid' | 'outlined' | 'dashed' | 'soft';"
+        },
+        "TagColor": {
+          "path": "src/components/Tag/Tag.tsx",
+          "line": 9,
+          "declaration": "export type TagColor =\n    | 'default'\n    | 'app-pink'\n    | 'purple'\n    | 'app-blue'\n    | 'app-yellow'\n    | 'app-orange'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-red'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "TagProps": {
+          "path": "src/components/Tag/Tag.tsx",
+          "line": 24,
+          "declaration": "export interface TagProps {\n    /** 标签内容 */\n    children?: React.ReactNode;\n    /** 尺寸 */\n    size?: TagSize;\n    /** 风格变体：solid 填充、outlined 描边、dashed 虚线 */\n    variant?: TagVariant;\n    /** 颜色 */\n    color?: TagColor;\n    /** 是否可关闭 */\n    closable?: boolean;\n    /** 关闭回调 */\n    onClose?: (e: React.MouseEvent<HTMLElement>) => void;\n    /** 点击回调，开启后标签可点击 */\n    onClick?: (e: React.MouseEvent<HTMLElement>) => void;\n    /** 禁用状态 */\n    disabled?: boolean;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Tag": {
+          "size": "'medium'",
+          "variant": "'soft'",
+          "color": "'default'",
+          "closable": "false",
+          "disabled": "false"
+        }
+      }
+    },
+    "Badge": {
+      "exports": [
+        {
+          "name": "Badge",
+          "typeOnly": false
+        },
+        {
+          "name": "BadgeProps",
+          "typeOnly": true
+        },
+        {
+          "name": "BadgeSize",
+          "typeOnly": true
+        },
+        {
+          "name": "BadgeColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "BadgeSize": {
+          "path": "src/components/Badge/Badge.tsx",
+          "line": 5,
+          "declaration": "export type BadgeSize = 'small' | 'medium';"
+        },
+        "BadgeColor": {
+          "path": "src/components/Badge/Badge.tsx",
+          "line": 7,
+          "declaration": "export type BadgeColor =\n    | 'app-red'\n    | 'app-pink'\n    | 'app-orange'\n    | 'app-yellow'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-blue'\n    | 'purple'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "BadgeProps": {
+          "path": "src/components/Badge/Badge.tsx",
+          "line": 21,
+          "declaration": "export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {\n    /** 展示的内容：数字 / 字符串，或任意 ReactNode（如 naive-icons 图标） */\n    count?: React.ReactNode;\n    /** 展示封顶的数字值，超过时显示为 `${overflowCount}+` */\n    overflowCount?: number;\n    /** 数值为 0 时是否展示 */\n    showZero?: boolean;\n    /** 不展示数字，只展示一个小圆点 */\n    dot?: boolean;\n    /** 尺寸，仅对数字角标生效（dot 尺寸固定） */\n    size?: BadgeSize;\n    /** 颜色，与 Card / Tag 调色板一致 */\n    color?: BadgeColor;\n    /** 徽标包裹的元素；不传即为独立使用 */\n    children?: React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "Badge": {
+          "count": "null",
+          "overflowCount": "99",
+          "showZero": "false",
+          "dot": "false",
+          "size": "'medium'",
+          "color": "'app-red'"
+        }
+      }
+    },
+    "Notification": {
+      "exports": [
+        {
+          "name": "Notification",
+          "typeOnly": false
+        },
+        {
+          "name": "notificationOpen",
+          "typeOnly": false
+        },
+        {
+          "name": "notificationDestroy",
+          "typeOnly": false
+        },
+        {
+          "name": "NOTIFICATION_DEFAULT_DURATION",
+          "typeOnly": false
+        },
+        {
+          "name": "NotificationStatic",
+          "typeOnly": true
+        },
+        {
+          "name": "NotificationConfig",
+          "typeOnly": true
+        },
+        {
+          "name": "NotificationType",
+          "typeOnly": true
+        },
+        {
+          "name": "NotificationPosition",
+          "typeOnly": true
+        },
+        {
+          "name": "NotificationPlacement",
+          "typeOnly": true
+        },
+        {
+          "name": "NotificationItem",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "NotificationViewProps": {
+          "path": "src/components/Notification/Notification.tsx",
+          "line": 16,
+          "declaration": "export interface NotificationViewProps {\n    item: NotificationItem;\n    onRemove: (key: string) => void;\n}"
+        },
+        "NotificationStatic": {
+          "path": "src/components/Notification/NotificationPortal.tsx",
+          "line": 162,
+          "declaration": "export interface NotificationStatic {\n    (config: NotificationConfig | string): void;\n    open: (config: NotificationConfig | string) => void;\n    success: (config: NotificationConfig | string) => void;\n    info: (config: NotificationConfig | string) => void;\n    warning: (config: NotificationConfig | string) => void;\n    error: (config: NotificationConfig | string) => void;\n    destroy: (key?: string) => void;\n}"
+        },
+        "NotificationType": {
+          "path": "src/components/Notification/types.ts",
+          "line": 10,
+          "declaration": "export type NotificationType = 'success' | 'info' | 'warning' | 'error';"
+        },
+        "NotificationPosition": {
+          "path": "src/components/Notification/types.ts",
+          "line": 12,
+          "declaration": "export type NotificationPosition = 'top' | 'topLeft' | 'topRight' | 'bottom' | 'bottomLeft' | 'bottomRight';"
+        },
+        "NotificationPlacement": {
+          "path": "src/components/Notification/types.ts",
+          "line": 14,
+          "declaration": "export type NotificationPlacement = 'top' | 'bottom';"
+        },
+        "NotificationConfig": {
+          "path": "src/components/Notification/types.ts",
+          "line": 16,
+          "declaration": "export interface NotificationConfig {\n    /** 通知标题(必填) */\n    message: ReactNode;\n    /** 通知描述/正文,支持 ReactNode */\n    description?: ReactNode;\n    /** 自动关闭延时(秒),默认 4.5;传 0 不自动关闭 */\n    duration?: number;\n    /** 出现位置,默认 'top'(顶部居中) */\n    position?: NotificationPosition;\n    /** 类型 */\n    type?: NotificationType;\n    /** 自定义图标(优先级高于 type 默认图标) */\n    icon?: ReactNode;\n    /** 自定义操作按钮,渲染在关闭按钮左侧 */\n    btn?: ReactNode;\n    /** 唯一 key,显式指定后再次调用 open 同 key 会更新现有通知而不是新增 */\n    key?: string;\n    /** 关闭回调 */\n    onClose?: () => void;\n    /** 点击通知本体回调 */\n    onClick?: () => void;\n    /** 自定义关闭图标 */\n    closeIcon?: ReactNode;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n}"
+        },
+        "NotificationItem": {
+          "path": "src/components/Notification/types.ts",
+          "line": 45,
+          "declaration": "export interface NotificationItem extends NotificationConfig {\n    /** 运行时唯一 key */\n    key: string;\n    /** 实际类型(已 fallback) */\n    type: NotificationType;\n    /** 实际 position(已 fallback) */\n    position: NotificationPosition;\n    /** placement 由 position 推导(用于出场动画方向) */\n    placement: NotificationPlacement;\n    /** 创建时间戳 */\n    createdAt: number;\n}"
+        }
+      },
+      "defaults": {}
+    },
+    "Progress": {
+      "exports": [
+        {
+          "name": "Progress",
+          "typeOnly": false
+        },
+        {
+          "name": "ProgressProps",
+          "typeOnly": true
+        },
+        {
+          "name": "ProgressSize",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "ProgressSize": {
+          "path": "src/components/Progress/types.ts",
+          "line": 9,
+          "declaration": "export type ProgressSize = 'small' | 'middle' | 'large';"
+        },
+        "ProgressVariant": {
+          "path": "src/components/Progress/types.ts",
+          "line": 18,
+          "declaration": "export type ProgressVariant = 'sweet-corner' | 'forest-grove' | 'starry-camp' | 'coffee-break';"
+        },
+        "ProgressProps": {
+          "path": "src/components/Progress/types.ts",
+          "line": 20,
+          "declaration": "export interface ProgressProps {\n    /** 当前百分比，0–100 */\n    percent: number;\n    /** 尺寸 */\n    size?: ProgressSize;\n    /** 是否显示百分比文字（显示在进度条右侧） */\n    showInfo?: boolean;\n    /** fill 背景场景图，优先于 color；不传时为薄荷渐变 */\n    variant?: ProgressVariant;\n    /** 自定义填充色，支持 CSS 颜色与变量；保留高光且完成时不变回薄荷色 */\n    color?: string;\n    /** 是否叠加双层海浪，默认 false，可与 color 或 variant 组合 */\n    wave?: boolean;\n    /** 是否播放海浪动画，默认 true；0% / 100% 时自动静止 */\n    animated?: boolean;\n    /** 自定义文字格式化（默认 `${percent}%`） */\n    infoFormat?: (percent: number) => React.ReactNode;\n    /** 进度条 fill 宽度动画时长（秒），0 = 不动画；海浪播放由 animated 控制 */\n    duration?: number;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n    /** 无可见标题时给 progressbar 一个无障碍标签（WCAG aria-progressbar-name 必需） */\n    'aria-label'?: string;\n    /** 关联外部可见标题的 id */\n    'aria-labelledby'?: string;\n}"
+        }
+      },
+      "defaults": {
+        "Progress": {
+          "size": "'middle'",
+          "wave": "false",
+          "animated": "true",
+          "showInfo": "true",
+          "duration": "0.6"
+        }
+      }
+    },
+    "Loading": {
+      "exports": [
+        {
+          "name": "Loading",
+          "typeOnly": false
+        },
+        {
+          "name": "LoadingProps",
+          "typeOnly": true
+        },
+        {
+          "name": "LoadingType",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "LoadingType": {
+          "path": "src/components/Loading/types.ts",
+          "line": 4,
+          "declaration": "export type LoadingType = 'snow' | 'circle';"
+        },
+        "LoadingProps": {
+          "path": "src/components/Loading/types.ts",
+          "line": 6,
+          "declaration": "export interface LoadingProps extends React.HTMLAttributes<HTMLDivElement> {\n    /** 加载屏形态，默认 'snow'（全屏落雪）；'circle' 为圆形扩散展开的浮层 */\n    type?: LoadingType;\n    /** 'circle' 形态下是否显示帆船，默认 true；false 时只留遮罩背景 */\n    showBoat?: boolean;\n    /** 是否开启加载屏（true / false 控制开启关闭）；false 时渐变消失 */\n    active?: boolean;\n    /** 加载屏中央提示文字 */\n    tip?: React.ReactNode;\n    /** 延迟显示时间（毫秒），避免加载快速结束时闪烁；0 = 立即显示 */\n    delay?: number;\n    /** 渐变消失时长（秒）；'circle' 下用作圆形扩散展开的时长 */\n    fadeDuration?: number;\n    /** 全屏层级，默认 3000（高于 Notification 的 2000） */\n    zIndex?: number;\n}"
+        }
+      },
+      "defaults": {
+        "Loading": {
+          "type": "'snow'",
+          "showBoat": "true",
+          "active": "true",
+          "delay": "0",
+          "fadeDuration": "0.6",
+          "zIndex": "3000"
+        }
+      }
+    },
+    "Skeleton": {
+      "exports": [
+        {
+          "name": "Skeleton",
+          "typeOnly": false
+        },
+        {
+          "name": "SkeletonButton",
+          "typeOnly": false
+        },
+        {
+          "name": "SkeletonInput",
+          "typeOnly": false
+        },
+        {
+          "name": "SkeletonAvatar",
+          "typeOnly": false
+        },
+        {
+          "name": "SkeletonProps",
+          "typeOnly": true
+        },
+        {
+          "name": "SkeletonVariant",
+          "typeOnly": true
+        },
+        {
+          "name": "SkeletonButtonProps",
+          "typeOnly": true
+        },
+        {
+          "name": "SkeletonInputProps",
+          "typeOnly": true
+        },
+        {
+          "name": "SkeletonAvatarProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "SkeletonVariant": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 5,
+          "declaration": "export type SkeletonVariant = 'text' | 'circle' | 'rect' | 'paragraph';"
+        },
+        "SkeletonProps": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 7,
+          "declaration": "export interface SkeletonProps {\n    /** 是否显示骨架屏（false 时直接渲染 children） */\n    loading?: boolean;\n    /** 骨架屏变体 */\n    variant?: SkeletonVariant;\n    /** 是否启用动画 */\n    active?: boolean;\n    /** 行数（paragraph 模式有效） */\n    rows?: number;\n    /** 宽度（text/circle/rect 模式有效） */\n    width?: number | string;\n    /** 每行宽度（paragraph 模式有效，可传数组对不同行指定不同宽度） */\n    rowWidths?: (number | string)[];\n    /** 宽高（circle / rect 模式有效） */\n    widthValue?: number | string;\n    heightValue?: number | string;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n    /** 子元素（loading=false 时渲染） */\n    children?: React.ReactNode;\n}"
+        },
+        "SkeletonButtonProps": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 120,
+          "declaration": "export interface SkeletonButtonProps {\n    size?: 'small' | 'middle' | 'large';\n    active?: boolean;\n    className?: string;\n    style?: React.CSSProperties;\n}"
+        },
+        "SkeletonInputProps": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 149,
+          "declaration": "export interface SkeletonInputProps {\n    size?: 'small' | 'middle' | 'large';\n    active?: boolean;\n    className?: string;\n    style?: React.CSSProperties;\n}"
+        },
+        "SkeletonAvatarProps": {
+          "path": "src/components/Skeleton/Skeleton.tsx",
+          "line": 178,
+          "declaration": "export interface SkeletonAvatarProps {\n    size?: 'small' | 'middle' | 'large';\n    shape?: 'circle' | 'square';\n    active?: boolean;\n    className?: string;\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Skeleton": {
+          "loading": "true",
+          "variant": "'text'",
+          "active": "true",
+          "rows": "3"
+        },
+        "SkeletonButton": {
+          "size": "'middle'",
+          "active": "true"
+        },
+        "SkeletonInput": {
+          "size": "'middle'",
+          "active": "true"
+        },
+        "SkeletonAvatar": {
+          "size": "'middle'",
+          "shape": "'circle'",
+          "active": "true"
+        }
+      }
+    },
+    "BackTop": {
+      "exports": [
+        {
+          "name": "BackTop",
+          "typeOnly": false
+        },
+        {
+          "name": "BackTopProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "BackTopProps": {
+          "path": "src/components/BackTop/BackTop.tsx",
+          "line": 6,
+          "declaration": "export interface BackTopProps {\n    /** 滚动容器，默认 window */\n    target?: () => HTMLElement | Window;\n    /** 滚动多少 px 后显示，默认 400 */\n    visibilityHeight?: number;\n    /** 点击回到顶部后的回调 */\n    onClick?: React.MouseEventHandler<HTMLDivElement>;\n    /** 自定义类名 */\n    className?: string;\n    /** 自定义样式 */\n    style?: React.CSSProperties;\n    /** 滚动动画时长(ms)，默认 300 */\n    duration?: number;\n}"
+        }
+      },
+      "defaults": {
+        "BackTop": {
+          "visibilityHeight": "400",
+          "duration": "300"
+        }
+      }
+    },
+    "Image": {
+      "exports": [
+        {
+          "name": "Image",
+          "typeOnly": false
+        },
+        {
+          "name": "ImageProps",
+          "typeOnly": true
+        },
+        {
+          "name": "ImageColor",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "ImageColor": {
+          "path": "src/components/Image/Image.tsx",
+          "line": 8,
+          "declaration": "export type ImageColor =\n    | 'white'\n    | 'default'\n    | 'app-pink'\n    | 'purple'\n    | 'app-blue'\n    | 'app-yellow'\n    | 'app-orange'\n    | 'app-teal'\n    | 'app-green'\n    | 'app-red'\n    | 'lime-green'\n    | 'yellow-green'\n    | 'brown'\n    | 'warm-peach-pink';"
+        },
+        "ImageProps": {
+          "path": "src/components/Image/Image.tsx",
+          "line": 24,
+          "declaration": "export interface ImageProps extends Omit<\n    React.ImgHTMLAttributes<HTMLImageElement>,\n    'src' | 'alt' | 'width' | 'height' | 'onLoad' | 'onError'\n> {\n    /** 图片地址（必填） */\n    src: string;\n    /** 图片替代文本（无障碍）；留空表示装饰性图片 */\n    alt?: string;\n    /** 图片宽度 */\n    width?: number | string;\n    /** 图片高度 */\n    height?: number | string;\n    /** 背景颜色（Card pattern 同款底色，无花纹；'white' 为纯白，默认 white；仅 variant='bordered' 时生效） */\n    color?: ImageColor;\n    /** 相框类型：'default' 卡片大阴影+大圆角（默认），'bordered' 边框柔和阴影+小圆角，'stamp' 邮票齿孔边框 */\n    variant?: 'default' | 'bordered' | 'stamp';\n    /** 邮票类型（variant='stamp'）下的发行年份，如「2026」，印在右上角照片上；留空不显示 */\n    stampYear?: string;\n    /** 是否启用懒加载 */\n    lazy?: boolean;\n    /** 点击图片弹出大图预览 */\n    preview?: boolean;\n    /** 图片加载完成回调 */\n    onLoad?: (e: React.SyntheticEvent<HTMLImageElement>) => void;\n    /** 图片加载失败回调 */\n    onError?: (e: React.SyntheticEvent<HTMLImageElement>) => void;\n}"
+        }
+      },
+      "defaults": {
+        "Image": {
+          "alt": "''",
+          "color": "'white'",
+          "variant": "'default'",
+          "lazy": "false",
+          "preview": "true"
+        }
+      }
+    },
+    "Countdown": {
+      "exports": [
+        {
+          "name": "Countdown",
+          "typeOnly": false
+        },
+        {
+          "name": "CountdownProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CountdownSize",
+          "typeOnly": true
+        },
+        {
+          "name": "CountdownVariant",
+          "typeOnly": true
+        },
+        {
+          "name": "CountdownReminderRule",
+          "typeOnly": true
+        },
+        {
+          "name": "CountdownShakeOptions",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CountdownSize": {
+          "path": "src/components/Countdown/Countdown.tsx",
+          "line": 6,
+          "declaration": "export type CountdownSize = 'small' | 'middle' | 'large';"
+        },
+        "CountdownVariant": {
+          "path": "src/components/Countdown/Countdown.tsx",
+          "line": 7,
+          "declaration": "export type CountdownVariant = 'default' | 'island';"
+        },
+        "CountdownReminderRule": {
+          "path": "src/components/Countdown/Countdown.tsx",
+          "line": 10,
+          "declaration": "export interface CountdownReminderRule {\n    /** 剩余秒数小于等于此值时生效，须为非负有限数；多档命中时取最小阈值 */\n    seconds: number;\n    /** 数字、分隔符与已开启数字块边框的颜色，支持 CSS 颜色或变量 */\n    color: string;\n}"
+        },
+        "CountdownProps": {
+          "path": "src/components/Countdown/Countdown.tsx",
+          "line": 17,
+          "declaration": "export interface CountdownProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'onChange' | 'prefix'> {\n    /** 结束时间，可以传时间戳或 Date */\n    value: number | Date;\n    /** 输出格式，支持 DD、HH、mm、ss，默认 HH:mm:ss */\n    format?: string;\n    /** 倒计时前的说明内容 */\n    prefix?: React.ReactNode;\n    /** 尺寸 */\n    size?: CountdownSize;\n    /** 显示风格 */\n    variant?: CountdownVariant;\n    /** 数字块是否带边框，默认无 */\n    bordered?: boolean;\n    /** 提醒配置：默认 false；true 使用 60 秒橙色 / 10 秒红色，数组完全替换默认规则 */\n    reminder?: boolean | readonly CountdownReminderRule[];\n    /** 抖动提醒，默认 false；兼容 true / 秒数简写，对象自定义阈值、节奏、位移、旋转及缓动 */\n    shake?: boolean | number | CountdownShakeOptions;\n    /** 剩余毫秒变化时触发 */\n    onChange?: (remaining: number) => void;\n    /** 倒计时归零时触发 */\n    onFinish?: () => void;\n}"
+        },
+        "CountdownShakeOptions": {
+          "path": "src/components/Countdown/motion.ts",
+          "line": 2,
+          "declaration": "export interface CountdownShakeOptions {\n    /** 开始抖动的剩余秒数，默认 5；非正数关闭 */\n    seconds?: number;\n    /** 加强阶段的剩余秒数，默认 3；0 关闭加强 */\n    urgentSeconds?: number;\n    /** 普通阶段周期，默认 1000ms，最小 16ms */\n    duration?: number;\n    /** 加强阶段周期，默认 650ms，最小 16ms */\n    urgentDuration?: number;\n    /** 普通阶段水平位移，默认 1.5px */\n    distance?: number;\n    /** 加强阶段水平位移，默认 2.5px */\n    urgentDistance?: number;\n    /** 普通阶段旋转角度，默认 0.6 度 */\n    rotation?: number;\n    /** 加强阶段旋转角度，默认 0.9 度 */\n    urgentRotation?: number;\n    /** CSS 缓动函数，默认沿用组件库令牌 */\n    easing?: string;\n}"
+        }
+      },
+      "defaults": {
+        "Countdown": {
+          "format": "'HH:mm:ss'",
+          "size": "'middle'",
+          "variant": "'default'",
+          "bordered": "false",
+          "reminder": "false",
+          "shake": "false"
+        }
+      }
+    },
+    "CountUp": {
+      "exports": [
+        {
+          "name": "CountUp",
+          "typeOnly": false
+        },
+        {
+          "name": "CountUpProps",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpSize",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpVariant",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpEasing",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpEasingName",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpEasingFunction",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpRenderState",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpCelebrateOptions",
+          "typeOnly": true
+        },
+        {
+          "name": "CountUpCompleteResult",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CountUpSize": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 4,
+          "declaration": "export type CountUpSize = 'small' | 'middle' | 'large';"
+        },
+        "CountUpVariant": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 5,
+          "declaration": "export type CountUpVariant = 'default' | 'island';"
+        },
+        "CountUpEasingName": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 8,
+          "declaration": "export type CountUpEasingName = 'linear' | 'easeInCubic' | 'easeOutCubic' | 'easeInOutCubic' | 'easeOutExpo';"
+        },
+        "CountUpEasingFunction": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 10,
+          "declaration": "export type CountUpEasingFunction = (progress: number) => number;"
+        },
+        "CountUpEasing": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 11,
+          "declaration": "export type CountUpEasing = CountUpEasingName | CountUpEasingFunction;"
+        },
+        "CountUpCompleteResult": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 14,
+          "declaration": "export interface CountUpCompleteResult {\n    /** 是否重播动画 */\n    shouldRepeat?: boolean;\n    /** 重播前的等待时间（秒），默认 0 */\n    delay?: number;\n    /** 重播时的起始值，默认回到 start */\n    newStartAt?: number;\n}"
+        },
+        "CountUpCelebrateOptions": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 23,
+          "declaration": "export interface CountUpCelebrateOptions {\n    /** 贴纸文案，任意内容；不传则不渲染贴纸 */\n    text?: React.ReactNode;\n}"
+        },
+        "CountUpRenderState": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 28,
+          "declaration": "export interface CountUpRenderState {\n    /** 当前展示值 */\n    value: number;\n    /** 重置到起始值并重新播放 */\n    reset: (newStartAt?: number) => void;\n}"
+        },
+        "CountUpProps": {
+          "path": "src/components/CountUp/CountUp.tsx",
+          "line": 35,
+          "declaration": "export interface CountUpProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'prefix' | 'children'> {\n    /** 起始值，默认 0 */\n    start?: number;\n    /** 目标值（比如本局总分） */\n    end: number;\n    /** 动画时长（秒），默认 2；传 0 直接显示目标值 */\n    duration?: number;\n    /** 是否正在计数，默认 false。改为 false 会暂停并保留当前值，再改回 true 从暂停处继续 */\n    isCounting?: boolean;\n    /** 小数位数，默认取 start / end 中较大的小数位数 */\n    decimalPlaces?: number;\n    /** 小数点符号，默认 '.' */\n    decimalSeparator?: string;\n    /** 千分位符号，默认 ''（不分组） */\n    thousandsSeparator?: string;\n    /** 缓动曲线，默认 'easeOutCubic' */\n    easing?: CountUpEasing;\n    /** 完全接管数字格式化，优先级高于 decimalPlaces / decimalSeparator / thousandsSeparator */\n    formatter?: (value: number) => React.ReactNode;\n    /** 展示值刷新间隔（秒），0 表示每帧刷新，默认 0 */\n    updateInterval?: number;\n    /** 数字前缀，如 '¥' */\n    prefix?: React.ReactNode;\n    /** 数字后缀，如 '分' */\n    suffix?: React.ReactNode;\n    /** 尺寸 */\n    size?: CountUpSize;\n    /** 显示风格 */\n    variant?: CountUpVariant;\n    /** 数字块是否带边框，默认无 */\n    bordered?: boolean;\n    /** 计数结束后的庆祝动效（数字弹跳 + 光环 + 星芒），传 text 会额外弹出一张贴纸，默认关闭 */\n    celebrate?: boolean | CountUpCelebrateOptions;\n    /** 展示值更新时触发（每帧触发，与 updateInterval 无关） */\n    onUpdate?: (value: number) => void;\n    /** 计数结束时触发，可返回 CountUpCompleteResult 以重播 */\n    onComplete?: (elapsedTime: number) => void | CountUpCompleteResult;\n    /**\n     * 渲染函数，可完全接管数字渲染，参数为 { value, reset }。\n     * 注意：数字块整体对辅助技术隐藏（aria-hidden），这里只放展示性内容，可聚焦元素请放到组件外面\n     */\n    children?: (state: CountUpRenderState) => React.ReactNode;\n}"
+        }
+      },
+      "defaults": {
+        "CountUp": {
+          "start": "0",
+          "duration": "2",
+          "isCounting": "false",
+          "decimalSeparator": "'.'",
+          "thousandsSeparator": "''",
+          "easing": "'easeOutCubic'",
+          "updateInterval": "0",
+          "size": "'middle'",
+          "variant": "'default'",
+          "bordered": "false",
+          "celebrate": "false"
+        }
+      }
+    },
+    "Time": {
+      "exports": [
+        {
+          "name": "Time",
+          "typeOnly": false
+        },
+        {
+          "name": "TimeProps",
+          "typeOnly": true
+        },
+        {
+          "name": "TimeLocale",
+          "typeOnly": true
+        },
+        {
+          "name": "TimeVariant",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "TimeLocale": {
+          "path": "src/components/Time/Time.tsx",
+          "line": 11,
+          "declaration": "export type TimeLocale = 'en' | 'zh-cn';"
+        },
+        "TimeVariant": {
+          "path": "src/components/Time/Time.tsx",
+          "line": 14,
+          "declaration": "export type TimeVariant = 'default' | 'game';"
+        },
+        "TimeProps": {
+          "path": "src/components/Time/Time.tsx",
+          "line": 16,
+          "declaration": "export interface TimeProps extends React.HTMLAttributes<HTMLDivElement> {\n    /** 展示变体，默认 default；game 为竖排 HUD 结构 */\n    variant?: TimeVariant;\n    /** 星期格式，支持 dayjs 核心 token（dddd / ddd / dd 等），默认 dddd */\n    weekdayFormat?: string;\n    /** 月日格式，支持 dayjs 核心 token（YYYY / MMM / M / D / dddd 等），默认 MMM D，zh-cn 下默认 M月D日 */\n    dateFormat?: string;\n    /** 日期行语言，决定 dddd / MMM 输出的语言名，默认 en */\n    locale?: TimeLocale;\n}"
+        }
+      },
+      "defaults": {
+        "Time": {
+          "variant": "'default'",
+          "weekdayFormat": "'dddd'",
+          "locale": "'en'"
+        }
+      }
+    },
+    "Carousel": {
+      "exports": [
+        {
+          "name": "Carousel",
+          "typeOnly": false
+        },
+        {
+          "name": "CarouselProps",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "CarouselProps": {
+          "path": "src/components/Carousel/Carousel.tsx",
+          "line": 4,
+          "declaration": "export interface CarouselProps extends Omit<React.HTMLAttributes<HTMLElement>, 'onChange'> {\n    /** 轮播内容，每个直接子元素为一张 */\n    children: React.ReactNode;\n    /** 当前索引，传入时为受控模式 */\n    activeIndex?: number;\n    /** 非受控模式的初始索引 */\n    defaultActiveIndex?: number;\n    /** 切换后的回调 */\n    onChange?: (index: number) => void;\n    /** 是否自动播放 */\n    autoplay?: boolean;\n    /** 自动播放间隔，单位毫秒 */\n    interval?: number;\n    /** 是否首尾循环 */\n    loop?: boolean;\n    /** 是否显示左右箭头 */\n    showArrows?: boolean;\n    /** 是否显示圆点指示器 */\n    showDots?: boolean;\n    /** 鼠标悬停时是否暂停自动播放；键盘焦点进入时始终暂停 */\n    pauseOnHover?: boolean;\n}"
+        }
+      },
+      "defaults": {
+        "Carousel": {
+          "defaultActiveIndex": "0",
+          "autoplay": "false",
+          "interval": "3_000",
+          "loop": "true",
+          "showArrows": "true",
+          "showDots": "true",
+          "pauseOnHover": "true",
+          "'aria-label'": "'轮播图'"
+        }
+      }
+    },
+    "Upload": {
+      "exports": [
+        {
+          "name": "Upload",
+          "typeOnly": false
+        },
+        {
+          "name": "UploadProps",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadProgressConfig",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadProgressType",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadFile",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadFileStatus",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadListType",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadCustomRequestOptions",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadChangeParam",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadShowUploadList",
+          "typeOnly": true
+        },
+        {
+          "name": "UploadOnChange",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "UploadFileStatus": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 10,
+          "declaration": "export type UploadFileStatus = 'uploading' | 'done' | 'error' | 'removed';"
+        },
+        "UploadListType": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 13,
+          "declaration": "export type UploadListType = 'text' | 'picture' | 'picture-card';"
+        },
+        "UploadProgressType": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 16,
+          "declaration": "export type UploadProgressType = 'bar' | 'background';"
+        },
+        "UploadProgressConfig": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 19,
+          "declaration": "export interface UploadProgressConfig extends Pick<\n    ProgressProps,\n    'color' | 'wave' | 'animated' | 'showInfo' | 'duration'\n> {\n    /** 展示方式，默认 bar；background 将整个文件项背景作为进度区域 */\n    type?: UploadProgressType;\n}"
+        },
+        "UploadFile": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 28,
+          "declaration": "export interface UploadFile {\n    /** 唯一标识 */\n    uid: string;\n    /** 文件名 */\n    name: string;\n    /** 字节数 */\n    size?: number;\n    /** MIME 类型 */\n    type?: string;\n    /** 上传状态，默认 'uploading'；删除时经 onChange 上报为 'removed' */\n    status?: UploadFileStatus;\n    /** 上传进度 0–100 */\n    percent?: number;\n    /** 下载/服务端地址（语义上区别于缩略图）；由自定义/受控 fileList 或服务端提供 */\n    url?: string;\n    /** 缩略图地址（与本地上传时组件自动生成的 ObjectURL）；展示时优先于 url */\n    thumbUrl?: string;\n    /** 用户选择的原始 File 对象（beforeUpload 返回转换后的 File 时，这里仍是未转换的原始文件） */\n    originFileObj?: File;\n    /** 服务端返回（action XHR 的 response，或 customRequest 调 onSuccess(resp) 时传入） */\n    response?: unknown;\n    /** 失败信息（action XHR 出错，或 customRequest 调 onError(err) 时传入） */\n    error?: unknown;\n}"
+        },
+        "UploadCustomRequestOptions": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 54,
+          "declaration": "export interface UploadCustomRequestOptions {\n    file: File;\n    /** 上报进度 0–100 */\n    onProgress: (percent: number) => void;\n    /** 标记成功，可附带服务端返回 */\n    onSuccess: (response?: unknown) => void;\n    /** 标记失败，可附带错误信息 */\n    onError: (error?: unknown) => void;\n}"
+        },
+        "UploadChangeParam": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 65,
+          "declaration": "export interface UploadChangeParam {\n    /** 本次发生变化的文件 */\n    file: UploadFile;\n    /** 最新文件列表（受控模式下以此为准） */\n    fileList: UploadFile[];\n    /** 进度事件（仅 XHR 上传进度跳变时携带） */\n    event?: ProgressEvent;\n}"
+        },
+        "UploadShowUploadList": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 75,
+          "declaration": "export interface UploadShowUploadList {\n    /** 是否显示预览图标（picture-card 下点击缩略图触发 onPreview），默认 true */\n    showPreviewIcon?: boolean;\n    /** 是否显示删除图标，默认 true */\n    showRemoveIcon?: boolean;\n}"
+        },
+        "UploadOnChange": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 82,
+          "declaration": "export type UploadOnChange = (info: UploadChangeParam) => void;"
+        },
+        "UploadProps": {
+          "path": "src/components/Upload/Upload.tsx",
+          "line": 84,
+          "declaration": "export interface UploadProps {\n    /** 接受的文件类型，透传给 <input accept>，如 \"image/*\" 或 \".pdf,.png\" */\n    accept?: string;\n    /** 是否支持多选 */\n    multiple?: boolean;\n    /**\n     * 最多上传的文件数。语义如下：\n     * - `1`：新文件替换已有的那个（头像 / 单文件场景）\n     * - `>1`：保留最早的 N 个，超出的新文件直接丢弃且不触发 onChange（改用 onExceed 通知）\n     * 触发区 / 添加块始终可点，由消费方决定是否自行隐藏。\n     * `0` 或负数视为未设置（不限量）。\n     */\n    maxCount?: number;\n    /** 是否禁用 */\n    disabled?: boolean;\n    /** 是否按目录选择上传（透传 webkitdirectory，浏览器支持整文件夹选择） */\n    directory?: boolean;\n    /** 文件列表（受控）；传入后列表完全由外部驱动 */\n    fileList?: UploadFile[];\n    /** 默认文件列表（非受控） */\n    defaultFileList?: UploadFile[];\n    /** 列表形态：text 文件行 / picture 带行内缩略图 / picture-card 图片卡片，默认 'text' */\n    listType?: UploadListType;\n    /** 是否展示文件列表，或传入对象分别控制预览/删除图标，默认 true */\n    showUploadList?: boolean | UploadShowUploadList;\n    /** 上传中的进度配置；默认 false 保留转圈与百分比，传对象启用条形或背景进度 */\n    progress?: false | UploadProgressConfig;\n    /** 点击预览（picture-card 缩略图或 picture/text 行图片的预览图标）时触发 */\n    onPreview?: (file: UploadFile) => void;\n    /** 是否开启拖拽上传区域 */\n    drag?: boolean;\n    /** 触发区下方的提示文字 */\n    tip?: React.ReactNode;\n    /** 自定义触发区内容（text / drag）；picture-card 下自定义添加块图标 */\n    children?: React.ReactNode;\n    /** 上传前的钩子；返回 false（或 Promise<false>）则跳过该文件，返回 File（或 Promise<File>）则改为上传该转换后的文件 */\n    beforeUpload?: (file: File, fileList: File[]) => boolean | File | Promise<boolean | File>;\n    /** 自定义上传实现；优先级高于 action（若同时提供则优先 customRequest） */\n    customRequest?: (options: UploadCustomRequestOptions) => void;\n    /**\n     * 上传地址；提供时用原生 XMLHttpRequest 真实上传（优先级低于 customRequest）。\n     * 也接受 (file) => 地址 或异步 (file) => Promise<地址> 的形式（便于每文件取 OSS 直传签名）。\n     * 解析结果为空字符串时该文件标记为 error，不会静默停在 uploading。\n     */\n    action?: string | ((file: File) => string | Promise<string>);\n    /** 请求方法，默认 POST */\n    method?: 'POST' | 'PUT' | 'PATCH';\n    /** 追加到请求的自定义请求头 */\n    headers?: Record<string, string>;\n    /** 随文件一起提交的附加表单字段；也接受 (file) => 字段 或异步 (file) => Promise<字段> 的形式 */\n    data?:\n        | Record<string, unknown>\n        | ((file: File) => Record<string, unknown> | undefined | Promise<Record<string, unknown> | undefined>);\n    /** 文件字段名，默认 'file' */\n    name?: string;\n    /** 是否携带跨域凭证（withCredentials） */\n    withCredentials?: boolean;\n    /** 列表变化回调（新增/进度/完成/删除都会触发），参数为 { file, fileList, event? } */\n    onChange?: UploadOnChange;\n    /**\n     * 选中的文件超出 maxCount 被丢弃时触发（组件自身静默丢弃，用它提示用户「已达上限」）。\n     * 参数为被丢弃的原始 File 列表与当前文件列表。仅在 maxCount > 1 的丢弃分支触发，\n     * maxCount === 1 属于替换语义，不触发。\n     */\n    onExceed?: (files: File[], fileList: UploadFile[]) => void;\n    /** 删除前的钩子；返回 false（或 Promise<false>）则阻止删除 */\n    onRemove?: (file: UploadFile) => boolean | void | Promise<boolean | void>;\n    /** 无可见说明时的无障碍标签（默认「上传文件」） */\n    'aria-label'?: string;\n    /** 额外类名 */\n    className?: string;\n    /** 行内样式 */\n    style?: React.CSSProperties;\n}"
+        }
+      },
+      "defaults": {
+        "Upload": {
+          "multiple": "false",
+          "disabled": "false",
+          "directory": "false",
+          "listType": "'text'",
+          "showUploadList": "true",
+          "progress": "false",
+          "drag": "false",
+          "method": "'POST'"
+        }
+      }
+    },
+    "Chart": {
+      "exports": [
+        {
+          "name": "Chart",
+          "typeOnly": false
+        },
+        {
+          "name": "ChartProps",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartType",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartSeries",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartDatum",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartPoint",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartCandle",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartMapRegion",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartDataEvent",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartTooltipOptions",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartTooltipContext",
+          "typeOnly": true
+        },
+        {
+          "name": "ChartTooltipItem",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "DataPoint": {
+          "path": "src/components/Chart/geometry.ts",
+          "line": 28,
+          "declaration": "export interface DataPoint extends ChartDataEvent {\n    /** 图形填充色 */\n    color: string;\n    /** 调用方显式指定的系列色或单点色；未指定时为空，由图形自行决定默认配色 */\n    customColor?: string;\n    /** 横坐标 */\n    x: number;\n    /** 气泡权重 */\n    size: number;\n    /** K 线完整数据 */\n    candle?: ChartCandle;\n}"
+        },
+        "ChartMark": {
+          "path": "src/components/Chart/geometry.ts",
+          "line": 41,
+          "declaration": "export interface ChartMark {\n    /** 稳定标识 */\n    key: string;\n    /** 图形 */\n    node: React.ReactNode;\n    /** 原始数据 */\n    point: DataPoint;\n    /** 提示横坐标 */\n    x: number;\n    /** 提示纵坐标 */\n    y: number;\n    /** 分类中心或时间坐标，用于整列/整行命中，不受分组柱偏移影响 */\n    axisPosition?: number;\n}"
+        },
+        "SceneContext": {
+          "path": "src/components/Chart/geometry.ts",
+          "line": 56,
+          "declaration": "export interface SceneContext {\n    /** 公开配置 */\n    props: ChartProps;\n    /** 可见有效数据 */\n    points: DataPoint[];\n    /** 绘图区宽度 */\n    width: number;\n    /** 绘图区高度 */\n    height: number;\n    /** 数值文本格式化 */\n    format: (value: number) => string;\n}"
+        },
+        "ChartScene": {
+          "path": "src/components/Chart/geometry.ts",
+          "line": 69,
+          "declaration": "export interface ChartScene {\n    /** 网格、坐标、装饰线等不参与交互的内容 */\n    background: React.ReactNode;\n    /** 数据图形 */\n    marks: ChartMark[];\n    /** 同系列的折线、面积或雷达填充，用于图例联动 */\n    layers?: { seriesIndex: number; node: React.ReactNode }[];\n    /** 坐标绘图区；辅助线与指针命中共用同一边界 */\n    plot?: { left: number; right: number; top: number; bottom: number; horizontal: boolean };\n    /** 雷达圆形命中边界与维度数量；独立于笛卡尔辅助线区域 */\n    polarPlot?: { cx: number; cy: number; radius: number; count: number };\n}"
+        },
+        "ChartType": {
+          "path": "src/components/Chart/types.ts",
+          "line": 4,
+          "declaration": "export type ChartType =\n    | 'column'\n    | 'bar'\n    | 'line'\n    | 'area'\n    | 'mount'\n    | 'mix'\n    | 'scatter'\n    | 'bubble'\n    | 'pie'\n    | 'ring'\n    | 'rose'\n    | 'radar'\n    | 'arcbar'\n    | 'gauge'\n    | 'funnel'\n    | 'word'\n    | 'candle'\n    | 'map'\n    | 'time';"
+        },
+        "ChartPoint": {
+          "path": "src/components/Chart/types.ts",
+          "line": 26,
+          "declaration": "export interface ChartPoint {\n    /** 数据名称，用于提示、扇区图例和地图区域匹配 */\n    name?: string;\n    /** 数值 */\n    value?: number;\n    /** 横坐标；time 类型使用毫秒时间戳 */\n    x?: number;\n    /** 纵坐标 */\n    y?: number;\n    /** 气泡正数权重，面积与权重成正比，默认 1；非正数不绘制 */\n    size?: number;\n    /** 单点颜色，优先于系列色 */\n    color?: string;\n}"
+        },
+        "ChartCandle": {
+          "path": "src/components/Chart/types.ts",
+          "line": 42,
+          "declaration": "export interface ChartCandle {\n    /** 名称，通常为日期 */\n    name?: string;\n    /** 开盘值 */\n    open: number;\n    /** 收盘值 */\n    close: number;\n    /** 最低值 */\n    low: number;\n    /** 最高值 */\n    high: number;\n}"
+        },
+        "ChartDatum": {
+          "path": "src/components/Chart/types.ts",
+          "line": 56,
+          "declaration": "export type ChartDatum = number | null | ChartPoint | ChartCandle;"
+        },
+        "ChartSeries": {
+          "path": "src/components/Chart/types.ts",
+          "line": 59,
+          "declaration": "export interface ChartSeries {\n    /** 图例与提示使用的系列名 */\n    name: string;\n    /** 数值、坐标或 K 线数据 */\n    data: readonly ChartDatum[];\n    /** 系列颜色 */\n    color?: string;\n    /** 仅 mix 使用，默认 column；共用同一数值轴 */\n    type?: 'column' | 'line' | 'area';\n}"
+        },
+        "ChartMapRegion": {
+          "path": "src/components/Chart/types.ts",
+          "line": 71,
+          "declaration": "export interface ChartMapRegion {\n    /** 与数据点 name 对应的区域名 */\n    name: string;\n    /** 多边形轮廓；相交/嵌套轮廓按 evenodd 填充规则绘制 */\n    polygons: readonly (readonly (readonly [number, number])[])[];\n}"
+        },
+        "ChartDataEvent": {
+          "path": "src/components/Chart/types.ts",
+          "line": 79,
+          "declaration": "export interface ChartDataEvent {\n    /** 图表类型 */\n    type: ChartType;\n    /** 原始系列下标 */\n    seriesIndex: number;\n    /** 原始数据下标 */\n    dataIndex: number;\n    /** 系列名称 */\n    seriesName: string;\n    /** 数据名称 */\n    name: string;\n    /** 数值；K 线为收盘值 */\n    value: number;\n    /** 调用方传入的原始数据 */\n    datum: ChartDatum;\n}"
+        },
+        "ChartTooltipItem": {
+          "path": "src/components/Chart/types.ts",
+          "line": 97,
+          "declaration": "export interface ChartTooltipItem extends ChartDataEvent {\n    /** 图形颜色 */\n    color: string;\n    /** 已格式化的数值，包含坐标或 K 线信息 */\n    formattedValue: string;\n    /** 饼/环/玫瑰占比，或漏斗相对首阶段比例；范围口径为百分数 */\n    percentage?: number;\n    /** 漏斗相对上一个可见阶段的转化率，百分数；分母为零时省略 */\n    conversion?: number;\n}"
+        },
+        "ChartTooltipContext": {
+          "path": "src/components/Chart/types.ts",
+          "line": 109,
+          "declaration": "export interface ChartTooltipContext {\n    /** 图表类型 */\n    type: ChartType;\n    /** 当前分类或项目名称 */\n    name: string;\n    /** 当前可见系列或单点数据 */\n    items: readonly ChartTooltipItem[];\n    /** 是否通过点击或键盘锁定 */\n    locked: boolean;\n}"
+        },
+        "ChartTooltipOptions": {
+          "path": "src/components/Chart/types.ts",
+          "line": 121,
+          "declaration": "export interface ChartTooltipOptions {\n    /** axis 聚合同分类/同时间/同雷达维度；其余图表回退单点，默认 axis */\n    trigger?: 'axis' | 'item';\n    /** 显示坐标辅助线，默认 true */\n    crosshair?: boolean;\n    /** 显示占比与漏斗转化率，默认 true */\n    showPercentage?: boolean;\n    /** 自定义提示内容；返回 null 时隐藏提示 */\n    render?: (context: ChartTooltipContext) => React.ReactNode;\n}"
+        },
+        "ChartProps": {
+          "path": "src/components/Chart/types.ts",
+          "line": 133,
+          "declaration": "export interface ChartProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'title' | 'children'> {\n    /** 图表类型，默认 column */\n    type?: ChartType;\n    /** 数据系列；饼/环/玫瑰/漏斗/词云/地图读取首个系列 */\n    series: readonly ChartSeries[];\n    /** 分类标签；缺省时采用点名称或从 1 开始的序号 */\n    categories?: readonly string[];\n    /** 标题 */\n    title?: React.ReactNode;\n    /** 辅助说明 */\n    description?: React.ReactNode;\n    /** 绘图区高度，默认 300，最小 180px */\n    height?: number;\n    /** 配色组；系列色与单点色优先于此值 */\n    colors?: readonly string[];\n    /** 显示可点击图例，默认 true */\n    legend?: boolean;\n    /** 数据提示开关或配置，默认 true；触摸或键盘聚焦也可查看 */\n    tooltip?: boolean | ChartTooltipOptions;\n    /** 高亮当前数据或图例并淡化其他图形，默认 true */\n    highlight?: boolean;\n    /** 点击/Enter/Space 锁定读数，再次激活或 Escape 解除，默认 true */\n    selectable?: boolean;\n    /** 柱状/条状图采用正负分开的堆叠，默认 false */\n    stacked?: boolean;\n    /** 折线/面积/混合/时序图使用平滑曲线，山峰图使用圆润峰顶，默认 false */\n    smooth?: boolean;\n    /** 显示坐标轴与网格，默认 true */\n    showAxes?: boolean;\n    /** 显示扇区、漏斗或数据点标签，默认 false */\n    showLabels?: boolean;\n    /** 数值轴/雷达/仪表盘最小值；圆弧与仪表盘默认 0 */\n    min?: number;\n    /** 数值轴/雷达/仪表盘最大值；圆弧与仪表盘默认 100 */\n    max?: number;\n    /** 数值格式化，供刻度、数据提示、数值中心使用 */\n    valueFormatter?: (value: number) => string;\n    /** 数值横轴格式化；时序图默认显示本地 HH:mm */\n    xFormatter?: (value: number) => string;\n    /** 地图轮廓，仅 map 使用；不内置或请求地理数据 */\n    regions?: readonly ChartMapRegion[];\n    /** 加载状态，默认 false */\n    loading?: boolean;\n    /** 空态内容 */\n    emptyText?: React.ReactNode;\n    /** 入场淡入，默认 true；遵循减少动态效果设置 */\n    animated?: boolean;\n    /** 数据点击/Enter/Space 回调 */\n    onDataClick?: (event: ChartDataEvent) => void;\n}"
+        }
+      },
+      "defaults": {
+        "Chart": {
+          "type": "'column'",
+          "height": "300",
+          "colors": "CHART_COLORS",
+          "legend": "true",
+          "tooltip": "true",
+          "highlight": "true",
+          "selectable": "true",
+          "stacked": "false",
+          "smooth": "false",
+          "showAxes": "true",
+          "showLabels": "false",
+          "valueFormatter": "defaultFormat",
+          "loading": "false",
+          "emptyText": "'暂无数据'",
+          "animated": "true"
+        }
+      }
+    },
+    "NoData": {
+      "exports": [
+        {
+          "name": "NoData",
+          "typeOnly": false
+        },
+        {
+          "name": "NoDataProps",
+          "typeOnly": true
+        },
+        {
+          "name": "NoDataSize",
+          "typeOnly": true
+        },
+        {
+          "name": "NoDataVariant",
+          "typeOnly": true
+        }
+      ],
+      "declarations": {
+        "NoDataSize": {
+          "path": "src/components/NoData/NoData.tsx",
+          "line": 6,
+          "declaration": "export type NoDataSize = 'small' | 'medium' | 'large';"
+        },
+        "NoDataVariant": {
+          "path": "src/components/NoData/NoData.tsx",
+          "line": 8,
+          "declaration": "export type NoDataVariant = 'default' | 'search' | 'simple';"
+        },
+        "NoDataProps": {
+          "path": "src/components/NoData/NoData.tsx",
+          "line": 11,
+          "declaration": "export interface NoDataProps extends Omit<React.HTMLAttributes<HTMLDivElement>, 'title'> {\n    /** 展示风格，默认 default */\n    variant?: NoDataVariant;\n    /** 尺寸，默认 medium */\n    size?: NoDataSize;\n    /** 标题，默认“暂无数据”，search 默认“没有找到相关结果”；null 隐藏 */\n    title?: React.ReactNode;\n    /** 说明内容，默认不显示 */\n    description?: React.ReactNode;\n    /** 自定义装饰图标；null 或 false 隐藏图标 */\n    icon?: React.ReactNode;\n    /** 操作区，推荐放置 Button；优先于 children */\n    extra?: React.ReactNode;\n    /** 操作区的简写 */\n    children?: React.ReactNode;\n    /** 显示奶油色背景与沙色虚线边框，默认 false */\n    bordered?: boolean;\n}"
+        }
+      },
+      "defaults": {
+        "NoData": {
+          "variant": "'default'",
+          "size": "'medium'",
+          "bordered": "false"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3358 @@
+{
+  "schemaVersion": 1,
+  "upstream": {
+    "package": "animal-island-ui",
+    "repository": "https://github.com/guokaigdg/animal-island-ui",
+    "version": "4.0.2",
+    "tag": "v4.0.2",
+    "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853",
+    "snapshot": "upstream/animal-island-ui-4.0.2",
+    "metadata": "upstream/animal-island-ui-4.0.2.metadata.json"
+  },
+  "layers": {
+    "tokens": "tokens/",
+    "animationTokens": "tokens/animation/",
+    "motion": "motion/",
+    "contracts": "contracts/",
+    "components": "ui-kit/",
+    "demo": "app/"
+  },
+  "mappings": {
+    "designTokens": [
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-primary-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@primary-color"
+        },
+        "value": "#19c8b9",
+        "compose": "IslandTokens.colors.primary.normal",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-primary-color-hover",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@primary-color-hover"
+        },
+        "value": "#3dd4c6",
+        "compose": "IslandTokens.colors.primary.hover",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-primary-color-active",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@primary-color-active"
+        },
+        "value": "#50b9ab",
+        "compose": "IslandTokens.colors.primary.active",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-primary-color-bg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@primary-color-bg"
+        },
+        "value": "#e6f9f6",
+        "compose": "IslandTokens.colors.primaryBackground",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-success-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@success-color"
+        },
+        "value": "#6fba2c",
+        "compose": "IslandTokens.colors.success.normal",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-success-color-hover",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@success-color-hover"
+        },
+        "value": "#85cc45",
+        "compose": "IslandTokens.colors.success.hover",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-success-color-active",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@success-color-active"
+        },
+        "value": "#5a9e1e",
+        "compose": "IslandTokens.colors.success.active",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-warning-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@warning-color"
+        },
+        "value": "#f5c31c",
+        "compose": "IslandTokens.colors.warning.normal",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-warning-color-hover",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@warning-color-hover"
+        },
+        "value": "#f7d04a",
+        "compose": "IslandTokens.colors.warning.hover",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-warning-color-active",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@warning-color-active"
+        },
+        "value": "#dba90e",
+        "compose": "IslandTokens.colors.warning.active",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-error-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@error-color"
+        },
+        "value": "#e05a5a",
+        "compose": "IslandTokens.colors.error.normal",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-error-color-hover",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@error-color-hover"
+        },
+        "value": "#e87878",
+        "compose": "IslandTokens.colors.error.hover",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-error-color-active",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@error-color-active"
+        },
+        "value": "#c94444",
+        "compose": "IslandTokens.colors.error.active",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-text-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@text-color"
+        },
+        "value": "#794f27",
+        "compose": "IslandTokens.colors.text",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-text-color-secondary",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@text-color-secondary"
+        },
+        "value": "#9f927d",
+        "compose": "IslandTokens.colors.textSecondary",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-text-color-muted",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@text-color"
+        },
+        "value": "#794f27",
+        "compose": "IslandTokens.colors.textMuted",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-text-color-disabled",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@text-color-disabled"
+        },
+        "value": "#c4b89e",
+        "compose": "IslandTokens.colors.textDisabled",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-color"
+        },
+        "value": "#dcd8d1",
+        "compose": "IslandTokens.colors.border",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-color-hover",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-color-hover"
+        },
+        "value": "#827157",
+        "compose": "IslandTokens.colors.borderHover",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-color-light",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-color-light"
+        },
+        "value": "#e8e2d6",
+        "compose": "IslandTokens.colors.borderLight",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-bg-color",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@bg-color"
+        },
+        "value": "#f8f8f0",
+        "compose": "IslandTokens.colors.background",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-bg-color-secondary",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@bg-color-secondary"
+        },
+        "value": "#f0e8d8",
+        "compose": "IslandTokens.colors.backgroundSecondary",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-bg-color-disabled",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@bg-color-disabled"
+        },
+        "value": "#f0ece2",
+        "compose": "IslandTokens.colors.backgroundDisabled",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-mask-bg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@mask-bg"
+        },
+        "value": "rgba(0, 0, 0, 0.35)",
+        "compose": "IslandTokens.colors.mask",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-font-family",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@font-family"
+        },
+        "value": "Nunito, 'Noto Sans SC', -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif !important",
+        "compose": "IslandTokens.typography.fontFamily",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-font-size-sm",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@font-size-sm"
+        },
+        "value": "12px",
+        "compose": "IslandTokens.typography.smallSize",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-font-size-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@font-size-base"
+        },
+        "value": "14px",
+        "compose": "IslandTokens.typography.baseSize",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-font-size-lg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@font-size-lg"
+        },
+        "value": "16px",
+        "compose": "IslandTokens.typography.largeSize",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-line-height-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@line-height-base"
+        },
+        "value": "1.5715",
+        "compose": "IslandTokens.typography.lineHeightRatio",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-spacing-xs",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@spacing-xs"
+        },
+        "value": "4px",
+        "compose": "IslandTokens.spacing.xs",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-spacing-sm",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@spacing-sm"
+        },
+        "value": "8px",
+        "compose": "IslandTokens.spacing.sm",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-spacing-md",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@spacing-md"
+        },
+        "value": "12px",
+        "compose": "IslandTokens.spacing.md",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-spacing-lg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@spacing-lg"
+        },
+        "value": "16px",
+        "compose": "IslandTokens.spacing.lg",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-spacing-xl",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@spacing-xl"
+        },
+        "value": "24px",
+        "compose": "IslandTokens.spacing.xl",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-radius-sm",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-radius-sm"
+        },
+        "value": "16px",
+        "compose": "IslandTokens.borders.radiusSmall",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-radius-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-radius-base"
+        },
+        "value": "18px",
+        "compose": "IslandTokens.borders.radiusBase",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-radius-lg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-radius-lg"
+        },
+        "value": "24px",
+        "compose": "IslandTokens.borders.radiusLarge",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-border-width",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@border-width"
+        },
+        "value": "2px",
+        "compose": "IslandTokens.borders.width",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-shadow-sm",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@shadow-sm"
+        },
+        "value": "0 2px 4px 0 rgba(61, 52, 40, 0.06)",
+        "compose": "IslandTokens.shadows.small",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-shadow-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@shadow-base"
+        },
+        "value": "0 3px 10px 0 rgba(61, 52, 40, 0.1)",
+        "compose": "IslandTokens.shadows.base",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-shadow-lg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@shadow-lg"
+        },
+        "value": "0 8px 24px 0 rgba(61, 52, 40, 0.14)",
+        "compose": "IslandTokens.shadows.large",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-height-sm",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@height-sm"
+        },
+        "value": "32px",
+        "compose": "IslandTokens.controlHeights.small",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-height-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@height-base"
+        },
+        "value": "40px",
+        "compose": "IslandTokens.controlHeights.base",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-height-lg",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@height-lg"
+        },
+        "value": "48px",
+        "compose": "IslandTokens.controlHeights.large",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/variables.less",
+        "symbol": "@focus-yellow",
+        "value": "@warning-color",
+        "compose": "IslandSourceDefaults.checkboxFocusYellow",
+        "scope": "compile-time"
+      },
+      {
+        "upstream": "src/styles/variables.less",
+        "symbol": "@shadow-color-light",
+        "value": "rgba(61, 52, 40, 0.08)",
+        "compose": "IslandSourceDefaults.shadowColorLight",
+        "scope": "compile-time"
+      }
+    ],
+    "stylePresets": [
+      {
+        "id": "Avatar",
+        "sources": [
+          "src/components/Avatar/avatar.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-primary-color",
+          "--animal-primary-color-bg"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Avatar.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "BackTop",
+        "sources": [
+          "src/components/BackTop/back-top.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.Modal"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/BackTop.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Background",
+        "sources": [
+          "src/components/Background/background.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Background.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Badge",
+        "sources": [
+          "src/components/Badge/badge.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-shadow-sm"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Badge.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Button",
+        "sources": [
+          "src/components/Button/button.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color",
+          "--animal-border-radius-lg",
+          "--animal-border-radius-sm",
+          "--animal-border-width",
+          "--animal-error-color",
+          "--animal-error-color-active",
+          "--animal-error-color-hover",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-shadow-base",
+          "--animal-shadow-sm",
+          "--animal-spacing-lg",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandStyles.button",
+          "IslandStyles.primaryButtonShadows",
+          "IslandIconSize.buttonLoading"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Button.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Calendar",
+        "sources": [
+          "src/components/Calendar/calendar.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-font-family"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Calendar.md",
+        "localCustomProperties": [
+          "--animal-calendar-accent",
+          "--animal-calendar-accent-soft",
+          "--animal-calendar-accent-tint",
+          "--animal-calendar-bar-height",
+          "--animal-calendar-bar-left",
+          "--animal-calendar-bar-top",
+          "--animal-calendar-bar-width",
+          "--animal-calendar-cell-height",
+          "--animal-calendar-col-width",
+          "--animal-calendar-header-height",
+          "--animal-calendar-number-size",
+          "--animal-calendar-row-height",
+          "--animal-calendar-scale"
+        ]
+      },
+      {
+        "id": "Card",
+        "sources": [
+          "src/components/Card/card.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Card.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Carousel",
+        "sources": [
+          "src/components/Carousel/carousel.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-shadow-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandBreakpoints.narrowViewportMax"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Carousel.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Chart",
+        "sources": [
+          "src/components/Chart/chart.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-primary-color",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandBreakpoints.narrowViewportMax"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Chart.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Checkbox",
+        "sources": [
+          "src/components/Checkbox/checkbox.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Checkbox.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "CodeBlock",
+        "sources": [
+          "src/components/CodeBlock/code-block.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/CodeBlock.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Collapse",
+        "sources": [
+          "src/components/Collapse/collapse.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-border-radius-base",
+          "--animal-border-width",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-spacing-lg",
+          "--animal-spacing-md",
+          "--animal-spacing-sm",
+          "--animal-spacing-xl",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandIconSize.collapseFish"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Collapse.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "CountUp",
+        "sources": [
+          "src/components/CountUp/count-up.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/CountUp.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Countdown",
+        "sources": [
+          "src/components/Countdown/countdown.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandBreakpoints.narrowViewportMax"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Countdown.md",
+        "localCustomProperties": [
+          "--animal-countdown-reminder-color"
+        ]
+      },
+      {
+        "id": "Cursor",
+        "sources": [
+          "src/components/Cursor/cursor.css"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Cursor.md",
+        "localCustomProperties": [
+          "--animal-cursor-hotspot",
+          "--animal-cursor-img",
+          "--animal-selection-bg",
+          "--animal-selection-fg"
+        ]
+      },
+      {
+        "id": "DatePicker",
+        "sources": [
+          "src/components/DatePicker/date-picker.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandStyles.pickerTrigger",
+          "IslandOverlayOrder.Modal",
+          "IslandPickerStyles",
+          "PickerColors"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/DatePicker.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Divider",
+        "sources": [
+          "src/components/Divider/divider.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Divider.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Drawer",
+        "sources": [
+          "src/components/Drawer/drawer.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.DrawerPanel"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Drawer.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Footer",
+        "sources": [
+          "src/components/Footer/footer.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Footer.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Form",
+        "sources": [
+          "src/components/Form/Form.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@error-color",
+          "@success-color",
+          "@warning-color"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Form.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Image",
+        "sources": [
+          "src/components/Image/image.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.Modal"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Image.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Input",
+        "sources": [
+          "src/components/Input/input.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-error-color-active",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-base",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-line-height-base",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-warning-color-active"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandStyles.input"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Input.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Loading",
+        "sources": [
+          "src/components/Loading/loading.module.less",
+          "src/components/Loading/sailboat.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.Loading"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Loading.md",
+        "localCustomProperties": [
+          "--animal-loading-mask-duration",
+          "--animal-loading-mask-r",
+          "--animal-sailboat-wave-scroll"
+        ]
+      },
+      {
+        "id": "Modal",
+        "sources": [
+          "src/components/Modal/modal.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-mask-bg"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.Modal"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Modal.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "NoData",
+        "sources": [
+          "src/components/NoData/no-data.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/NoData.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Notification",
+        "sources": [
+          "src/components/Notification/notification.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.Notification"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Notification.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Pagination",
+        "sources": [
+          "src/components/Pagination/pagination.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.PaginationOptions"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Pagination.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Progress",
+        "sources": [
+          "src/components/Progress/progress.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandStyles.progressFill"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Progress.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Radio",
+        "sources": [
+          "src/components/Radio/radio.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Radio.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Rate",
+        "sources": [
+          "src/components/Rate/rate.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-spacing-sm",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-warning-color",
+          "--animal-warning-color-active"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Rate.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Scrollbar",
+        "sources": [
+          "src/components/Scrollbar/scrollbar.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color-secondary",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Scrollbar.md",
+        "localCustomProperties": [
+          "--animal-scrollbar-size",
+          "--animal-scrollbar-thumb",
+          "--animal-scrollbar-thumb-hover",
+          "--animal-scrollbar-track"
+        ]
+      },
+      {
+        "id": "Select",
+        "sources": [
+          "src/components/Select/select.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease"
+        ],
+        "lessTokens": [],
+        "compose": [
+          "IslandOverlayOrder.AnchoredHint"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Select.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Skeleton",
+        "sources": [
+          "src/components/Skeleton/skeleton.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Skeleton.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Switch",
+        "sources": [
+          "src/components/Switch/switch.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-motion-duration-base",
+          "--animal-motion-ease"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Switch.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Table",
+        "sources": [
+          "src/components/Table/table.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Table.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Tabs",
+        "sources": [
+          "src/components/Tabs/tabs.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-font-size-base",
+          "--animal-line-height-base",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [
+          "@bg-color",
+          "@border-color-light",
+          "@border-radius-lg",
+          "@border-width",
+          "@font-family",
+          "@font-size-base",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-color-light",
+          "@spacing-lg",
+          "@spacing-sm",
+          "@spacing-xl",
+          "@spacing-xs",
+          "@text-color"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Tabs.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Tag",
+        "sources": [
+          "src/components/Tag/tag.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Tag.md",
+        "localCustomProperties": [
+          "--animal-focus-yellow"
+        ]
+      },
+      {
+        "id": "Time",
+        "sources": [
+          "src/components/Time/time.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-font-size-sm",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-bg",
+          "--animal-shadow-sm",
+          "--animal-spacing-md",
+          "--animal-spacing-xs",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Time.md",
+        "localCustomProperties": [
+          "--animal-time-color"
+        ]
+      },
+      {
+        "id": "TimePicker",
+        "sources": [
+          "src/components/TimePicker/time-picker.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [
+          "IslandStyles.pickerTrigger",
+          "IslandOverlayOrder.Modal",
+          "IslandPickerStyles",
+          "PickerColors"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/TimePicker.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Title",
+        "sources": [
+          "src/components/Title/title.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@font-family"
+        ],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Title.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Tooltip",
+        "sources": [
+          "src/components/Tooltip/tooltip.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@border-radius-sm",
+          "@border-width",
+          "@font-family",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-base"
+        ],
+        "compose": [
+          "IslandIconSize.tooltipArrow",
+          "IslandIconSize.islandTooltipArrow",
+          "IslandOverlayOrder.AnchoredHint"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Tooltip.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Typewriter",
+        "sources": [],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "compose": [],
+        "status": "source-indexed",
+        "contract": "contracts/components/Typewriter.md",
+        "localCustomProperties": []
+      },
+      {
+        "id": "Upload",
+        "sources": [
+          "src/components/Upload/upload.module.less"
+        ],
+        "catalog": "contracts/upstream-effects.json",
+        "runtimeTokens": [
+          "--animal-primary-color"
+        ],
+        "lessTokens": [
+          "@focus-yellow"
+        ],
+        "compose": [
+          "IslandOverlayOrder.Modal"
+        ],
+        "status": "partial-kotlin",
+        "contract": "contracts/components/Upload.md",
+        "localCustomProperties": []
+      }
+    ],
+    "animationTokens": [
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-motion-duration-fast",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@motion-duration-fast"
+        },
+        "value": "0.15s",
+        "compose": "IslandTokens.animation.fastMs",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-motion-duration-base",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@motion-duration-base"
+        },
+        "value": "0.25s",
+        "compose": "IslandTokens.animation.baseMs",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-motion-duration-slow",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@motion-duration-slow"
+        },
+        "value": "0.35s",
+        "compose": "IslandTokens.animation.slowMs",
+        "scope": "runtime"
+      },
+      {
+        "upstream": "src/styles/themes/default.less",
+        "selector": ":root",
+        "symbol": "--animal-motion-ease",
+        "origin": {
+          "path": "src/styles/variables.less",
+          "symbol": "@motion-ease"
+        },
+        "value": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "compose": "IslandTokens.animation.easing",
+        "scope": "runtime"
+      },
+      {
+        "id": "button.spin",
+        "upstream": "src/components/Button/button.module.less",
+        "symbol": "animal-btn-spin",
+        "compose": "ButtonSpin",
+        "value": "2500ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "switch.spin",
+        "upstream": "src/components/Switch/switch.module.less",
+        "symbol": "animal-spin",
+        "compose": "SwitchSpin",
+        "value": "600ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "upload.spin",
+        "upstream": "src/components/Upload/upload.module.less",
+        "symbol": "animal-upload-spin",
+        "compose": "UploadSpin",
+        "value": "800ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "table.spin",
+        "upstream": "src/components/Table/table.module.less",
+        "symbol": "spin",
+        "compose": "TableSpin",
+        "value": "1000ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "table.dash",
+        "upstream": "src/components/Table/table.module.less",
+        "symbol": "dash",
+        "compose": "TableDash",
+        "value": "1500ms ease-in-out infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "collapse.expand",
+        "upstream": "src/components/Collapse/collapse.module.less",
+        "symbol": "grid-template-rows",
+        "compose": "ExpandHeight",
+        "value": "300ms cubic-bezier(0.4, 0, 0.2, 1)",
+        "scope": "component-specific"
+      },
+      {
+        "id": "modal.mask",
+        "upstream": "src/components/Modal/modal.module.less",
+        "symbol": "animal-fade-in",
+        "compose": "CssBase",
+        "value": "250ms ease",
+        "scope": "component-specific"
+      },
+      {
+        "id": "modal.panel",
+        "upstream": "src/components/Modal/modal.module.less",
+        "symbol": "animal-zoom-in",
+        "compose": "CssMedium",
+        "value": "300ms ease; scale 0.92 → 1",
+        "scope": "component-specific"
+      },
+      {
+        "id": "drawer.mask",
+        "upstream": "src/components/Drawer/drawer.module.less",
+        "symbol": ".mask",
+        "compose": "DrawerMask",
+        "value": "360ms ease",
+        "scope": "component-specific"
+      },
+      {
+        "id": "drawer.panel",
+        "upstream": "src/components/Drawer/drawer.module.less",
+        "symbol": ".panel",
+        "compose": "DrawerPanel",
+        "value": "360ms cubic-bezier(0.2, 0, 0.2, 1)",
+        "scope": "component-specific"
+      },
+      {
+        "id": "drawer.background",
+        "upstream": "src/components/Drawer/Drawer.tsx",
+        "symbol": "pushBackground",
+        "compose": "DrawerBackgroundScale / DrawerBackgroundRadiusDp",
+        "value": "0.94 scale, 14px radius",
+        "scope": "component-specific"
+      },
+      {
+        "id": "select.enter",
+        "upstream": "src/components/Select/select.module.less",
+        "symbol": "dropdownFadeIn",
+        "compose": "CssShort",
+        "value": "200ms ease; immediate unmount on close",
+        "scope": "component-specific"
+      },
+      {
+        "id": "datePicker.panel",
+        "upstream": "src/components/DatePicker/date-picker.module.less",
+        "symbol": ".panel",
+        "compose": "PickerPanel",
+        "value": "200ms standard",
+        "scope": "component-specific"
+      },
+      {
+        "id": "timePicker.panel",
+        "upstream": "src/components/TimePicker/time-picker.module.less",
+        "symbol": ".panel",
+        "compose": "PickerPanel",
+        "value": "200ms standard",
+        "scope": "component-specific"
+      },
+      {
+        "id": "tooltip.exitDelay",
+        "upstream": "src/components/Tooltip/Tooltip.tsx",
+        "symbol": "setTimeout(() => setVisible(false), 100)",
+        "compose": "TooltipHoverExitDelayMs",
+        "value": "100ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "notification.transition",
+        "upstream": "src/components/Notification/notification.module.less",
+        "symbol": "animal-notification-slide-from-top",
+        "compose": "FixedStandardBase",
+        "value": "250ms standard; direction ±16px",
+        "scope": "component-specific"
+      },
+      {
+        "id": "notification.hold",
+        "upstream": "src/components/Notification/NotificationPortal.tsx",
+        "symbol": "DEFAULT_DURATION",
+        "compose": "NotificationHoldMs",
+        "value": "4500ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "progress.fill",
+        "upstream": "src/components/Progress/progress.module.less",
+        "symbol": ".fill",
+        "compose": "ProgressFill",
+        "value": "600ms standard",
+        "scope": "component-specific"
+      },
+      {
+        "id": "checkbox.stroke",
+        "upstream": "src/components/Checkbox/checkbox.module.less",
+        "symbol": "stroke-dashoffset",
+        "compose": "CheckStroke",
+        "value": "300ms ease + 200ms delay",
+        "scope": "component-specific"
+      },
+      {
+        "id": "radio.stroke",
+        "upstream": "src/components/Radio/radio.module.less",
+        "symbol": "stroke-dashoffset",
+        "compose": "CheckStroke",
+        "value": "300ms ease + 200ms delay",
+        "scope": "component-specific"
+      },
+      {
+        "id": "rate.burstGap",
+        "upstream": "src/components/Rate/Rate.tsx",
+        "symbol": "BURST_STEP_MS",
+        "compose": "RateBurstStepMs",
+        "value": "60ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "skeleton.shimmer",
+        "upstream": "src/components/Skeleton/skeleton.module.less",
+        "symbol": "animal-skeleton-shimmer",
+        "compose": "Shimmer",
+        "value": "1600ms ease-in-out infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "wave.front",
+        "upstream": "src/internal/wave.module.less",
+        "symbol": "ocean-drift",
+        "compose": "WaveFront",
+        "value": "6000ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "wave.back",
+        "upstream": "src/internal/wave.module.less",
+        "symbol": "ocean-drift",
+        "compose": "WaveBack",
+        "value": "9000ms linear infinite reverse",
+        "scope": "component-specific"
+      },
+      {
+        "id": "loading.flakes",
+        "upstream": "src/components/Loading/Loading.tsx",
+        "symbol": "const duration = Math.random() * 6 + 6",
+        "compose": "SnowFallMinMs / SnowFallMaxMs",
+        "value": "6000–12000ms linear, randomized negative phase",
+        "scope": "component-specific"
+      },
+      {
+        "id": "loading.mask",
+        "upstream": "src/components/Loading/loading.module.less",
+        "symbol": "--animal-loading-mask-duration",
+        "compose": "LoadingReveal",
+        "value": "600ms linear",
+        "scope": "component-specific"
+      },
+      {
+        "id": "loading.boat",
+        "upstream": "src/components/Loading/sailboat.module.less",
+        "symbol": "animal-sailboat-bob",
+        "compose": "SailboatBob",
+        "value": "1000ms ease-in-out alternate infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "loading.wave",
+        "upstream": "src/components/Loading/sailboat.module.less",
+        "symbol": "animal-sailboat-wave",
+        "compose": "SailboatWave",
+        "value": "4000ms linear infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "typewriter.step",
+        "upstream": "src/components/Typewriter/Typewriter.tsx",
+        "symbol": "speed = 90",
+        "compose": "TypewriterStepMs",
+        "value": "90ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "modal.typewriterStep",
+        "upstream": "src/components/Modal/Modal.tsx",
+        "symbol": "typeSpeed = 80",
+        "compose": "ModalTypewriterStepMs",
+        "value": "80ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "countup.value",
+        "upstream": "src/components/CountUp/CountUp.tsx",
+        "symbol": "duration = 2",
+        "compose": "CountUp",
+        "value": "2000ms easeOutCubic",
+        "scope": "component-specific"
+      },
+      {
+        "id": "countdown.shake",
+        "upstream": "src/components/Countdown/motion.ts",
+        "symbol": "resolveShake",
+        "compose": "CountdownShakeMs / CountdownUrgentShakeMs",
+        "value": "1000ms / 650ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "clock.blink",
+        "upstream": "src/components/Time/time.module.less",
+        "symbol": "animal-time-blink",
+        "compose": "ClockBlink",
+        "value": "1000ms step-end infinite",
+        "scope": "component-specific"
+      },
+      {
+        "id": "backTop.scroll",
+        "upstream": "src/components/BackTop/BackTop.tsx",
+        "symbol": "duration = 300",
+        "compose": "BackTopScroll",
+        "value": "300ms local quadratic easing",
+        "scope": "component-specific"
+      },
+      {
+        "id": "carousel.interval",
+        "upstream": "src/components/Carousel/Carousel.tsx",
+        "symbol": "interval = 3_000",
+        "compose": "CarouselIntervalMs / CarouselMinimumIntervalMs",
+        "value": "3000ms default, 1000ms floor",
+        "scope": "component-specific"
+      },
+      {
+        "id": "codeBlock.hold",
+        "upstream": "src/components/CodeBlock/CodeBlock.tsx",
+        "symbol": "window.setTimeout(() => setCopyStatus('idle'), 2_000)",
+        "compose": "CodeBlockFeedbackHoldMs",
+        "value": "2000ms",
+        "scope": "component-specific"
+      },
+      {
+        "id": "android.spring",
+        "upstream": null,
+        "compose": "IslandTimings.AndroidSpring",
+        "value": "Compose no-bounce damping and medium stiffness",
+        "scope": "android-extension"
+      }
+    ],
+    "motionPresets": [
+      {
+        "id": "instant",
+        "sources": [
+          "src/components/Cursor/Cursor.tsx",
+          "src/components/Avatar/Avatar.tsx",
+          "src/components/Background/background.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#instant",
+        "compose": [
+          "Instant",
+          "islandAction"
+        ],
+        "scope": "instant"
+      },
+      {
+        "id": "press",
+        "sources": [
+          "src/components/Button/button.module.less",
+          "src/components/Switch/switch.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#press",
+        "compose": [
+          "Press",
+          "islandHardShadow"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "focus",
+        "sources": [
+          "src/components/Input/input.module.less",
+          "src/components/DatePicker/date-picker.module.less",
+          "src/components/Switch/switch.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#focus",
+        "compose": [
+          "Focus",
+          "Press"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "toggle",
+        "sources": [
+          "src/components/Switch/Switch.tsx",
+          "src/components/Switch/switch.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#toggle",
+        "compose": [
+          "Toggle",
+          "SwitchSpin"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "expand",
+        "sources": [
+          "src/components/Collapse/collapse.module.less",
+          "src/components/Collapse/Collapse.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#expand",
+        "compose": [
+          "Expand",
+          "Press"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "modal",
+        "sources": [
+          "src/components/Modal/modal.module.less",
+          "src/components/Modal/Modal.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#modal",
+        "compose": [
+          "ModalMask",
+          "ModalPanel"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "drawer",
+        "sources": [
+          "src/components/Drawer/drawer.module.less",
+          "src/components/Drawer/Drawer.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#drawer",
+        "compose": [
+          "DrawerMask",
+          "DrawerPanel"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "dropdown",
+        "sources": [
+          "src/components/Select/select.module.less",
+          "src/components/Select/Select.tsx",
+          "src/components/Pagination/pagination.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#dropdown",
+        "compose": [
+          "Dropdown",
+          "PassThroughHover"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "picker",
+        "sources": [
+          "src/components/DatePicker/date-picker.module.less",
+          "src/components/TimePicker/time-picker.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#picker",
+        "compose": [
+          "PickerPanel",
+          "Focus"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "tooltip",
+        "sources": [
+          "src/components/Tooltip/tooltip.module.less",
+          "src/components/Tooltip/Tooltip.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#tooltip",
+        "compose": [
+          "Tooltip"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "notice",
+        "sources": [
+          "src/components/Notification/notification.module.less",
+          "src/components/Notification/Notification.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#notice",
+        "compose": [
+          "Notification"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "page",
+        "sources": [
+          "src/components/Tabs/tabs.module.less",
+          "src/components/Carousel/carousel.module.less",
+          "src/components/Carousel/Carousel.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#page",
+        "compose": [
+          "Page",
+          "ModalMask",
+          "LeafWiggle"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "progress",
+        "sources": [
+          "src/components/Progress/progress.module.less",
+          "src/components/Progress/Progress.tsx",
+          "src/components/Upload/upload.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#progress",
+        "compose": [
+          "Progress"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "select-mark",
+        "sources": [
+          "src/components/Checkbox/checkbox.module.less",
+          "src/components/Radio/radio.module.less",
+          "src/components/Rate/rate.module.less",
+          "src/components/Rate/Rate.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#select-mark",
+        "compose": [
+          "SelectionStroke",
+          "Toggle"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "splash",
+        "sources": [
+          "src/components/Checkbox/checkbox.module.less",
+          "src/components/Radio/radio.module.less",
+          "src/components/Rate/rate.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#splash",
+        "compose": [
+          "SelectionSplash"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "preview",
+        "sources": [
+          "src/components/Image/image.module.less",
+          "src/components/Image/Image.tsx",
+          "src/components/Upload/upload.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#preview",
+        "compose": [
+          "PreviewMask",
+          "PreviewPanel"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "list",
+        "sources": [
+          "src/components/Upload/Upload.tsx",
+          "src/components/Table/Table.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#list",
+        "compose": [
+          "ListChange"
+        ],
+        "scope": "component-specific",
+        "extension": "ListChange is opt-in for Android; default membership changes are immediate."
+      },
+      {
+        "id": "hover",
+        "sources": [
+          "src/components/Card/card.module.less",
+          "src/components/Tag/tag.module.less",
+          "src/components/Title/title.module.less",
+          "src/components/Upload/upload.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#hover",
+        "compose": [
+          "CardHover",
+          "Tag",
+          "UploadHover",
+          "PassThroughHover",
+          "Press"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "chart",
+        "sources": [
+          "src/components/Chart/chart.module.less",
+          "src/components/Chart/Chart.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#chart",
+        "compose": [
+          "ChartReveal"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "loading",
+        "sources": [
+          "src/components/Loading/Loading.tsx",
+          "src/components/Loading/loading.module.less",
+          "src/components/Loading/sailboat.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#loading",
+        "compose": [
+          "LoadingEnter",
+          "LoadingExit",
+          "LoadingReveal",
+          "SnowFall",
+          "SailboatBob",
+          "SailboatWave"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "scroll",
+        "sources": [
+          "src/components/BackTop/BackTop.tsx",
+          "src/components/BackTop/back-top.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#scroll",
+        "compose": [
+          "ScrollToTop",
+          "Expand"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "count",
+        "sources": [
+          "src/components/CountUp/CountUp.tsx",
+          "src/components/CountUp/count-up.module.less",
+          "src/components/Countdown/countdown.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#count",
+        "compose": [
+          "CountValue",
+          "DigitRoll",
+          "CountPop",
+          "CountRing",
+          "CountSparkle",
+          "CountBadge"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "shake",
+        "sources": [
+          "src/components/Countdown/motion.ts",
+          "src/components/Countdown/countdown.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#shake",
+        "compose": [
+          "CountdownShake"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "badge",
+        "sources": [
+          "src/components/Badge/badge.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#badge",
+        "compose": [
+          "Badge"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "wave",
+        "sources": [
+          "src/internal/Wave.tsx",
+          "src/internal/wave.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#wave",
+        "compose": [
+          "WaveFront",
+          "WaveBack"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "shimmer",
+        "sources": [
+          "src/components/Skeleton/skeleton.module.less",
+          "src/components/Skeleton/Skeleton.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#shimmer",
+        "compose": [
+          "Shimmer"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "typing",
+        "sources": [
+          "src/components/Typewriter/Typewriter.tsx",
+          "src/components/Modal/Modal.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#typing",
+        "compose": [
+          "Instant",
+          "IslandTimings.TypewriterStepMs",
+          "IslandTimings.ModalTypewriterStepMs"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "spin",
+        "sources": [
+          "src/components/Button/button.module.less",
+          "src/components/Switch/switch.module.less",
+          "src/components/Upload/upload.module.less",
+          "src/components/Table/table.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#spin",
+        "compose": [
+          "ButtonSpin",
+          "SwitchSpin",
+          "UploadSpin",
+          "TableSpin",
+          "TableDash"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "calendar",
+        "sources": [
+          "src/components/Calendar/calendar.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#calendar",
+        "compose": [
+          "Calendar"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "clock",
+        "sources": [
+          "src/components/Time/time.module.less",
+          "src/components/Time/Time.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#clock",
+        "compose": [
+          "ClockEnter",
+          "ClockBlink"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "game-cursor",
+        "sources": [
+          "src/components/Select/select.module.less",
+          "src/components/Pagination/pagination.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#game-cursor",
+        "compose": [
+          "Cursor"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "feedback",
+        "sources": [
+          "src/components/CodeBlock/CodeBlock.tsx",
+          "src/components/Form/FormItem.tsx"
+        ],
+        "contract": "contracts/motion-semantics.md#feedback",
+        "compose": [
+          "Instant"
+        ],
+        "scope": "component-specific"
+      },
+      {
+        "id": "scrollbar",
+        "sources": [
+          "src/components/Scrollbar/scrollbar.module.less"
+        ],
+        "contract": "contracts/motion-semantics.md#scrollbar",
+        "compose": [
+          "Scrollbar"
+        ],
+        "scope": "component-specific"
+      }
+    ],
+    "components": [
+      {
+        "name": "Avatar",
+        "source": "src/components/Avatar",
+        "contract": "contracts/components/Avatar.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-primary-color",
+          "--animal-primary-color-bg"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/avatar/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "avatar",
+          "avatar-group"
+        ]
+      },
+      {
+        "name": "BackTop",
+        "source": "src/components/BackTop",
+        "contract": "contracts/components/BackTop.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "scroll",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/backtop/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "back-top"
+        ]
+      },
+      {
+        "name": "Background",
+        "source": "src/components/Background",
+        "contract": "contracts/components/Background.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/background/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "background"
+        ]
+      },
+      {
+        "name": "Badge",
+        "source": "src/components/Badge",
+        "contract": "contracts/components/Badge.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-shadow-sm"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "badge"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/badge/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "badge"
+        ]
+      },
+      {
+        "name": "Button",
+        "source": "src/components/Button",
+        "contract": "contracts/components/Button.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color",
+          "--animal-border-radius-lg",
+          "--animal-border-radius-sm",
+          "--animal-border-width",
+          "--animal-error-color",
+          "--animal-error-color-active",
+          "--animal-error-color-hover",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-shadow-base",
+          "--animal-shadow-sm",
+          "--animal-spacing-lg",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "press",
+          "focus",
+          "spin"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/button/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "button"
+        ]
+      },
+      {
+        "name": "Calendar",
+        "source": "src/components/Calendar",
+        "contract": "contracts/components/Calendar.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-font-family"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "calendar",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/calendar/",
+        "localCustomProperties": [
+          "--animal-calendar-accent",
+          "--animal-calendar-accent-soft",
+          "--animal-calendar-accent-tint",
+          "--animal-calendar-bar-height",
+          "--animal-calendar-bar-left",
+          "--animal-calendar-bar-top",
+          "--animal-calendar-bar-width",
+          "--animal-calendar-cell-height",
+          "--animal-calendar-col-width",
+          "--animal-calendar-header-height",
+          "--animal-calendar-number-size",
+          "--animal-calendar-row-height",
+          "--animal-calendar-scale"
+        ],
+        "taskIds": [
+          "calendar"
+        ]
+      },
+      {
+        "name": "Card",
+        "source": "src/components/Card",
+        "contract": "contracts/components/Card.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "hover"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/card/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "card"
+        ]
+      },
+      {
+        "name": "Carousel",
+        "source": "src/components/Carousel",
+        "contract": "contracts/components/Carousel.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-shadow-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "page",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/carousel/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "carousel"
+        ]
+      },
+      {
+        "name": "Chart",
+        "source": "src/components/Chart",
+        "contract": "contracts/components/Chart.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-bg-color-secondary",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-primary-color",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "chart",
+          "tooltip"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/chart/",
+        "composeStylePresets": [
+          {
+            "source": "src/components/Chart/chart.module.less",
+            "file": "tokens/src/main/kotlin/io/github/animalisland/compose/tokens/IslandChartStyle.kt",
+            "symbol": "IslandChartStyle"
+          }
+        ],
+        "localCustomProperties": [],
+        "taskIds": [
+          "chart"
+        ]
+      },
+      {
+        "name": "Checkbox",
+        "source": "src/components/Checkbox",
+        "contract": "contracts/components/Checkbox.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "motionPresets": [
+          "select-mark",
+          "splash"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/checkbox/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "checkbox"
+        ]
+      },
+      {
+        "name": "CodeBlock",
+        "source": "src/components/CodeBlock",
+        "contract": "contracts/components/CodeBlock.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-primary-color"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "feedback"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/codeblock/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "code-block"
+        ]
+      },
+      {
+        "name": "Collapse",
+        "source": "src/components/Collapse",
+        "contract": "contracts/components/Collapse.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-border-radius-base",
+          "--animal-border-width",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-active",
+          "--animal-primary-color-hover",
+          "--animal-spacing-lg",
+          "--animal-spacing-md",
+          "--animal-spacing-sm",
+          "--animal-spacing-xl",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "expand"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/collapse/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "collapse"
+        ]
+      },
+      {
+        "name": "CountUp",
+        "source": "src/components/CountUp",
+        "contract": "contracts/components/CountUp.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "count"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/countup/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "count-up"
+        ]
+      },
+      {
+        "name": "Countdown",
+        "source": "src/components/Countdown",
+        "contract": "contracts/components/Countdown.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color",
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-ease",
+          "--animal-shadow-sm",
+          "--animal-spacing-sm",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "count",
+          "shake"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/countdown/",
+        "localCustomProperties": [
+          "--animal-countdown-reminder-color"
+        ],
+        "taskIds": [
+          "countdown"
+        ]
+      },
+      {
+        "name": "Cursor",
+        "source": "src/components/Cursor",
+        "contract": "contracts/components/Cursor.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/cursor/",
+        "localCustomProperties": [
+          "--animal-cursor-hotspot",
+          "--animal-cursor-img",
+          "--animal-selection-bg",
+          "--animal-selection-fg"
+        ],
+        "taskIds": [
+          "cursor"
+        ]
+      },
+      {
+        "name": "DatePicker",
+        "source": "src/components/DatePicker",
+        "contract": "contracts/components/DatePicker.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "picker",
+          "focus"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/datepicker/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "date-picker"
+        ]
+      },
+      {
+        "name": "Divider",
+        "source": "src/components/Divider",
+        "contract": "contracts/components/Divider.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "wave"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/divider/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "divider"
+        ]
+      },
+      {
+        "name": "Drawer",
+        "source": "src/components/Drawer",
+        "contract": "contracts/components/Drawer.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "drawer",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/drawer/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "drawer"
+        ]
+      },
+      {
+        "name": "Footer",
+        "source": "src/components/Footer",
+        "contract": "contracts/components/Footer.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/footer/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "footer"
+        ]
+      },
+      {
+        "name": "Form",
+        "source": "src/components/Form",
+        "contract": "contracts/components/Form.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@error-color",
+          "@success-color",
+          "@warning-color"
+        ],
+        "motionPresets": [
+          "feedback",
+          "focus"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/form/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "form",
+          "form-provider",
+          "form-item"
+        ]
+      },
+      {
+        "name": "Image",
+        "source": "src/components/Image",
+        "contract": "contracts/components/Image.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "preview",
+          "hover"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/image/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "image"
+        ]
+      },
+      {
+        "name": "Input",
+        "source": "src/components/Input",
+        "contract": "contracts/components/Input.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-error-color-active",
+          "--animal-font-family",
+          "--animal-font-size-base",
+          "--animal-font-size-lg",
+          "--animal-font-size-sm",
+          "--animal-height-base",
+          "--animal-height-lg",
+          "--animal-height-sm",
+          "--animal-line-height-base",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease",
+          "--animal-warning-color-active"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "focus",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/input/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "input"
+        ]
+      },
+      {
+        "name": "Loading",
+        "source": "src/components/Loading",
+        "contract": "contracts/components/Loading.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "loading"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/loading/",
+        "localCustomProperties": [
+          "--animal-loading-mask-duration",
+          "--animal-loading-mask-r",
+          "--animal-sailboat-wave-scroll"
+        ],
+        "taskIds": [
+          "loading"
+        ]
+      },
+      {
+        "name": "Modal",
+        "source": "src/components/Modal",
+        "contract": "contracts/components/Modal.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-mask-bg"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "modal",
+          "typing"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/modal/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "modal"
+        ]
+      },
+      {
+        "name": "NoData",
+        "source": "src/components/NoData",
+        "contract": "contracts/components/NoData.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-border-color-light",
+          "--animal-font-family",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/nodata/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "no-data"
+        ]
+      },
+      {
+        "name": "Notification",
+        "source": "src/components/Notification",
+        "contract": "contracts/components/Notification.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "notice",
+          "hover"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/notification/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "notification"
+        ]
+      },
+      {
+        "name": "Pagination",
+        "source": "src/components/Pagination",
+        "contract": "contracts/components/Pagination.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "press",
+          "dropdown",
+          "game-cursor"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/pagination/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "pagination"
+        ]
+      },
+      {
+        "name": "Progress",
+        "source": "src/components/Progress",
+        "contract": "contracts/components/Progress.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "progress",
+          "wave"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/progress/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "progress"
+        ]
+      },
+      {
+        "name": "Radio",
+        "source": "src/components/Radio",
+        "contract": "contracts/components/Radio.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@focus-yellow",
+          "@font-family",
+          "@font-size-base",
+          "@font-size-lg",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-duration-fast",
+          "@motion-ease",
+          "@primary-color",
+          "@primary-color-active",
+          "@spacing-lg",
+          "@spacing-md",
+          "@spacing-sm"
+        ],
+        "motionPresets": [
+          "select-mark",
+          "splash"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/radio/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "radio"
+        ]
+      },
+      {
+        "name": "Rate",
+        "source": "src/components/Rate",
+        "contract": "contracts/components/Rate.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-font-family",
+          "--animal-motion-duration-base",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-spacing-sm",
+          "--animal-spacing-xs",
+          "--animal-text-color",
+          "--animal-text-color-disabled",
+          "--animal-warning-color",
+          "--animal-warning-color-active"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "select-mark",
+          "splash"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/rate/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "rate"
+        ]
+      },
+      {
+        "name": "Scrollbar",
+        "source": "src/components/Scrollbar",
+        "contract": "contracts/components/Scrollbar.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color-secondary",
+          "--animal-text-color",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "scrollbar"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/scrollbar/",
+        "localCustomProperties": [
+          "--animal-scrollbar-size",
+          "--animal-scrollbar-thumb",
+          "--animal-scrollbar-thumb-hover",
+          "--animal-scrollbar-track"
+        ],
+        "taskIds": [
+          "scrollbar"
+        ]
+      },
+      {
+        "name": "Select",
+        "source": "src/components/Select",
+        "contract": "contracts/components/Select.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-motion-duration-fast",
+          "--animal-motion-ease"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "dropdown",
+          "game-cursor"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/select/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "select"
+        ]
+      },
+      {
+        "name": "Skeleton",
+        "source": "src/components/Skeleton",
+        "contract": "contracts/components/Skeleton.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@border-radius-base",
+          "@border-radius-sm"
+        ],
+        "motionPresets": [
+          "shimmer"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/skeleton/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "skeleton",
+          "skeleton-button",
+          "skeleton-input",
+          "skeleton-avatar"
+        ]
+      },
+      {
+        "name": "Switch",
+        "source": "src/components/Switch",
+        "contract": "contracts/components/Switch.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-motion-duration-base",
+          "--animal-motion-ease"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "toggle",
+          "spin",
+          "focus"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/switch/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "switch"
+        ]
+      },
+      {
+        "name": "Table",
+        "source": "src/components/Table",
+        "contract": "contracts/components/Table.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "spin",
+          "instant"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/table/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "table"
+        ]
+      },
+      {
+        "name": "Tabs",
+        "source": "src/components/Tabs",
+        "contract": "contracts/components/Tabs.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-font-size-base",
+          "--animal-line-height-base",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [
+          "@bg-color",
+          "@border-color-light",
+          "@border-radius-lg",
+          "@border-width",
+          "@font-family",
+          "@font-size-base",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-color-light",
+          "@spacing-lg",
+          "@spacing-sm",
+          "@spacing-xl",
+          "@spacing-xs",
+          "@text-color"
+        ],
+        "motionPresets": [
+          "page",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tabs/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "tabs"
+        ]
+      },
+      {
+        "name": "Tag",
+        "source": "src/components/Tag",
+        "contract": "contracts/components/Tag.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "hover",
+          "press"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tag/",
+        "localCustomProperties": [
+          "--animal-focus-yellow"
+        ],
+        "taskIds": [
+          "tag"
+        ]
+      },
+      {
+        "name": "Time",
+        "source": "src/components/Time",
+        "contract": "contracts/components/Time.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-bg-color",
+          "--animal-font-family",
+          "--animal-font-size-sm",
+          "--animal-motion-duration-slow",
+          "--animal-motion-ease",
+          "--animal-primary-color",
+          "--animal-primary-color-bg",
+          "--animal-shadow-sm",
+          "--animal-spacing-md",
+          "--animal-spacing-xs",
+          "--animal-text-color-disabled",
+          "--animal-text-color-secondary"
+        ],
+        "lessTokens": [],
+        "motionPresets": [
+          "clock"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/time/",
+        "localCustomProperties": [
+          "--animal-time-color"
+        ],
+        "taskIds": [
+          "time"
+        ]
+      },
+      {
+        "name": "TimePicker",
+        "source": "src/components/TimePicker",
+        "contract": "contracts/components/TimePicker.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "picker",
+          "focus"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/timepicker/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "time-picker"
+        ]
+      },
+      {
+        "name": "Title",
+        "source": "src/components/Title",
+        "contract": "contracts/components/Title.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@font-family"
+        ],
+        "motionPresets": [
+          "hover"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/title/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "title"
+        ]
+      },
+      {
+        "name": "Tooltip",
+        "source": "src/components/Tooltip",
+        "contract": "contracts/components/Tooltip.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [
+          "@border-radius-sm",
+          "@border-width",
+          "@font-family",
+          "@font-size-sm",
+          "@motion-duration-base",
+          "@motion-ease",
+          "@shadow-base"
+        ],
+        "motionPresets": [
+          "tooltip"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/tooltip/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "tooltip"
+        ]
+      },
+      {
+        "name": "Typewriter",
+        "source": "src/components/Typewriter",
+        "contract": "contracts/components/Typewriter.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [],
+        "lessTokens": [],
+        "motionPresets": [
+          "typing"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/typewriter/",
+        "localCustomProperties": [],
+        "taskIds": [
+          "typewriter"
+        ]
+      },
+      {
+        "name": "Upload",
+        "source": "src/components/Upload",
+        "contract": "contracts/components/Upload.md",
+        "layout": "contracts/layout-semantics.md",
+        "states": "contracts/state-matrix.md",
+        "api": "contracts/upstream-api.json",
+        "runtimeTokens": [
+          "--animal-primary-color"
+        ],
+        "lessTokens": [
+          "@focus-yellow"
+        ],
+        "motionPresets": [
+          "loading",
+          "progress",
+          "wave",
+          "spin",
+          "preview",
+          "list"
+        ],
+        "status": "built",
+        "composeDirectory": "ui-kit/src/main/kotlin/io/github/animalisland/compose/uikit/upload/",
+        "composeStylePresets": [
+          {
+            "source": "src/components/Upload/upload.module.less",
+            "file": "tokens/src/main/kotlin/io/github/animalisland/compose/tokens/IslandUploadStyles.kt",
+            "symbol": "IslandUploadStyles"
+          }
+        ],
+        "localCustomProperties": [],
+        "taskIds": [
+          "upload"
+        ]
+      }
+    ]
+  },
+  "catalogs": {
+    "api": "contracts/upstream-api.json",
+    "effects": "contracts/upstream-effects.json",
+    "motion": "contracts/motion-semantics.md",
+    "layout": "contracts/layout-semantics.md",
+    "states": "contracts/state-matrix.md",
+    "taskPlan": "contracts/component-tasks.json",
+    "taskIndex": "contracts/component-inventory.md",
+    "dependencyEvidence": "contracts/upstream-dependencies.json",
+    "dependencyPlan": "contracts/component-dependencies.md",
+    "acceptanceProtocol": "contracts/component-acceptance.md",
+    "parityProtocol": "contracts/parity-4.0.2.md"
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "baseline": {
+    "version": "4.0.2",
+    "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853"
+  },
+  "candidate": {
+    "version": "4.1.0",
+    "commit": "f252102aa3616097f7752bbd3a1ae7bff08f5b7d"
+  },
+  "licenseChanged": false,
+  "changes": {
+    "tokens": [],
+    "motion": [
+      {
+        "path": "src/components/Chart/ChartCanvas.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/cartesian-entry.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/chart.module.less",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/polar-entry.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/specialty-entry.module.less",
+        "status": "added"
+      }
+    ],
+    "styles": [
+      {
+        "path": "src/components/Chart/candle-drawing.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/cartesian-entry.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/chart.module.less",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/polar-entry.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/specialty-entry.module.less",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Progress/progress.module.less",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Table/table.module.less",
+        "status": "modified"
+      }
+    ],
+    "components": [
+      {
+        "path": "src/components/Avatar/Avatar.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/Candle.test.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/CandleStudies.test.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/CandleStudies.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/CandleToolbar.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/Cartesian.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/Chart.test.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/Chart.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/ChartCanvas.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/ChartEntry.test.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/ChartTooltip.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/DrawingEditor.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/Polar.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/Specialty.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/VolumeMaxTick.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/Chart/geometry.ts",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/index.ts",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/interaction.ts",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/types.ts",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Chart/useCandleDrawing.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/components/NoData/NoData.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Progress/Progress.test.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Progress/Progress.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Progress/index.ts",
+        "status": "modified"
+      },
+      {
+        "path": "src/components/Progress/types.ts",
+        "status": "modified"
+      }
+    ],
+    "shared": [
+      {
+        "path": "src/internal/useIsomorphicLayoutEffect.test.tsx",
+        "status": "added"
+      },
+      {
+        "path": "src/internal/useIsomorphicLayoutEffect.ts",
+        "status": "added"
+      }
+    ],
+    "other": [
+      {
+        "path": ".githooks/commit-msg",
+        "status": "modified"
+      },
+      {
+        "path": "AGENTS.md",
+        "status": "modified"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "status": "modified"
+      },
+      {
+        "path": "README.md",
+        "status": "modified"
+      },
+      {
+        "path": "demo/HomePage.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "demo/chartPages.ts",
+        "status": "modified"
+      },
+      {
+        "path": "demo/components/Chart/ChartGalleryDemo.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "demo/components/Chart/candle-market.ts",
+        "status": "added"
+      },
+      {
+        "path": "demo/components/Chart/data.ts",
+        "status": "modified"
+      },
+      {
+        "path": "demo/components/Chart/gallery-specialty.ts",
+        "status": "modified"
+      },
+      {
+        "path": "demo/components/Chart/index.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "demo/components/Progress/index.tsx",
+        "status": "modified"
+      },
+      {
+        "path": "docs/README.ja.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/README.zh-CN.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/components/charts.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/components/data-display.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/components/feedback.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/components/no-data.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/design-system/design-rules.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/development/build-and-release.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/development/contributing.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/development/repository-structure.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/README.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/components/charts.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/components/data-display.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/components/feedback.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/components/no-data.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/design-system/design-rules.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/development/build-and-release.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/development/contributing.md",
+        "status": "modified"
+      },
+      {
+        "path": "docs/zh-CN/development/repository-structure.md",
+        "status": "modified"
+      },
+      {
+        "path": "package-lock.json",
+        "status": "modified"
+      },
+      {
+        "path": "package.json",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/SKILL.md",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/SKILL.zh-CN.md",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/references/components/chart-data.md",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/references/components/charts.md",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/references/components/feedback.md",
+        "status": "modified"
+      },
+      {
+        "path": "skills/animal-island-ui-style/references/components/no-data.md",
+        "status": "modified"
+      },
+      {
+        "path": "src/index.ts",
+        "status": "modified"
+      },
+      {
+        "path": "test/a11y.test.tsx",
+        "status": "modified"
+      }
+    ]
+  },
+  "affectedTasks": [
+    "no-data",
+    "progress",
+    "avatar",
+    "avatar-group",
+    "table",
+    "chart",
+    "upload"
+  ],
+  "candidateComponentDirectories": []
+}

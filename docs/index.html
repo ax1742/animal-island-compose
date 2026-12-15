@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff9eb">
+<meta name="description" content="Animal Island Compose 动物岛组件库，面向 Kotlin 和 Jetpack Compose 的 Android UI 组件。搜索 49 个中英文示例，查看源码与接入方式。">
+<title>Animal Island Compose · 动物岛组件库</title>
+<link rel="icon" href="assets/island.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<header class="wide"><a class="logo" href="#top"><img alt="" src="assets/island.svg" width="43" height="43">Animal Island</a>
+<nav aria-label="站内导航"><a href="#components">组件</a><a href="#install">接入</a><a data-source="README.md" href="../README.md" id="project">仓库 ↗</a></nav></header>
+<main id="top">
+<section class="intro"><div class="wide hero">
+<div class="lead"><div class="eyebrow"><i></i>v0.1.1 Beta　·　Android 6.0+</div>
+<h1>Animal Island<br><em>Compose</em></h1>
+<p>把海岛的颜色和柔软的按压手感带进 Android。<br>用 Kotlin 和 Jetpack Compose 构建你的界面。</p>
+<div class="actions"><a class="btn" data-download="animal-island-demo-0.1.1-26121301.apk" href="../../02-release/animal-island-demo-0.1.1-26121301.apk">下载 Demo APK ↓</a><a class="btn pale" href="#install">接入组件库</a></div>
+<small>构建 26121301　·　测试签名　·　MIT</small>
+</div>
+<div class="preview">
+<div class="sun"></div>
+<div class="stack"><img class="phone back" src="assets/gallery.png" alt="开发版组件目录" width="540" height="1110">
+<img class="phone front" src="assets/button.png" alt="开发版按钮示例" width="540" height="1110"></div>
+<small>Android 模拟器截图 · 开发版 r10</small>
+</div>
+</div><svg class="waves" viewBox="0 0 1200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 47Q125 -1 304 45T650 38T950 43T1200 22V80H0Z" fill="#99ddcc"/><path d="M0 60Q144 20 300 59T600 57T900 60T1200 35V80H0Z" fill="#eff9f2"/></svg></section>
+<section id="components"><div class="wide section">
+<div class="overline">COMPONENTS　/　43 个组件族</div>
+<div class="sectionhead"><h2>找一个组件</h2><label><span class="sr">搜索名称或路由</span><input type="search" id="query" placeholder="输入 按钮、Button 或路由…" autocomplete="off"></label></div>
+<div id="filters" role="group" aria-label="按分类筛选"></div>
+<p id="summary" role="status"></p>
+<div id="results"></div>
+<button id="more" type="button" class="btn pale">显示全部</button>
+<noscript>请开启 JavaScript 查看可搜索的组件目录，或打开仓库中的 COMPONENTS.md。</noscript>
+</div></section>
+<section id="install" class="wide section"><div class="overline">GET STARTED　/　KOTLIN DSL</div><h2>从一个按钮开始</h2>
+<div class="quick"><div><h3>1　解压本地仓库</h3><p>把 <code>island-maven/</code> 放入已启用 Compose 的 Android 项目根目录，保留 Google 和 Maven Central 仓库。</p>
+<a class="btn" data-download="animal-island-maven-0.1.1.zip" href="../../02-release/animal-island-maven-0.1.1.zip">下载 Maven ZIP ↓</a>
+<h3>2　复制接入代码</h3><p>依次配置仓库、添加依赖，再把按钮示例放进 Compose 页面。</p>
+<a class="underline" data-source="BUILDING.md" href="../BUILDING.md">完整构建指南 ↗</a></div>
+<div class="editor"><div class="filebar" role="group" aria-label="示例文件">
+<button aria-pressed="true" data-file="settings">settings</button><button aria-pressed="false" data-file="app">app</button><button aria-pressed="false" data-file="button">Button.kt</button>
+<button type="button" id="copy">复制</button></div>
+<pre id="settings"><code>// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven {
+            url = uri(rootDir.resolve("island-maven"))
+            content {
+                includeGroup("io.github.animalisland.compose")
+            }
+        }
+    }
+}</code></pre>
+<pre id="app" hidden><code>// app/build.gradle.kts
+dependencies {
+    implementation("io.github.animalisland.compose:ui-kit:0.1.1")
+}</code></pre>
+<pre id="button" hidden><code>import androidx.compose.runtime.Composable
+import io.github.animalisland.compose.tokens.ButtonType
+import io.github.animalisland.compose.uikit.button.Button
+import io.github.animalisland.compose.uikit.button.ButtonText
+
+@Composable
+fun IslandGreeting(onClick: () -&gt; Unit) {
+    Button(onClick = onClick, type = ButtonType.Primary) {
+        ButtonText("你好，小岛！")
+    }
+}</code></pre></div></div></section>
+</main>
+<footer><div class="wide"><div><strong>Animal Island Compose</strong><p>基于 <a href="https://github.com/guokaigdg/animal-island-ui/tree/v4.0.2">Animal Island UI 4.0.2</a> 的独立 Android 移植。</p></div>
+<div><a data-source="LICENSE" href="../LICENSE">MIT 许可</a> · <a data-source="THIRD_PARTY_NOTICES.md" href="../THIRD_PARTY_NOTICES.md">第三方声明</a> · <a data-source="CONTRIBUTING.md" href="../CONTRIBUTING.md">反馈与贡献</a></div></div></footer>
+</body>
+</html>

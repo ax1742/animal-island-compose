@@ -1,0 +1,140 @@
+.gallery {
+    margin: 24px 0 32px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--animal-border-color-light, #e8e2d6);
+    container-type: inline-size;
+}
+.header {
+    margin-bottom: 20px;
+    h2 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: 700;
+        line-height: 1.5;
+        color: var(--animal-text-color, #794f27);
+    }
+    p {
+        margin: 8px 0 0;
+        color: var(--animal-text-color-secondary, #725d42);
+        font-size: 13px;
+        line-height: 1.8;
+        text-wrap: pretty;
+    }
+}
+.grid,
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 24px 20px;
+}
+.item {
+    min-width: 0;
+    scroll-margin-top: 24px;
+}
+.actions {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 8px;
+    color: var(--animal-text-color-secondary, #725d42);
+    font-size: 12px;
+    a {
+        padding: 8px;
+        border-radius: 12px;
+        color: inherit;
+        line-height: 1.6;
+        text-underline-offset: 4px;
+        transition: background 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        &:hover {
+            background: #f0e8d8;
+        }
+        &:focus-visible {
+            outline: 2px solid var(--animal-primary-color, #19c8b9);
+            outline-offset: 2px;
+        }
+    }
+}
+.code {
+    min-width: 0;
+    max-width: 100%;
+    // details 展开/收起动效：allow-keywords 让 height: auto 可被过渡。
+    interpolate-size: allow-keywords;
+    summary {
+        width: fit-content;
+        // 原生 ::marker 落在内边距之外，展开时随内容宽度偏移，点击三角容易落空；
+        // 改用固定尺寸的伪元素箭头，箭头始终在可点击胶囊内部，仅旋转不变位。
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 12px 8px 10px;
+        border-radius: 12px;
+        cursor: pointer;
+        line-height: 1.6;
+        list-style: none;
+        // 连续点击展开/收起时避免把摘要文字拖成选区。
+        user-select: none;
+        transition: background 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        &::-webkit-details-marker {
+            display: none;
+        }
+        &::before {
+            content: '';
+            flex: none;
+            width: 6px;
+            height: 6px;
+            border-right: 1.5px solid currentColor;
+            border-bottom: 1.5px solid currentColor;
+            transform: translateY(-1px) rotate(-45deg);
+            transition: transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        &:hover {
+            background: #f0e8d8;
+        }
+        &:focus-visible {
+            outline: 2px solid var(--animal-primary-color, #19c8b9);
+            outline-offset: 2px;
+        }
+    }
+    // 不支持 ::details-content 的浏览器直接展开，功能不受影响。
+    &::details-content {
+        height: 0;
+        overflow: hidden;
+        transition:
+            height 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+            content-visibility 0.3s;
+        transition-behavior: allow-discrete;
+    }
+    &[open]::details-content {
+        height: auto;
+    }
+    &[open] {
+        width: 100%;
+        summary {
+            margin-bottom: 8px;
+            &::before {
+                transform: translateY(-1px) rotate(45deg);
+            }
+        }
+    }
+}
+@container (min-width: 1400px) {
+    .grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+@container (max-width: 719px) {
+    .grid,
+    .comparison-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .actions a,
+    .code summary,
+    .code summary::before {
+        transition: none;
+    }
+}

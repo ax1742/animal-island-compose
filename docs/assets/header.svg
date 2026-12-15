@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" role="img" aria-label="Animal Island Compose · Kotlin UI kit for Android">
+<defs>
+ <clipPath id="edge"><rect x="2" y="2" width="1116" height="296" rx="34"/></clipPath>
+ <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#ddcba2" opacity=".43"/></pattern>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1120" height="300" fill="#fff7df"/><rect width="1120" height="300" fill="url(#dots)"/>
+<circle r="112" cx="945" cy="161" fill="#ffda82"/><g fill="none" stroke="#344e44" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 255Q122 218 245 251T519 246Q665 212 780 230T1120 189V300H0Z" fill="#a5e6d7" stroke="none"/>
+<path d="M0 279Q190 256 300 279T626 263T947 241T1120 228V300H0Z" fill="#4bc6b5" stroke="none"/>
+<path d="M673 111Q685 109 692 122Q697 108 710 107M751 47Q762 45 769 58Q775 44 787 44"/>
+<path d="M879 205V39L763 181H879Z" fill="#fffdf3"/>
+<path d="M893 68L993 181H893Z" fill="#fb9575"/><path d="M879 39L925 51L879 64Z" fill="#40c2af"/>
+<path d="M745 197H1017L978 236Q974 241 955 241H806Q790 240 781 232Z" fill="#855d43"/>
+<path d="M744 198H1017" stroke="#344e44" stroke-width="10"/>
+<path d="M834 144V150M857 144V150M839 157Q846 164 852 157" stroke-width="4"/>
+<path d="M731 232q22 17 44 0t44 0t44 0t44 0t44 0t44 0t44 0" stroke="#fffdf3" stroke-width="8"/>
+<path d="M650 270h58m17 0h12m230-7h43m19 0h7" stroke="#e8fff6" stroke-width="6"/>
+</g>
+<g font-family="Verdana,Arial,sans-serif" font-weight="700" fill="#314d43">
+<rect x="57" y="49" width="310" height="37" rx="18.5" fill="#d1f1de"/>
+<text x="79" y="74" font-size="16" letter-spacing="2">KOTLIN  /  JETPACK COMPOSE</text>
+<text x="54" y="158" textLength="660" lengthAdjust="spacingAndGlyphs" font-size="63" letter-spacing="-2.8">Animal Island Compose</text>
+<text x="59" y="205" font-size="22" font-weight="500" fill="#53695c">Android UI kit     ·     43 families     ·     49 demos</text>
+</g></g>
+</svg>

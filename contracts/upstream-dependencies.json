@@ -1,0 +1,171 @@
+{
+  "upstream": {
+    "version": "4.0.2",
+    "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853"
+  },
+  "scan": "Cross-family and shared-source static imports/re-exports in library TypeScript. Excludes tests and demo code.",
+  "links": [
+    {
+      "from": "Background",
+      "to": "src/assets/image/sceneImages",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Background/Background.tsx",
+      "line": 3,
+      "specifier": "../../assets/image/sceneImages"
+    },
+    {
+      "from": "Chart",
+      "to": "NoData",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Chart/Chart.tsx",
+      "line": 3,
+      "specifier": "../NoData"
+    },
+    {
+      "from": "Chart",
+      "to": "Button",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Chart/Chart.tsx",
+      "line": 4,
+      "specifier": "../Button"
+    },
+    {
+      "from": "Divider",
+      "to": "src/internal/Wave",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Divider/Divider.tsx",
+      "line": 3,
+      "specifier": "../../internal/Wave"
+    },
+    {
+      "from": "Drawer",
+      "to": "Cursor",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Drawer/Drawer.tsx",
+      "line": 3,
+      "specifier": "../Cursor"
+    },
+    {
+      "from": "Drawer",
+      "to": "src/internal/scrollLock",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Drawer/Drawer.tsx",
+      "line": 4,
+      "specifier": "../../internal/scrollLock"
+    },
+    {
+      "from": "Image",
+      "to": "src/internal/scrollLock",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Image/Image.tsx",
+      "line": 5,
+      "specifier": "../../internal/scrollLock"
+    },
+    {
+      "from": "Modal",
+      "to": "Button",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Modal/Modal.tsx",
+      "line": 3,
+      "specifier": "../Button"
+    },
+    {
+      "from": "Modal",
+      "to": "Cursor",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Modal/Modal.tsx",
+      "line": 4,
+      "specifier": "../Cursor"
+    },
+    {
+      "from": "Modal",
+      "to": "Typewriter",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Modal/Modal.tsx",
+      "line": 5,
+      "specifier": "../Typewriter"
+    },
+    {
+      "from": "Modal",
+      "to": "src/internal/scrollLock",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Modal/Modal.tsx",
+      "line": 6,
+      "specifier": "../../internal/scrollLock"
+    },
+    {
+      "from": "Progress",
+      "to": "src/internal/Wave",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Progress/Progress.tsx",
+      "line": 3,
+      "specifier": "../../internal/Wave"
+    },
+    {
+      "from": "Progress",
+      "to": "src/assets/image/sceneImages",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Progress/Progress.tsx",
+      "line": 6,
+      "specifier": "../../assets/image/sceneImages"
+    },
+    {
+      "from": "Table",
+      "to": "Pagination",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Table/Table.tsx",
+      "line": 2,
+      "specifier": "../Pagination"
+    },
+    {
+      "from": "Upload",
+      "to": "Progress",
+      "scope": "component",
+      "kind": "runtime",
+      "path": "src/components/Upload/Upload.tsx",
+      "line": 3,
+      "specifier": "../Progress"
+    },
+    {
+      "from": "Upload",
+      "to": "Progress",
+      "scope": "component",
+      "kind": "type-only",
+      "path": "src/components/Upload/Upload.tsx",
+      "line": 4,
+      "specifier": "../Progress"
+    },
+    {
+      "from": "Upload",
+      "to": "src/internal/Wave",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Upload/Upload.tsx",
+      "line": 5,
+      "specifier": "../../internal/Wave"
+    },
+    {
+      "from": "Upload",
+      "to": "src/internal/scrollLock",
+      "scope": "shared-source",
+      "kind": "runtime",
+      "path": "src/components/Upload/Upload.tsx",
+      "line": 6,
+      "specifier": "../../internal/scrollLock"
+    }
+  ]
+}

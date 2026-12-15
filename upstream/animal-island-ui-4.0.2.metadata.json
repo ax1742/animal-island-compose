@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/guokaigdg/animal-island-ui",
+  "package": "animal-island-ui",
+  "version": "4.0.2",
+  "tag": "v4.0.2",
+  "tagObject": "4e518b6daf04466364e9ee7dec4a4a559f197e5f",
+  "commit": "072f7710d8c38a6c998f18b1c53201c4ef624853",
+  "tree": "c35f1738b2c854f7cb05c93820a936cbfe838b26",
+  "snapshotDate": "2026-12-11",
+  "snapshotTimezone": "Asia/Shanghai",
+  "snapshot": "animal-island-ui-4.0.2",
+  "license": {
+    "spdx": "MIT",
+    "file": "LICENSE",
+    "copyright": "Copyright (c) 2026 guokaigdg"
+  },
+  "npm": {
+    "metadataUrl": "https://registry.npmjs.org/animal-island-ui/4.0.2",
+    "publishedAt": "2026-11-26T01:11:46.564Z",
+    "gitHead": "072f7710d8c38a6c998f18b1c53201c4ef624853",
+    "tarball": "https://registry.npmjs.org/animal-island-ui/-/animal-island-ui-4.0.2.tgz",
+    "integrity": "sha512-agC7YeuFDhTRvsjm1n3TMVcGNtvJfaddVIyy9P9pOQlzJ+Q/0LxwEDdvCrdSuC1tc0QpjgNsYkEkz/vYSKI2HQ=="
+  },
+  "sourceArchive": {
+    "format": "git archive --format=tar",
+    "sha256": "7eb429b3808fe58a6185803ae51581263abb574234305000b3c2ab706ff6aecf"
+  },
+  "fileCount": 484,
+  "fileManifest": "animal-island-ui-4.0.2.sha256.json"
+}

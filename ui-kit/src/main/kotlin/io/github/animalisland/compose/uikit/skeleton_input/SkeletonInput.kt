@@ -1,0 +1,30 @@
+package io.github.animalisland.compose.uikit.skeleton_input
+
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.dp
+import io.github.animalisland.compose.tokens.IslandSize
+import io.github.animalisland.compose.uikit.skeleton.SkeletonSurface
+
+@Composable
+fun SkeletonInput(
+    modifier: Modifier = Modifier,
+    size: IslandSize = IslandSize.Middle,
+    active: Boolean = true,
+) {
+    val (width, height) = when (size) {
+        IslandSize.Small -> 160.dp to 32.dp
+        IslandSize.Middle -> 200.dp to 40.dp
+        IslandSize.Large -> 240.dp to 48.dp
+    }
+    SkeletonSurface(modifier.size(width, height), active, RoundedCornerShape(50.dp))
+}
+
+@Preview(showBackground = true)
+@Composable
+fun SkeletonInputPreview() {
+    SkeletonInput(active = false)
+}
