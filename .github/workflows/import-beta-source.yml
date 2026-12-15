@@ -1,0 +1,29 @@
+name: Import verified beta source
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.repository == 'ax1742/animal-island-compose' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Restore the source from the release draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          asset_id=$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases" --jq '.[] | select(.draft) | .assets[] | select(.name == "animal-island-compose-0.1.1-26121301.zip") | .id' | head -n 1)
+          test -n "$asset_id"
+          stage=$(mktemp -d)
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$asset_id" > "$stage/beta.zip"
+          printf '%s  %s\n' 5417abfd87439ba5d489c569d700dbe166e46fd11ee21d3eca64ace60b8762a2 "$stage/beta.zip" | sha256sum -c
+          unzip -p "$stage/beta.zip" animal-island-source-0.1.1.zip > "$stage/source.zip"
+          unzip -q "$stage/source.zip" -d "$stage"
+          cp -a "$stage/animal-island-compose/." .
+          git add --all
+          git update-index --chmod=+x gradlew
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Import Animal Island Compose v0.1.1 source'
+          git push origin HEAD:main
